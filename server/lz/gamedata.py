@@ -66,9 +66,18 @@ class GameData:
         self.gacha = GachaData(self, directory)
         # Recommend: Index (= referral count, 0 = the player who enters an ID), two unused columns, then five
         # (type, value) pairs (Lobby_Recommendation; type 5 value = robot id)
+        # League_Rewards / TimeAttack_Rewards_0-2: Index, rank from, rank to (0 = and below), five (type, value)
+        self.rank_rewards = {"league": self._rank_rewards("League_Rewards")}
+        for t in (1, 2, 3):
+            self.rank_rewards[t] = self._rank_rewards(f"TimeAttack_Rewards_{t - 1}")
         _, rows = load_table("Recommend", directory)
         self.referral = {_int(r, 0): [(_int(r, 3 + 2 * k), _int(r, 4 + 2 * k)) for k in range(5)
                                       if _int(r, 3 + 2 * k) > 0] for r in rows}
+
+    def _rank_rewards(self, name):
+        _, rows = load_table(name, self.dir)
+        return [(_int(r, 1), _int(r, 2), [(_int(r, 3 + 2 * k), _int(r, 4 + 2 * k)) for k in range(5)
+                                          if _int(r, 3 + 2 * k) > 0]) for r in sorted(rows, key=lambda r: _int(r, 0))]
 
     # Player level table: Level, Cost, Stamina, Friend, Total Exp
     def _load_levels(self):

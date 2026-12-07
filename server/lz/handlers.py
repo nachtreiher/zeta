@@ -18,6 +18,7 @@ import secrets
 import time
 
 from .dungeon import decode_done, drops_of, dumps, robot_level_to_exp
+from . import ranking
 from .events import BONUS_DROP, BONUS_ENERGY, BONUS_GOLD, BONUS_PLUS, kst
 
 ENERGY_INTERVAL_MS = 5 * 60 * 1000  # Lobby_MyInfo_EnergyText adds 5 minutes per point
@@ -779,6 +780,7 @@ def h_dungeon_start(ctx):
                dumps(run))
     ctx.db.run("INSERT INTO dungeons (uid, dungeon_id, clear_state) VALUES (?,?,1) "
                "ON CONFLICT(uid, dungeon_id) DO NOTHING", ctx.uid, dungeon_id)
+    ranking_on_start(ctx, dungeon_id)
     p = ctx.db.one("SELECT * FROM playing WHERE uid=?", ctx.uid)
     return {"info": {"25": block_energy(ctx, reload(ctx)), "56": play_block(p)}}
 
@@ -814,6 +816,8 @@ def h_dungeon_done(ctx):
     if p is None or str(p["dungeon_id"]) != fields.get("dungeon", ""):
         raise CmdErr(1)
     run = json.loads(p["run"])
+    clear_cs = max(0, (ctx.now - p["start_ts"]) // 10)   # 1/100 s, shown by the result screen (189)
+    ranking_on_clear(ctx, u, p["dungeon_id"], clear_cs)  # before the EXP: the Rank limit is the level played at
     old_level = ctx.gd.player_level(u["exp"])
     new_exp = u["exp"] + run["exp"]
     ctx.db.run("UPDATE users SET exp=?, gold=gold+? WHERE uid=?", new_exp, run["gold"], ctx.uid)
@@ -843,7 +847,6 @@ def h_dungeon_done(ctx):
                    helper_points_for(ctx, p["friend_id"]), ctx.uid)
     ctx.db.run("DELETE FROM playing WHERE uid=?", ctx.uid)
     u = reload(ctx)
-    clear_cs = max(0, (ctx.now - p["start_ts"]) // 10)
     # No "40"/"23" here: blocks inside "info" are always applied, and the result screen then adds
     # the 56 exp/gold on top (Result_Exp / Result_Title), which would double-count.
     return {"info": {
@@ -1117,12 +1120,16 @@ EVENT_STAMPS = ("204", "205", "206", "207", "208", "217")   # special planets, c
 
 
 def h_event_times(ctx):  # 602, sent before login: when each event list last changed
-    stamp = ctx.events.stamp(ctx.now)
+    stamp = max(ctx.events.stamp(ctx.now),   # a new time-attack season brings a new planet in 75
+                ranking.bounds(ranking.TIME_ATTACK, ranking.season(ranking.TIME_ATTACK, ctx.now))[0])
     return {k: {"timestamp": stamp} for k in EVENT_STAMPS}
 
 
-def h_special_dungeons(ctx):  # 75
-    return {"list": ctx.events.special_dungeons(ctx.now)}   # the reply body is the block itself
+def h_special_dungeons(ctx):  # 75; the client's time-attack planet is the 1000000+ entry here
+    start, end = ranking.bounds(ranking.TIME_ATTACK, ranking.season(ranking.TIME_ATTACK, ctx.now))
+    ta = {"dungeon_id": ranking.ta_planet(ctx.gd, ctx.now), "start_ts": start, "end_ts": end,
+          "user_sort": 0, "event_type": -1}
+    return {"list": ctx.events.special_dungeons(ctx.now) + [ta]}   # the reply body is the block itself
 
 
 def h_dungeon_events(ctx):  # 302
@@ -1147,13 +1154,18 @@ def referral_count(ctx, uid):
     return ctx.db.one("SELECT COUNT(*) AS n FROM users WHERE referred_by=?", uid)["n"]
 
 
-def grant_referral_row(ctx, row):
-    for rtype, val in ctx.gd.referral.get(row, []):
+def grant_pairs(ctx, pairs):
+    """Grant table rewards [(type, value)] (type 5 value = a Lv1 robot id); returns the changed blocks."""
+    for rtype, val in pairs:
         if rtype == REWARD_ZM:
             grant(ctx, ctx.uid, rtype, 1, val, 1)
         else:
             grant(ctx, ctx.uid, rtype, val)
-    return reward_blocks(ctx, reload(ctx), [t for t, _ in ctx.gd.referral.get(row, [])])
+    return reward_blocks(ctx, reload(ctx), [t for t, _ in pairs])
+
+
+def grant_referral_row(ctx, row):
+    return grant_pairs(ctx, ctx.gd.referral.get(row, []))
 
 
 def h_referral_info(ctx):  # 250; the reply body is the block itself
@@ -1183,6 +1195,115 @@ def h_referral_reward(ctx):  # 252 num=: the reward for reaching that many refer
         raise CmdErr(1)
     ctx.db.run("INSERT INTO referral_claims (uid, num, ts) VALUES (?, ?, ?)", ctx.uid, num, ctx.now)
     return grant_referral_row(ctx, min(num, REFERRAL_LAST_ROW))
+
+
+# --------------------------------------------------------------------------- league / time attack (lz/ranking.py)
+def ranker_entry(ctx, uid):
+    """A ranking row's player fields (PacketParser.GetFriendData), like a helper entry plus the league tier."""
+    r = ctx.db.one("SELECT u.uid, u.nick, u.exp, u.base_type, m.* FROM users u "
+                   "LEFT JOIN monsters m ON m.slot_index=u.leader_slot WHERE u.uid=?", uid)
+    mon = r if r["mon_index"] is not None else {"mon_index": 0, "total_exp": 0, "ns_level": 1, "reinforce_hp": 0,
+                                                "reinforce_atk": 0, "reinforce_rec": 0}
+    e = helper_entry(r["uid"], r["nick"], r["exp"], mon)
+    e.update(rank=ctx.gd.player_level(r["exp"]), type=r["base_type"], tier=league_tier(ctx, uid))
+    return e
+
+
+def league_tier(ctx, uid):
+    last = ranking.season(ranking.LEAGUE, ctx.now) - 1
+    return ranking.tier_of(ranking.league_standing(ctx.db, last, uid)[1])
+
+
+def league_reward_due(ctx, uid):
+    """(season, points, rank, reward pairs) of last season's league, or None when nothing is left to claim."""
+    last = ranking.season(ranking.LEAGUE, ctx.now) - 1
+    point, rank = ranking.league_standing(ctx.db, last, uid)
+    pairs = ranking.reward_row(ctx.gd.rank_rewards["league"], rank)
+    if not pairs or ranking.claimed(ctx.db, ranking.LEAGUE, last, uid):
+        return None
+    return last, point, rank, pairs
+
+
+def h_league_info(ctx):  # 181; the reply body is the block itself
+    user(ctx)
+    point, rank = ranking.league_standing(ctx.db, ranking.season(ranking.LEAGUE, ctx.now), ctx.uid)
+    return {"tier": league_tier(ctx, ctx.uid), "rank": rank, "point": point,
+            "has_reward": league_reward_due(ctx, ctx.uid) is not None}
+
+
+def h_league_top(ctx):  # 182
+    user(ctx)
+    top = ranking.league_top(ctx.db, ranking.season(ranking.LEAGUE, ctx.now))
+    return {"top_rank": [dict(ranker_entry(ctx, uid), point=point, ranking=rank) for uid, point, rank in top]}
+
+
+def h_league_reward(ctx):  # 183: last season's reward; the client then shows the reward of "rank"
+    user(ctx)
+    due = league_reward_due(ctx, ctx.uid)
+    if due is None:
+        raise CmdErr(1)
+    last, point, rank, pairs = due
+    ranking.claim(ctx.db, ranking.LEAGUE, last, ctx.uid, ctx.now)
+    return dict(grant_pairs(ctx, pairs), tier=ranking.tier_of(rank), rank=rank, point=point)
+
+
+def ta_index(ctx):
+    t = q_int(ctx, "index")
+    if t not in ranking.TA_TYPES:
+        raise CmdErr(1)
+    return t
+
+
+def ta_reward_due(ctx, uid, t):
+    last = ranking.season(ranking.TIME_ATTACK, ctx.now) - 1
+    clear_cs, rank = ranking.ta_standing(ctx.db, last, t, uid)
+    pairs = ranking.reward_row(ctx.gd.rank_rewards[t], rank)
+    if not pairs or ranking.claimed(ctx.db, f"{ranking.TIME_ATTACK}{t}", last, uid):
+        return None
+    return last, clear_cs, rank, pairs
+
+
+def h_ta_info(ctx):  # 186 index=
+    user(ctx)
+    t = ta_index(ctx)
+    clear_cs, rank = ranking.ta_standing(ctx.db, ranking.season(ranking.TIME_ATTACK, ctx.now), t, ctx.uid)
+    return {"index": t, "clear_time": clear_cs, "rank": rank, "has_reward": ta_reward_due(ctx, ctx.uid, t) is not None}
+
+
+def h_ta_top(ctx):  # 187 index=
+    user(ctx)
+    t = ta_index(ctx)
+    top = ranking.ta_top(ctx.db, ranking.season(ranking.TIME_ATTACK, ctx.now), t)
+    return {"index": t, "top_rank": [dict(ranker_entry(ctx, uid), clear_time=cs, ranking=rank)
+                                     for uid, cs, rank in top]}
+
+
+def h_ta_reward(ctx):  # 188 index=
+    user(ctx)
+    t = ta_index(ctx)
+    due = ta_reward_due(ctx, ctx.uid, t)
+    if due is None:
+        raise CmdErr(1)
+    last, clear_cs, rank, pairs = due
+    ranking.claim(ctx.db, f"{ranking.TIME_ATTACK}{t}", last, ctx.uid, ctx.now)
+    return dict(grant_pairs(ctx, pairs), index=t, rank=rank, clear_time=clear_cs)
+
+
+def ranking_on_start(ctx, dungeon_id):
+    if ranking.is_league(dungeon_id):   # string 923: entering a league mission gives 1 LP
+        ranking.add_points(ctx.db, ctx.uid, ranking.season(ranking.LEAGUE, ctx.now), 1)
+
+
+def ranking_on_clear(ctx, u, dungeon_id, clear_cs):
+    if ranking.is_league(dungeon_id):
+        ranking.add_points(ctx.db, ctx.uid, ranking.season(ranking.LEAGUE, ctx.now),
+                           ctx.gd.dungeon.dungeons[dungeon_id]["energy"])
+    elif ranking.is_time_attack(dungeon_id):
+        t = dungeon_id % 10
+        limit = ranking.TA_LEVEL_LIMIT.get(t)
+        if (dungeon_id - t == ranking.ta_planet(ctx.gd, ctx.now) and clear_cs <= ranking.TA_MAX_CS
+                and (limit is None or ctx.gd.player_level(u["exp"]) <= limit)):
+            ranking.add_time(ctx.db, ctx.uid, ranking.season(ranking.TIME_ATTACK, ctx.now), t, clear_cs, ctx.now)
 
 
 # Lobby_Static_Coupon error codes (LangaugePack 9508, 9506, 9511, 9513)
@@ -1457,6 +1578,12 @@ ROUTES = {
     "/info/recommend/murodem/": ("250", h_referral_info, True),
     "/recommend_user/recommend/murodem/": ("251", h_refer, True),
     "/get_user_reward/recommend/murodem/": ("252", h_referral_reward, True),
+    "/get_rank/league/murodem/": ("181", h_league_info, True),
+    "/get_top_rank/league/murodem/": ("182", h_league_top, True),
+    "/get_reward/league/murodem/": ("183", h_league_reward, True),
+    "/get_rank/time_attack/murodem/": ("186", h_ta_info, True),
+    "/get_top_rank/time_attack/murodem/": ("187", h_ta_top, True),
+    "/get_reward/time_attack/murodem/": ("188", h_ta_reward, True),
 }
 
 # Every command the 1.5.2.0 client can send (the client endpoint list plus a few

@@ -72,7 +72,7 @@ class Lists(unittest.TestCase):
 
     def test_lists(self):
         app, c, _ = setup(self.DATA)
-        special = c.send("/list_period_dungeon/dungeon/murodem/", "75")["list"]
+        special = c.send("/list_period_dungeon/dungeon/murodem/", "75")["list"][:-1]   # last: time attack
         self.assertEqual([x["dungeon_id"] for x in special], [1350, 1360])
         self.assertLess(special[0]["start_ts"], MONDAY_EVENING)
         self.assertGreater(special[0]["end_ts"], MONDAY_EVENING)
@@ -88,7 +88,8 @@ class Lists(unittest.TestCase):
 
     def test_empty_schedule(self):
         app, c, _ = setup()
-        self.assertEqual(c.send("/list_period_dungeon/dungeon/murodem/", "75")["list"], [])
+        lst = c.send("/list_period_dungeon/dungeon/murodem/", "75")["list"]
+        self.assertEqual([x["dungeon_id"] >= 1000000 for x in lst], [True])   # only the time-attack planet
 
 
 class Energy(unittest.TestCase):

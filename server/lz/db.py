@@ -126,6 +126,27 @@ CREATE TABLE IF NOT EXISTS referral_claims (   -- referral count rewards claimed
     ts       INTEGER NOT NULL,
     PRIMARY KEY (uid, num)
 );
+CREATE TABLE IF NOT EXISTS league_points (     -- lz/ranking.py: league points per weekly season
+    season   INTEGER NOT NULL,
+    uid      INTEGER NOT NULL,
+    point    INTEGER NOT NULL DEFAULT 0,
+    PRIMARY KEY (season, uid)
+);
+CREATE TABLE IF NOT EXISTS ta_records (        -- best time-attack clear per season and type (1/100 s)
+    season   INTEGER NOT NULL,
+    type     INTEGER NOT NULL,
+    uid      INTEGER NOT NULL,
+    clear_cs INTEGER NOT NULL,
+    ts       INTEGER NOT NULL,
+    PRIMARY KEY (season, type, uid)
+);
+CREATE TABLE IF NOT EXISTS ranking_claims (    -- season rewards claimed (183 / 188)
+    kind     TEXT NOT NULL,                     -- 'league' or 'time_attack1'..'time_attack3'
+    season   INTEGER NOT NULL,
+    uid      INTEGER NOT NULL,
+    ts       INTEGER NOT NULL,
+    PRIMARY KEY (kind, season, uid)
+);
 CREATE TABLE IF NOT EXISTS playing (
     uid          INTEGER PRIMARY KEY,
     dungeon_id   INTEGER NOT NULL,
