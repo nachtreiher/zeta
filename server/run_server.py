@@ -12,6 +12,7 @@ import os
 import socketserver
 import sys
 import threading
+import time
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -36,14 +37,30 @@ def log(line):
                 fh.write(text + "\n")
 
 
+def write_paced(out, data, chunk=65536, pause=0.01):
+    """Write data in small chunks with a short pause between them.
+
+    The Unity 4.6 WWW of the client can stall for ever (or report an error) when a large
+    UnityWeb bundle arrives at full local speed. A pace of about 6 MB/s was tested
+    to download all 316 bundles without a stall.
+    """
+    for i in range(0, len(data), chunk):
+        out.write(data[i:i + chunk])
+        if pause:
+            time.sleep(pause)
+
+
 def make_handler(app, cdn_root):
     class Handler(http.server.BaseHTTPRequestHandler):
-        def _send(self, status, data, ctype="application/json"):
+        def _send(self, status, data, ctype="application/json", paced=False):
             self.send_response(status)
             self.send_header("Content-Type", ctype)
             self.send_header("Content-Length", str(len(data)))
             self.end_headers()
-            self.wfile.write(data)
+            if paced:
+                write_paced(self.wfile, data)
+            else:
+                self.wfile.write(data)
 
         def _handle(self):
             port = self.server.server_address[1]
@@ -57,7 +74,7 @@ def make_handler(app, cdn_root):
                     with open(full, "rb") as fh:
                         data = fh.read()
                     log(f"CDN 200 {rel} ({len(data)} bytes)")
-                    return self._send(200, data, "application/octet-stream")
+                    return self._send(200, data, "application/octet-stream", paced=True)
                 log(f"CDN 404 {rel}")
                 return self._send(404, b"")
             status, data = app.handle_bytes(self.path)
