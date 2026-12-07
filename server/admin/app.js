@@ -138,7 +138,10 @@ function numField(label, value, min, max, attrs) {
 }
 
 // ---------------------------------------------------------------- router
-const pages = { overview: pageOverview, players: pagePlayers, mail: pageMail, events: pageEvents, login: pageLogin, news: pageNews };
+const pages = {
+  overview: pageOverview, players: pagePlayers, mail: pageMail, events: pageEvents, login: pageLogin, news: pageNews,
+  coupons: pageCoupons, notices: pageNotices, rankings: pageRankings, chat: pageChat,
+};
 
 async function route() {
   const parts = location.hash.replace(/^#\/?/, "").split("/");
@@ -173,7 +176,9 @@ async function pageOverview() {
       stat("Robots owned", fmt(o.robots)),
       stat("Gems held", fmt(o.gems)),
       stat("Gold held", fmt(o.gold)),
-      stat("Unclaimed mail", fmt(o.unread_mail))),
+      stat("Unclaimed mail", fmt(o.unread_mail)),
+      stat("VIP or VVIP now", fmt(o.vip)),
+      stat("In chat now", o.chat_online === null ? "off" : fmt(o.chat_online))),
     el("div", { class: "two" },
       el("div", { class: "card" }, el("div", { class: "row" }, el("h2", {}, "Recently played"), el("span", { class: "spacer" }),
         el("a", { href: "#/players" }, "All players")),
@@ -239,8 +244,8 @@ async function pagePlayer(uid, tab) {
   const p = await api("GET", `/api/players/${uid}`);
   const pilot = S.pilots[p.pilot];
   const tabs = [["resources", "Resources"], ["hangar", "Hangar", `${p.robots}/${p.inven_max}`], ["pilots", "Pilots", p.pilots_owned.length],
-    ["mail", "Mailbox", p.mail.length]];
-  const body = { resources: tabResources, hangar: tabHangar, pilots: tabPilots, mail: tabMail }[tab] || tabResources;
+    ["mail", "Mailbox", p.mail.length], ["more", "VIP and more"]];
+  const body = { resources: tabResources, hangar: tabHangar, pilots: tabPilots, mail: tabMail, more: tabMore }[tab] || tabResources;
   return el("div", {},
     el("div", { class: "small", style: { marginBottom: "12px" } }, el("a", { href: "#/players" }, "Back to players")),
     el("div", { class: "phead" },
@@ -250,6 +255,7 @@ async function pagePlayer(uid, tab) {
         el("div", { class: "muted" }, `ID ${p.uid} · pilot ${pilot ? pilot.name : p.pilot} · last seen ${ago(p.last_seen)} · joined ${when(p.created)}`),
         el("div", { class: "row small", style: { marginTop: "6px" } },
           el("span", { class: "pill" + (p.tutorial_clear ? " ok" : " warn") }, p.tutorial_clear ? "tutorial done" : "in tutorial"),
+          p.vip ? el("span", { class: "pill acc" }, p.vip === 2 ? "VVIP" : "VIP") : null,
           el("span", { class: "pill" }, `${p.login_days} login days`),
           el("span", { class: "pill" }, `${p.achievements} achievements`),
           el("span", { class: "pill" }, `${p.friends.length} friends`)))),
@@ -430,6 +436,41 @@ function tabMail(p) {
       el("button", { class: "btn sm danger", onclick: () => confirmBox("Delete mail?", "Remove this mail from the player's mailbox?", "Delete", async () => {
         if (await act(() => api("DELETE", `/api/mail/${m.id}`), "Mail deleted.")) rerender();
       }) }, "Delete"))) : el("div", { class: "empty" }, "The mailbox is empty.")));
+}
+
+const timeText = (cs) => `${Math.floor(cs / 6000)}:${pad(Math.floor(cs / 100) % 60)}.${pad(cs % 100)}`;
+const playerLink = (x) => el("a", { href: `#/players/${x.uid}` }, `${x.nick || "?"} (${x.uid})`);
+
+function tabMore(p) {
+  const now = Date.now();
+  const left = (end) => (end > now ? `ends ${when(end)}` : "off");
+  const [dL, days] = numField("Days", 7, 1, 3650);
+  const vip = (type, d, msg) => act(() => api("POST", `/api/players/${p.uid}/vip`, { type, days: d }), msg).then((ok) => ok && rerender());
+  const line = (label, value) => el("div", { class: "item" }, el("b", { style: { width: "190px", flex: "none" } }, label), el("div", {}, value));
+  const list = (xs, empty) => (xs.length ? xs.reduce((a, x, i) => a.concat(i ? [", ", x] : [x]), []) : el("span", { class: "muted" }, empty));
+  return el("div", {},
+    el("div", { class: "card" }, el("h2", {}, "VIP service"),
+      line("VIP", left(p.vip_end)),
+      line("VVIP", left(p.vvip_end)),
+      el("div", { class: "row", style: { marginTop: "12px" } }, dL,
+        el("button", { class: "btn", style: { alignSelf: "flex-end" }, onclick: () => vip(1, days.value, `VIP +${days.value} days.`) }, "Add VIP days"),
+        el("button", { class: "btn", style: { alignSelf: "flex-end" }, onclick: () => vip(2, days.value, `VVIP +${days.value} days.`) }, "Add VVIP days"),
+        el("span", { class: "spacer" }),
+        p.vip_end > now ? el("button", { class: "btn danger", style: { alignSelf: "flex-end" }, onclick: () => vip(1, 0, "VIP ended.") }, "End VIP") : null,
+        p.vvip_end > now ? el("button", { class: "btn danger", style: { alignSelf: "flex-end" }, onclick: () => vip(2, 0, "VVIP ended.") }, "End VVIP") : null),
+      el("div", { class: "note", style: { marginTop: "10px" } }, "VIP time waits while VVIP runs. The game shows the change after its next refresh.")),
+    el("div", { class: "card" }, el("h2", {}, "Referral"),
+      line("Referred by", p.referred_by ? playerLink(p.referred_by) : el("span", { class: "muted" }, "nobody")),
+      line(`Players referred (${p.referrals.length})`, list(p.referrals.map(playerLink), "none")),
+      line("Count rewards claimed", list(p.referral_rewards.map(String), "none"))),
+    el("div", { class: "card" }, el("h2", {}, "Rankings this week"),
+      line("League", p.league.rank ? `rank ${p.league.rank}, ${fmt(p.league.points)} points` : el("span", { class: "muted" }, "no points")),
+      Object.entries(p.time_attack).map(([t, x]) => line(`Time attack ${["", "Rank 50", "Rank 100", "no limit"][t]}`,
+        x.rank ? `rank ${x.rank}, ${timeText(x.time_cs)}` : el("span", { class: "muted" }, "no record")))),
+    el("div", { class: "card" }, el("h2", {}, "Other"),
+      line("Coupons used", list(p.coupons.map((c) => `${c.code} (${when(c.ts)})`), "none")),
+      line("Shop rewards claimed", list(p.social, "none")),
+      line("Game data transfer", p.transfer_open ? "open: the player can move to a new device" : "closed")));
 }
 
 // ---------------------------------------------------------------- mail
@@ -619,6 +660,60 @@ function wholeNumber(input, name) {
   return v;
 }
 
+// "When" fields shared by events, coupons and image notices: on dates, every week or always.
+// read() returns the timing keys of events.json or throws an Error with a message for the user.
+function timingFields(e0, day) {
+  const mode0 = e0.always ? "always" : e0.days ? "weekly" : "dates";
+  const radios = {};
+  const modeRow = el("div", { class: "row" }, [["dates", "On dates"], ["weekly", "Every week"], ["always", "Always"]].map(([k, t]) => {
+    radios[k] = el("input", { type: "radio", name: "when", checked: k === mode0 });
+    return el("label", { class: "check" }, radios[k], t);
+  }));
+  const split = (s) => (s || "").trim().split(/\s+/);
+  const [sd0, st0] = e0.start ? split(e0.start) : [day];
+  const [ed0, et0] = e0.end ? split(e0.end) : [day];
+  const sd = el("input", { type: "date", value: sd0 }), st = el("input", { type: "time", value: st0 || "00:00" });
+  const ed = el("input", { type: "date", value: ed0 }), et = el("input", { type: "time", value: et0 || "23:59" });
+  const wd = WEEK.map((n, i) => el("input", { type: "checkbox", checked: e0.days ? e0.days.includes(i + 1) : i + 1 === isoDay(dateOf(day)) }));
+  const wf = el("input", { type: "time", value: e0.from || "" }), wt = el("input", { type: "time", value: e0.to || "" });
+  const datesBox = el("div", { class: "row" },
+    el("label", { class: "f" }, "Starts", el("div", { class: "row" }, sd, st)),
+    el("label", { class: "f" }, "Ends", el("div", { class: "row" }, ed, et)));
+  const weekBox = el("div", {},
+    el("div", { class: "row" }, WEEK.map((n, i) => el("label", { class: "check" }, wd[i], n))),
+    el("div", { class: "row", style: { marginTop: "8px" } }, el("label", { class: "f" }, "From (empty: all day)", wf), el("label", { class: "f" }, "To", wt)));
+  const alwaysBox = el("div", { class: "note" }, "On all the time, until you delete it.");
+  const syncMode = () => {
+    datesBox.style.display = radios.dates.checked ? "" : "none";
+    weekBox.style.display = radios.weekly.checked ? "" : "none";
+    alwaysBox.style.display = radios.always.checked ? "" : "none";
+  };
+  Object.values(radios).forEach((r) => r.addEventListener("change", syncMode));
+  syncMode();
+  const read = () => {
+    if (radios.always.checked) return { always: true };
+    if (radios.weekly.checked) {
+      const days = wd.map((c, i) => (c.checked ? i + 1 : 0)).filter(Boolean);
+      if (!days.length) throw new Error("Choose at least one day of the week.");
+      const t = { days };
+      if (wf.value) t.from = wf.value;
+      if (wt.value) t.to = wt.value;
+      return t;
+    }
+    if (!sd.value || !ed.value) throw new Error("Choose the start and end dates.");
+    if (`${ed.value} ${et.value || "23:59"}` <= `${sd.value} ${st.value || "00:00"}`) throw new Error("The end must come after the start.");
+    // a bare start date means 00:00, a bare end date means the end of that day
+    return { start: st.value && st.value !== "00:00" ? `${sd.value} ${st.value}` : sd.value,
+      end: et.value && et.value !== "23:59" ? `${ed.value} ${et.value}` : ed.value };
+  };
+
+  return {
+    node: el("div", {}, modeRow, el("div", { style: { marginTop: "10px" } }, datesBox, weekBox, alwaysBox),
+      el("div", { class: "note", style: { marginTop: "10px" } }, "Times are this computer's local time. Players see changes at their next login.")),
+    read,
+  };
+}
+
 // Add (item null) or change an event. day = "YYYY-MM-DD" that a new event starts on.
 function eventForm(data, item, day) {
   const e0 = item ? item.e : {};
@@ -675,57 +770,14 @@ function eventForm(data, item, day) {
   };
   kindSel.addEventListener("change", drawKind);
   drawKind();
-
-  const mode0 = e0.always ? "always" : e0.days ? "weekly" : "dates";
-  const radios = {};
-  const modeRow = el("div", { class: "row" }, [["dates", "On dates"], ["weekly", "Every week"], ["always", "Always"]].map(([k, t]) => {
-    radios[k] = el("input", { type: "radio", name: "when", checked: k === mode0 });
-    return el("label", { class: "check" }, radios[k], t);
-  }));
-  const split = (s) => (s || "").trim().split(/\s+/);
-  const [sd0, st0] = e0.start ? split(e0.start) : [day];
-  const [ed0, et0] = e0.end ? split(e0.end) : [day];
-  const sd = el("input", { type: "date", value: sd0 }), st = el("input", { type: "time", value: st0 || "00:00" });
-  const ed = el("input", { type: "date", value: ed0 }), et = el("input", { type: "time", value: et0 || "23:59" });
-  const wd = WEEK.map((n, i) => el("input", { type: "checkbox", checked: e0.days ? e0.days.includes(i + 1) : i + 1 === isoDay(dateOf(day)) }));
-  const wf = el("input", { type: "time", value: e0.from || "" }), wt = el("input", { type: "time", value: e0.to || "" });
-  const datesBox = el("div", { class: "row" },
-    el("label", { class: "f" }, "Starts", el("div", { class: "row" }, sd, st)),
-    el("label", { class: "f" }, "Ends", el("div", { class: "row" }, ed, et)));
-  const weekBox = el("div", {},
-    el("div", { class: "row" }, WEEK.map((n, i) => el("label", { class: "check" }, wd[i], n))),
-    el("div", { class: "row", style: { marginTop: "8px" } }, el("label", { class: "f" }, "From (empty: all day)", wf), el("label", { class: "f" }, "To", wt)));
-  const alwaysBox = el("div", { class: "note" }, "On all the time, until you delete it.");
-  const syncMode = () => {
-    datesBox.style.display = radios.dates.checked ? "" : "none";
-    weekBox.style.display = radios.weekly.checked ? "" : "none";
-    alwaysBox.style.display = radios.always.checked ? "" : "none";
-  };
-  Object.values(radios).forEach((r) => r.addEventListener("change", syncMode));
-  syncMode();
-  const timing = () => {
-    if (radios.always.checked) return { always: true };
-    if (radios.weekly.checked) {
-      const days = wd.map((c, i) => (c.checked ? i + 1 : 0)).filter(Boolean);
-      if (!days.length) throw new Error("Choose at least one day of the week.");
-      const t = { days };
-      if (wf.value) t.from = wf.value;
-      if (wt.value) t.to = wt.value;
-      return t;
-    }
-    if (!sd.value || !ed.value) throw new Error("Choose the start and end dates.");
-    if (`${ed.value} ${et.value || "23:59"}` <= `${sd.value} ${st.value || "00:00"}`) throw new Error("The event must end after it starts.");
-    // a bare start date means 00:00, a bare end date means the end of that day
-    return { start: st.value && st.value !== "00:00" ? `${sd.value} ${st.value}` : sd.value,
-      end: et.value && et.value !== "23:59" ? `${ed.value} ${et.value}` : ed.value };
-  };
+  const timing = timingFields(e0, day);
 
   const save = async (close) => {
     const kind = kindSel.value;
     const out = Object.assign({}, e0);
     for (const k of ["always", "start", "end", "days", "from", "to", "planet"]) delete out[k];
     try {
-      Object.assign(out, read(), timing());
+      Object.assign(out, read(), timing.read());
     } catch (err) {
       return toast(err.message, true);
     }
@@ -738,8 +790,7 @@ function eventForm(data, item, day) {
   modal(item ? "Change event" : "Add event", el("div", {},
     el("label", { class: "f", style: { marginBottom: "12px" } }, "Kind of event", kindSel),
     fields,
-    el("h3", { style: { marginTop: "16px" } }, "When"), modeRow, el("div", { style: { marginTop: "10px" } }, datesBox, weekBox, alwaysBox),
-    el("div", { class: "note", style: { marginTop: "10px" } }, "Times are this computer's local time. Players see changes at their next login.")),
+    el("h3", { style: { marginTop: "16px" } }, "When"), timing.node),
   (close) => [
     el("button", { class: "btn", onclick: close }, "Cancel"),
     el("button", { class: "btn primary", onclick: () => save(close) }, item ? "Save" : "Add"),
@@ -1007,6 +1058,229 @@ async function pageEventsFile() {
       el("div", {},
         el("div", { class: "card" }, el("h2", {}, "Live now"), live),
         help.length ? el("div", { class: "card" }, el("h2", {}, "How the file works"), el("ul", { class: "help", style: { paddingLeft: "18px", margin: 0 } }, help.map((h) => el("li", {}, h)))) : null)));
+}
+
+// ---------------------------------------------------------------- reward fields (coupons)
+// A reward as in events.json: [type, number] or [5, copies, robot id, level].
+function rewardFields(r0) {
+  r0 = r0 || [3, 10];
+  const type = selectBox(Object.entries(S.meta.reward_types), r0[0]);
+  const isRobot = r0[0] === 5;
+  const [amL, amount] = numField("Amount", isRobot ? 100 : r0[1], 1);
+  let robot = isRobot ? S.robots[r0[2]] || null : null;
+  const [lvL, level] = numField("Level", isRobot ? r0[3] || 1 : 1, 1, robot ? robot.max_lv : 99);
+  const [cpL, copies] = numField("Copies", isRobot ? r0[1] : 1, 1, 50);
+  const head = el("div", { class: "chosen", style: { margin: "10px 0" } });
+  const drawHead = () => {
+    head.innerHTML = "";
+    if (robot) head.append(robotImg(robot.id), el("div", {}, el("b", {}, robot.name), el("div", {}, stars(robot.rare)), el("div", { class: "muted small" }, `max Lv ${robot.max_lv}`)));
+    else head.append(el("span", { class: "muted" }, "Pick a robot below."));
+  };
+  drawHead();
+  const picker = robotPicker((x) => {
+    robot = x;
+    level.max = x.max_lv;
+    if (+level.value > x.max_lv) level.value = x.max_lv;
+    drawHead();
+    picker.querySelectorAll(".pick").forEach((q) => q.classList.toggle("on", q.title.startsWith(`#${x.id} `)));
+  }, robot && robot.id);
+  const robotBox = el("div", {}, head, el("div", { class: "row", style: { marginBottom: "10px" } }, lvL, cpL), picker);
+  const amountBox = el("div", { style: { marginTop: "10px" } }, amL);
+  const sync = () => {
+    amountBox.style.display = type.value === "5" ? "none" : "";
+    robotBox.style.display = type.value === "5" ? "" : "none";
+  };
+  type.addEventListener("change", sync);
+  sync();
+  return {
+    node: el("div", {}, el("label", { class: "f" }, "Reward", type), amountBox, robotBox),
+    read: () => {
+      if (type.value === "5") {
+        if (!robot) throw new Error("Pick a robot.");
+        const lv = wholeNumber(level, "The level"), n = wholeNumber(copies, "The copies");
+        if (lv < 1 || lv > robot.max_lv) throw new Error(`The level must be between 1 and ${robot.max_lv}.`);
+        if (n < 1 || n > 50) throw new Error("The copies must be between 1 and 50.");
+        return [5, n, robot.id, lv];
+      }
+      const a = wholeNumber(amount, "The amount");
+      if (a < 1) throw new Error("The amount must be above 0.");
+      return [+type.value, a];
+    },
+  };
+}
+
+// A list page for one events.json list (coupons, image notices): rows, plus a form to add or change one.
+function listCard(data, key, rows, emptyText) {
+  return el("div", { class: "card" }, (data[key] || []).length ? (data[key] || []).map((e, idx) => rows(e, idx))
+    : el("div", { class: "empty" }, emptyText));
+}
+
+async function saveListItem(data, key, idx, value, msg) {
+  const d = structuredClone(data);
+  if (!Array.isArray(d[key])) d[key] = [];
+  if (idx === null) d[key].push(value);
+  else if (value === null) d[key].splice(idx, 1);
+  else d[key][idx] = value;
+  return saveEvents(d, msg);
+}
+
+// ---------------------------------------------------------------- coupons
+async function pageCoupons() {
+  const ev = await loadEvents();
+  const data = ev.data;
+  const live = new Set((ev.active.coupons || []).map((c) => c.code));
+  const row = (e, idx) => {
+    const code = String(e.code || "").toUpperCase();
+    const used = ev.coupon_uses[code] || 0;
+    return el("div", { class: "item" },
+      el("div", { style: { flex: 1 } },
+        el("b", {}, code, " "), el("span", { class: "pill" + (live.has(code) ? " ok" : "") }, live.has(code) ? "open now" : "closed"),
+        el("div", { class: "muted small" }, [rewardText(e.reward), `used ${used}${e.uses ? " of " + e.uses : ""} times`, timingText(e)].join(" · "))),
+      el("button", { class: "btn sm", onclick: () => couponForm(data, e, idx) }, "Change"),
+      el("button", { class: "btn sm danger", onclick: () => confirmBox("Delete coupon?", `Delete the coupon ${code}? Players can no longer redeem it.`, "Delete",
+        async () => { if (await saveListItem(data, "coupons", idx, null, "Coupon deleted.")) rerender(); }) }, "Delete"));
+  };
+  return el("div", {},
+    el("h1", {}, "Coupons"),
+    el("p", { class: "sub" }, "Codes that players type in Shop > Coupon. Each player can redeem a code once. The shop shows the coupon menu only while a coupon is open."),
+    el("div", { class: "row", style: { marginBottom: "12px" } }, el("span", { class: "spacer" }),
+      el("button", { class: "btn primary", onclick: () => couponForm(data, null, null) }, "Add coupon")),
+    listCard(data, "coupons", row, "No coupon yet."));
+}
+
+function couponForm(data, e0, idx) {
+  e0 = e0 || {};
+  const code = el("input", { value: e0.code ? String(e0.code).toUpperCase() : "", maxlength: 10, placeholder: "e.g. WELCOME26", style: { textTransform: "uppercase" } });
+  const [usL, uses] = numField("Redemptions allowed in total (0 = no limit)", e0.uses || 0, 0);
+  const reward = rewardFields(e0.reward);
+  const timing = timingFields(e0, ymd(new Date()));
+  const save = async (close) => {
+    const out = Object.assign({}, e0);
+    for (const k of ["always", "start", "end", "days", "from", "to"]) delete out[k];
+    try {
+      const c = code.value.trim().toUpperCase();
+      if (!/^[A-Z0-9]{9,10}$/.test(c)) throw new Error("The code must have 9 or 10 letters and digits (the game needs at least 9).");
+      const others = (data.coupons || []).filter((x, i) => i !== idx).map((x) => String(x.code).toUpperCase());
+      if (others.includes(c)) throw new Error(`The code ${c} is already used.`);
+      Object.assign(out, { code: c, reward: reward.read(), uses: wholeNumber(uses, "The redemptions") }, timing.read());
+      if (!out.uses) delete out.uses;
+    } catch (err) {
+      return toast(err.message, true);
+    }
+    if (await saveListItem(data, "coupons", idx, out, idx === null ? "Coupon added." : "Coupon saved.")) { close(); rerender(); }
+  };
+  modal(idx === null ? "Add coupon" : "Change coupon", el("div", {},
+    el("div", { class: "row", style: { marginBottom: "12px" } }, el("label", { class: "f" }, "Code", code), usL),
+    reward.node,
+    el("h3", { style: { marginTop: "16px" } }, "Open"), timing.node),
+  (close) => [
+    el("button", { class: "btn", onclick: close }, "Cancel"),
+    el("button", { class: "btn primary", onclick: () => save(close) }, idx === null ? "Add" : "Save"),
+  ]);
+}
+
+// ---------------------------------------------------------------- image notices
+async function pageNotices() {
+  const ev = await loadEvents();
+  const data = ev.data;
+  const row = (e, idx) => el("div", { class: "item" },
+    el("img", { src: e.image, alt: "", style: { width: "48px", height: "72px", objectFit: "cover", flex: "none", border: "1px solid #ccc" } }),
+    el("div", { style: { flex: 1, minWidth: 0 } }, el("b", { style: { wordBreak: "break-all" } }, e.image),
+      el("div", { class: "muted small", style: { wordBreak: "break-all" } }, [e.link ? `opens ${e.link}` : "a tap opens the picture", timingText(e)].join(" · "))),
+    el("button", { class: "btn sm", onclick: () => noticeForm(data, e, idx) }, "Change"),
+    el("button", { class: "btn sm danger", onclick: () => confirmBox("Delete picture?", "Remove this picture from the lobby popup?", "Delete",
+      async () => { if (await saveListItem(data, "image_notices", idx, null, "Picture deleted.")) rerender(); }) }, "Delete"));
+  return el("div", {},
+    el("h1", {}, "Image notices"),
+    el("p", { class: "sub" }, "Pictures shown in a popup when the lobby opens, at most once a day per player (the player can also hide them for the day)."),
+    el("div", { class: "row", style: { marginBottom: "12px" } }, el("span", { class: "spacer" }),
+      el("button", { class: "btn primary", onclick: () => noticeForm(data, null, null) }, "Add picture")),
+    listCard(data, "image_notices", row, "No picture. The game skips the popup."));
+}
+
+function noticeForm(data, e0, idx) {
+  e0 = e0 || {};
+  const image = el("input", { value: e0.image || "", placeholder: "http://HOST/notice/1.png", style: { width: "100%" } });
+  const link = el("input", { value: e0.link || "", placeholder: "Empty: a tap opens the picture", style: { width: "100%" } });
+  const timing = timingFields(e0, ymd(new Date()));
+  const save = async (close) => {
+    const out = Object.assign({}, e0);
+    for (const k of ["always", "start", "end", "days", "from", "to", "link"]) delete out[k];
+    try {
+      const img = image.value.trim(), ln = link.value.trim();
+      if (!/^https?:\/\//.test(img)) throw new Error("The picture address must start with http://.");
+      if (ln && !ln.startsWith("http://")) throw new Error("The link must start with http:// (the game breaks https:// links).");
+      out.image = img;
+      if (ln) out.link = ln;
+      Object.assign(out, timing.read());
+    } catch (err) {
+      return toast(err.message, true);
+    }
+    if (await saveListItem(data, "image_notices", idx, out, idx === null ? "Picture added." : "Picture saved.")) { close(); rerender(); }
+  };
+  modal(idx === null ? "Add picture" : "Change picture", el("div", {},
+    el("label", { class: "f", style: { marginBottom: "10px" } }, "Picture address (576 x 864 pixels)", image),
+    el("div", { class: "note", style: { marginBottom: "12px" } }, "A picture can go in server/cdn/, for example server/cdn/notice/1.png is http://HOST/notice/1.png."),
+    el("label", { class: "f" }, "Link opened by a tap", link),
+    el("h3", { style: { marginTop: "16px" } }, "Shown"), timing.node),
+  (close) => [
+    el("button", { class: "btn", onclick: close }, "Cancel"),
+    el("button", { class: "btn primary", onclick: () => save(close) }, idx === null ? "Add" : "Save"),
+  ]);
+}
+
+// ---------------------------------------------------------------- rankings
+async function pageRankings() {
+  const r = await api("GET", "/api/rankings");
+  const span = (x) => `${when(x.start)} to ${when(x.end)}`;
+  const table = (x, head, show) => (x.top.length ? el("table", {},
+    el("thead", {}, el("tr", {}, el("th", { class: "num" }, "Rank"), el("th", {}, "Player"), el("th", { class: "num" }, head))),
+    el("tbody", {}, x.top.map((t) => el("tr", { class: "click", onclick: () => { location.hash = `#/players/${t.uid}`; } },
+      el("td", { class: "num" }, t.rank), el("td", {}, `${t.nick} `, el("span", { class: "muted small" }, t.uid)), el("td", { class: "num" }, show(t.value))))))
+    : el("div", { class: "empty" }, "Nobody yet."));
+  const league = (x, title) => el("div", { class: "card" }, el("h2", {}, title), el("p", { class: "muted small" }, span(x)), table(x, "Points", fmt));
+  const taName = { 1: `Rank ${r.ta_limits[1]} limit`, 2: `Rank ${r.ta_limits[2]} limit`, 3: "No limit" };
+  const ta = (x, title) => el("div", { class: "card" }, el("h2", {}, `${title}: ${x.planet}`),
+    el("p", { class: "muted small" }, span(x.types[1])),
+    el("div", { class: "grid", style: { gridTemplateColumns: "repeat(auto-fit, minmax(240px, 1fr))" } },
+      Object.entries(x.types).map(([t, y]) => el("div", {}, el("h3", {}, taName[t]), table(y, "Time", timeText)))));
+  return el("div", {},
+    el("h1", {}, "Rankings"),
+    el("p", { class: "sub" }, "Weekly seasons in Korean time: the league ends on Monday at 17:00, time attack on Tuesday at 17:00. The rank of the last season decides the reward that players claim in game. Dates below are this computer's local time."),
+    el("div", { class: "two" }, league(r.league[0], "League, this season"), league(r.league[1], "League, last season")),
+    ta(r.time_attack[0], "Time attack, this season"),
+    ta(r.time_attack[1], "Time attack, last season"));
+}
+
+// ---------------------------------------------------------------- chat
+async function pageChat() {
+  const c = await api("GET", "/api/chat");
+  if (!c.running) return el("div", {}, el("h1", {}, "Chat"), el("div", { class: "card" }, "The chat server is not running."));
+  const from = el("input", { value: "GM", maxlength: 16 });
+  const text = el("input", { maxlength: 255, placeholder: "Message to every channel", style: { flex: 1 } });
+  const send = async () => {
+    if (!text.value.trim()) return toast("Write a message.", true);
+    const r = await act(() => api("POST", "/api/chat", { text: text.value, from: from.value }));
+    if (r) { toast(`Sent to ${r.sent} connected player${r.sent === 1 ? "" : "s"}.`); rerender(); }
+  };
+  text.addEventListener("keydown", (e) => { if (e.key === "Enter") send(); });
+  const channels = Object.entries(c.channels);
+  const online = channels.reduce((a, [, n]) => a + n, 0);
+  return el("div", {},
+    el("h1", {}, "Chat"),
+    el("p", { class: "sub" }, `${online} player${online === 1 ? "" : "s"} connected` + (channels.length ? `: ${channels.map(([ch, n]) => `channel ${ch} (${n})`).join(", ")}` : ".")),
+    el("div", { class: "card" }, el("h2", {}, "Send to all channels"),
+      el("div", { class: "row" }, el("label", { class: "f" }, "From", from), el("label", { class: "f", style: { flex: 1 } }, "Message", text),
+        el("button", { class: "btn primary", style: { alignSelf: "flex-end" }, onclick: send }, "Send")),
+      el("div", { class: "note", style: { marginTop: "8px" } }, "Only players with the game open get the message. It is not kept for players who connect later.")),
+    el("div", { class: "card" }, el("div", { class: "row" }, el("h2", {}, "Recent messages"), el("span", { class: "spacer" }),
+      el("button", { class: "btn sm", onclick: rerender }, "Refresh")),
+      c.recent.length ? c.recent.map((m) => el("div", { class: "item" },
+        el("span", { class: "muted small", style: { width: "150px", flex: "none" } }, when(m.ts)),
+        el("span", { class: "pill" }, m.channel ? `ch ${m.channel}` : "all"),
+        el("b", {}, m.uid ? el("a", { href: `#/players/${m.uid}` }, m.nick) : m.nick),
+        el("span", { style: { flex: 1 } }, m.text)))
+        : el("div", { class: "empty" }, "No message since the server started.")));
 }
 
 // ---------------------------------------------------------------- start

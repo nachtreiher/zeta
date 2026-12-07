@@ -15,10 +15,12 @@ frame (server -> client):
 The client reads one frame per socket read and drops the rest of that read, so each connection
 sends its frames with a short pause between them.
 """
+import collections
 import queue
 import socket
 import struct
 import threading
+import time
 
 PORT = 6060
 DEFAULT_CHANNEL = 10        # Chat_Manager.StartChatting
@@ -27,6 +29,7 @@ JOIN_KEY = b"\x01\x03\x05\x07"
 TYPE_CHAT = 1
 TYPE_CAPSULE = 2
 FRAME_GAP_S = 0.15
+RECENT = 100                # messages kept for the admin panel
 
 
 def cut(text, limit=255):
@@ -96,6 +99,7 @@ class ChatHub:
         self.lock = threading.Lock()
         self.conns = set()
         self.channels = {}          # uid -> channel
+        self.recent = collections.deque(maxlen=RECENT)   # (ms, channel or 0 = all, uid, nick, message)
         self.sock = None
 
     # ------------------------------------------------------------------ state
@@ -118,8 +122,28 @@ class ChatHub:
             targets = [c for c in self.conns if c.channel == channel]
         for c in targets:
             c.send(frame)
+        self.recent.append((int(time.time() * 1000), channel, uid, nick, message))
         self.log(f"chat [{channel}] {nick}: {message}")
         return channel
+
+    def broadcast(self, nick, message):
+        """A message to every channel (admin panel). The client reads the sender uid only for a debug log."""
+        frame = chat_frame(0, nick, message)
+        with self.lock:
+            targets = list(self.conns)
+        for c in targets:
+            c.send(frame)
+        self.recent.append((int(time.time() * 1000), 0, 0, nick, message))
+        self.log(f"chat [all] {nick}: {message}")
+        return len(targets)
+
+    def online(self):
+        """{channel: connections}."""
+        with self.lock:
+            out = {}
+            for c in self.conns:
+                out[c.channel] = out.get(c.channel, 0) + 1
+            return out
 
     def announce(self, entries):
         """Capsule announcements ("{0} acquired {1}* {2} from Rare Capsule.") to every channel."""

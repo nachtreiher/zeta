@@ -1,4 +1,4 @@
-"""Admin panel API (lz/admin.py): player edits, robots, pilots, mail, events.json."""
+"""Admin panel API (lz/admin.py): player edits, robots, pilots, VIP, mail, events.json, rankings, chat."""
 import json
 import os
 import sys
@@ -7,7 +7,8 @@ import unittest
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
-from lz import admin  # noqa: E402
+from lz import admin, handlers, ranking  # noqa: E402
+from lz.chat import ChatHub  # noqa: E402
 from lz.events import Events  # noqa: E402
 from tests.test_flow import GD, Client, create_character, new_app  # noqa: E402
 
@@ -185,6 +186,49 @@ class EventsFile(unittest.TestCase):
         live = api.handle("GET", "/api/events")[1]["active"]["coupons"]
         self.assertEqual(live, [{"code": "WELCOME26", "reward": [3, 10, 0, 0], "uses": 0, "used": 1,
                                  "end_ts": live[0]["end_ts"]}])
+
+
+class NewFeatures(unittest.TestCase):
+    def test_vip_add_and_end(self):
+        app, c, api, uid = setup()
+        day = handlers.DAY_MS
+        st, p = api.handle("POST", f"/api/players/{uid}/vip", {"type": 1, "days": 7})
+        self.assertEqual(st, 200, p)
+        self.assertLess(abs(p["vip_end"] - api.clock() - 7 * day), 60_000)
+        p = api.handle("POST", f"/api/players/{uid}/vip", {"type": 2, "days": 3})[1]
+        self.assertEqual(p["vip"], 2)
+        self.assertGreater(p["vip_end"], p["vvip_end"])   # VIP waits behind VVIP
+        p = api.handle("POST", f"/api/players/{uid}/vip", {"type": 2, "days": 0})[1]
+        self.assertEqual((p["vip"], p["vvip_end"]), (1, 0))
+        self.assertLessEqual(p["vip_end"] - api.clock(), 7 * day)   # the waiting part is given back
+        p = api.handle("POST", f"/api/players/{uid}/vip", {"type": 1, "days": 0})[1]
+        self.assertEqual(p["vip"], 0)
+        self.assertEqual(api.handle("POST", f"/api/players/{uid}/vip", {"type": 3, "days": 1})[0], 400)
+
+    def test_player_extras_and_rankings(self):
+        app, c, api, uid = setup()
+        c.send("/youtube_event/event/murodem/", "308")
+        ranking.add_points(app.db, uid, ranking.season(ranking.LEAGUE, api.clock()), 25)
+        p = api.handle("GET", f"/api/players/{uid}")[1]
+        self.assertEqual(p["social"], ["Video"])
+        self.assertEqual(p["league"], {"points": 25, "rank": 1})
+        self.assertEqual((p["referred_by"], p["referrals"], p["coupons"]), (None, [], []))
+        r = api.handle("GET", "/api/rankings")[1]
+        self.assertEqual(r["league"][0]["top"], [{"uid": uid, "nick": "Alpha", "value": 25, "rank": 1}])
+        self.assertEqual(r["league"][1]["top"], [])
+        self.assertNotIn(r["time_attack"][0]["planet"], ("", "Time Attack"))
+
+    def test_chat_broadcast(self):
+        app = setup()
+        api = admin.AdminApi(app[0].db, GD, app[0].events, log=lambda *_: None, chat=ChatHub(log=lambda *_: None))
+        self.assertEqual(api.handle("POST", "/api/chat", {"text": " "})[0], 400)
+        self.assertEqual(api.handle("POST", "/api/chat", {"text": "x" * 256})[0], 400)
+        st, out = api.handle("POST", "/api/chat", {"text": "Server restart in 5 minutes"})
+        self.assertEqual((st, out), (200, {"sent": 0}))
+        recent = api.handle("GET", "/api/chat")[1]["recent"]
+        self.assertEqual((recent[0]["nick"], recent[0]["text"], recent[0]["channel"]),
+                         ("GM", "Server restart in 5 minutes", 0))
+        self.assertEqual(setup()[2].handle("POST", "/api/chat", {"text": "x"})[0], 400)   # no chat server
 
 
 class Meta(unittest.TestCase):

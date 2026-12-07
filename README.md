@@ -20,7 +20,7 @@ In 2015, the game was shutdown and removed from app stores.
 ## Highlights
 
 - **100% coverage** of all server-side functions.
-- **Administrator panel**: Allows you to manage all players on your server, events/login rewards, send mails with gifts, etc. from a web page.
+- **Administrator panel**: Allows you to manage all players on your server (resources, robots, pilots, VIP), events/login rewards, coupons, lobby pictures, send mails with gifts, see the rankings, send chat messages, etc. from a web page.
 - **Client patcher**: Modifies a [legitimate 1.5.2.0 LINEZETA APK](client/LINEZETA_1.5.2.0.apk) to connect to the new server.
 - The in-game purchases that required real money (gem stones, VIP, etc.) are now **completely free**.
 

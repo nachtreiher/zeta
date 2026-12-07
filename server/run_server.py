@@ -117,7 +117,7 @@ def main():
         log(f"listening on :{port}")
     log(f"chat on :{chat.serve()}")
     if args.admin_port:
-        admin.serve(admin.AdminApi(db, gd, events, log=log), args.admin_port)
+        admin.serve(admin.AdminApi(db, gd, events, log=log, chat=chat), args.admin_port)
         log(f"admin panel on http://127.0.0.1:{args.admin_port}/")
     threading.Event().wait()
 

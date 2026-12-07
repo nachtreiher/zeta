@@ -1,4 +1,4 @@
-"""Admin panel: a local web UI for players, robots (ZMs), pilots, mail and events.json.
+"""Admin panel: a local web UI for players, robots (ZMs), pilots, VIP, mail, events.json, rankings and chat.
 
 Served by run_server.py on http://127.0.0.1:8190/ (or standalone: python server/admin.py).
 AdminApi.handle() is transport independent so it can be tested directly; serve() adds HTTP.
@@ -16,7 +16,7 @@ import socketserver
 import threading
 import urllib.parse
 
-from . import handlers
+from . import handlers, ranking
 from .app import Ctx
 from .dungeon import robot_level_to_exp
 from .events import Events, kst, occurrences
@@ -36,6 +36,8 @@ PLANET_CATEGORIES = {0: "Normal", 1: "Special", 5: "Normal 2", 6: "Normal 3"}   
 PLUS_KEYS = ("reinforce_hp", "reinforce_atk", "reinforce_rec")
 MAX_BATCH = 50
 COUPON_CODE = re.compile(r"[A-Z0-9]{9,10}")   # Lobby_Static_Coupon: upper case, sent only when longer than 8, cut at 10
+SOCIAL_NAMES = {"facebook": "Facebook", "twitter": "Twitter", "youtube": "Video", "review": "Store review"}
+CHAT_NICK = 16
 
 
 class ApiError(Exception):
@@ -71,8 +73,8 @@ def _int(value, name, lo=None, hi=None):
 
 
 class AdminApi:
-    def __init__(self, db, gd, events, log=print, clock=None):
-        self.db, self.gd, self.events, self.log = db, gd, events, log
+    def __init__(self, db, gd, events, log=print, clock=None, chat=None):
+        self.db, self.gd, self.events, self.log, self.chat = db, gd, events, log, chat
         self.clock = clock or handlers.now_ms
         s = load_strings()
         self.robots = {i: {"id": i, "name": plain(s.get(1000000 + i)) or f"#{i}", "rare": m["rare"],
@@ -83,6 +85,8 @@ class AdminApi:
         self.pilots = {i: {"id": i, "name": plain(s.get(1710000 + i)) or f"Pilot {i}", "price": price,
                            "skill": plain(s.get(1720000 + i))}
                        for i, price in gd.pilot_price.items()}
+        self.ta_names = {d: plain(s.get(1500000 + d - ranking.TA_BASE)) or f"Planet {d - ranking.TA_BASE}"
+                         for d in ranking.ta_planets(gd)}   # 1500000 + d itself is only "Time Attack"
         self.planets = [{"id": d, "name": plain(s.get(1500000 + d)) or f"Planet {d}", "category": d // 1000}
                         for d in sorted(gd.dungeon.dungeons) if d % 10 == 0 and d // 1000 in PLANET_CATEGORIES]
 
@@ -100,12 +104,16 @@ class AdminApi:
             ("POST", r"/api/players/(\d+)", self.update_player),
             ("POST", r"/api/players/(\d+)/robots", self.add_robots),
             ("POST", r"/api/players/(\d+)/pilots", self.set_pilot),
+            ("POST", r"/api/players/(\d+)/vip", self.set_vip),
             ("POST", r"/api/robots/(\d+)", self.update_robot),
             ("DELETE", r"/api/robots/(\d+)", self.delete_robot),
             ("POST", r"/api/mail", self.send_mail),
             ("DELETE", r"/api/mail/(\d+)", self.delete_mail),
             ("GET", r"/api/events", self.get_events),
             ("PUT", r"/api/events", self.put_events),
+            ("GET", r"/api/rankings", self.rankings),
+            ("GET", r"/api/chat", self.get_chat),
+            ("POST", r"/api/chat", self.send_chat),
         ]
         for m, pattern, fn in routes:
             hit = re.fullmatch(pattern, path)
@@ -167,7 +175,7 @@ class AdminApi:
                 "energy": energy, "energy_max": emax, "helper_point": u["helper_point"], "ticket": u["ticket"],
                 "zeta_ticket": u["zeta_ticket"], "robots": counts["robots"], "inven_max": u["inven_max"],
                 "unread": counts["unread"], "last_seen": u["last_seen_ts"], "created": u["created_ts"],
-                "pilot": u["pilot"]}
+                "pilot": u["pilot"], "vip": handlers.vip_level(u, ctx.now)}
 
     def players(self):
         ctx = self.ctx()
@@ -194,6 +202,24 @@ class AdminApi:
                        for m in self.db.all("SELECT * FROM mail WHERE uid=? ORDER BY id DESC", uid)]
         out["achievements"] = self.db.one("SELECT COUNT(*) AS n FROM achievements WHERE uid=?",
                                           uid)["n"]
+        out["vip_end"], out["vvip_end"] = u["vip_end_ts"], u["vvip_end_ts"]
+        ref = self.db.one("SELECT uid, nick FROM users WHERE uid=?", u["referred_by"]) if u["referred_by"] else None
+        out["referred_by"] = dict(uid=ref["uid"], nick=ref["nick"]) if ref else None
+        out["referrals"] = [dict(uid=r["uid"], nick=r["nick"]) for r in self.db.all(
+            "SELECT uid, nick FROM users WHERE referred_by=? ORDER BY uid", uid)]
+        out["referral_rewards"] = [r["num"] for r in self.db.all(
+            "SELECT num FROM referral_claims WHERE uid=? ORDER BY num", uid)]
+        out["coupons"] = [dict(code=r["code"], ts=r["ts"]) for r in self.db.all(
+            "SELECT code, ts FROM coupon_uses WHERE uid=? ORDER BY ts", uid)]
+        out["social"] = [SOCIAL_NAMES.get(r["kind"], r["kind"]) for r in self.db.all(
+            "SELECT kind FROM social_claims WHERE uid=? ORDER BY ts", uid)]
+        out["transfer_open"] = bool(u["transfer_open"])
+        now = self.clock()
+        points, rank = ranking.league_standing(self.db, ranking.season(ranking.LEAGUE, now), uid)
+        out["league"] = {"points": points, "rank": rank}
+        number = ranking.season(ranking.TIME_ATTACK, now)
+        out["time_attack"] = {t: dict(zip(("time_cs", "rank"), ranking.ta_standing(self.db, number, t, uid)))
+                              for t in ranking.TA_TYPES}
         return out
 
     def overview(self):
@@ -202,9 +228,11 @@ class AdminApi:
                           "SUM(gold) AS gold, SUM(last_seen_ts>?) AS today FROM users", now - 86_400_000)
         mails = self.db.one("SELECT COUNT(*) AS n FROM mail WHERE read=0")["n"]
         robots = self.db.one("SELECT COUNT(*) AS n FROM monsters")["n"]
+        vip = self.db.one("SELECT COUNT(*) AS n FROM users WHERE vip_end_ts>? OR vvip_end_ts>?", now, now)["n"]
         return {"server_time": now, "kst": kst(now).strftime("%Y-%m-%d %H:%M"),
                 "players": tot["players"] or 0, "pilots": tot["pilots"] or 0, "active_today": tot["today"] or 0,
                 "gems": tot["gems"] or 0, "gold": tot["gold"] or 0, "unread_mail": mails, "robots": robots,
+                "vip": vip, "chat_online": sum(self.chat.online().values()) if self.chat else None,
                 "events": self._active_events(self.events, now)}
 
     def _active_events(self, ev, now):
@@ -360,6 +388,24 @@ class AdminApi:
         self.log(f"admin: player {uid} pilot {pilot} {body}")
         return self.player(uid)
 
+    def set_vip(self, uid, body):
+        """{type: 1 VIP / 2 VVIP, days: N}: add N days; days 0 ends that service now."""
+        u = self._user(uid)
+        vtype = _int(body.get("type"), "type", handlers.VIP, handlers.VVIP)
+        days = _int(body.get("days"), "days", 0, 3650)
+        now = self.clock()
+        if days:
+            handlers.add_vip(self.ctx(uid), uid, vtype, days)
+        elif vtype == handlers.VVIP:
+            # VIP time waits behind VVIP (handlers.add_vip), so give the waiting part back
+            left = max(0, u["vvip_end_ts"] - now)
+            vip = u["vip_end_ts"] - left if u["vip_end_ts"] > u["vvip_end_ts"] else u["vip_end_ts"]
+            self.db.run("UPDATE users SET vip_end_ts=?, vvip_end_ts=0 WHERE uid=?", vip, uid)
+        else:
+            self.db.run("UPDATE users SET vip_end_ts=0 WHERE uid=?", uid)
+        self.log(f"admin: player {uid} vip {body}")
+        return self.player(uid)
+
     # ------------------------------------------------------------------ mail
     def _attachment(self, body):
         att = body.get("attach")
@@ -410,7 +456,9 @@ class AdminApi:
         if path and os.path.isfile(path):
             with open(path, encoding="utf-8") as fh:
                 text = fh.read()
-        return {"path": path, "text": text, "active": self._active_events(self.events, self.clock())}
+        uses = {r["code"]: r["n"] for r in self.db.all("SELECT code, COUNT(*) AS n FROM coupon_uses GROUP BY code")}
+        return {"path": path, "text": text, "active": self._active_events(self.events, self.clock()),
+                "coupon_uses": uses}
 
     def put_events(self, body):
         if not self.events.path:
@@ -453,6 +501,56 @@ class AdminApi:
         os.replace(tmp, self.events.path)
         self.log("admin: events.json saved")
         return {"saved": True, "active": active}
+
+
+    # ------------------------------------------------------------------ rankings
+    def _nicks(self, uids):
+        if not uids:
+            return {}
+        rows = self.db.all(f"SELECT uid, nick FROM users WHERE uid IN ({','.join('?' * len(uids))})", *uids)
+        return {r["uid"]: r["nick"] for r in rows}
+
+    def rankings(self):
+        """League and time attack, this season and the last one (its rank decides the reward)."""
+        now = self.clock()
+
+        def season(kind, number, rows):
+            start, end = ranking.bounds(kind, number)
+            nicks = self._nicks([r[0] for r in rows])
+            return {"number": number, "start": start, "end": end,
+                    "top": [{"uid": uid, "nick": nicks.get(uid, "?"), "value": v, "rank": rank} for uid, v, rank in rows]}
+        league = ranking.season(ranking.LEAGUE, now)
+        ta = ranking.season(ranking.TIME_ATTACK, now)
+        planets = ranking.ta_planets(self.gd)
+
+        def ta_season(number):
+            planet = planets[number % len(planets)] if planets else 0
+            return {"planet": self.ta_names.get(planet, ""), "types": {
+                t: season(ranking.TIME_ATTACK, number, ranking.ta_top(self.db, number, t)) for t in ranking.TA_TYPES}}
+        return {"league": [season(ranking.LEAGUE, n, ranking.league_top(self.db, n)) for n in (league, league - 1)],
+                "time_attack": [ta_season(ta), ta_season(ta - 1)],
+                "ta_limits": ranking.TA_LEVEL_LIMIT}
+
+    # ------------------------------------------------------------------ chat
+    def get_chat(self):
+        if self.chat is None:
+            return {"running": False, "channels": {}, "recent": []}
+        return {"running": True, "channels": self.chat.online(),
+                "recent": [{"ts": ts, "channel": ch, "uid": uid, "nick": nick, "text": msg}
+                           for ts, ch, uid, nick, msg in reversed(self.chat.recent)]}
+
+    def send_chat(self, body):
+        if self.chat is None:
+            raise ApiError("the chat server is not running")
+        text = str(body.get("text") or "").strip()
+        if not text:
+            raise ApiError("write a message")
+        if len(text.encode("utf-8")) > 255:
+            raise ApiError("the message is too long (255 bytes at most)")
+        nick = str(body.get("from") or "GM").strip()[:CHAT_NICK] or "GM"
+        sent = self.chat.broadcast(nick, text)
+        self.log(f"admin: chat to all: {text}")
+        return {"sent": sent}
 
 
 # ---------------------------------------------------------------------- HTTP
