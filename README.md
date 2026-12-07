@@ -36,7 +36,7 @@ Requirements: Python 3. No other packages.
 
 1. Get the repository: `git clone https://github.com/nachtreiher/zeta.git`
 2. Start the server: `python server/run_server.py`
-3. The game uses these ports: 80 (game files), 8181 (login) and 8182 (game). Open them in your firewall.
+3. The game uses these ports: 80 (game files), 8181 (login), 8182 (game) and 6060 (chat). Open them in your firewall.
 4. The administrator panel is at http://127.0.0.1:8190/ (only on the server computer).
 
 > [!NOTE]
@@ -62,7 +62,7 @@ Android Studio installs the last two.
 Limits:
 
 - The host name (with `:port` if the game-file port is not 80) can have at most 21 characters.
-- The ports 8181 and 8182 cannot be changed.
+- The ports 8181, 8182 and 6060 cannot be changed.
 - The game has only 32-bit code. Phones that run only 64-bit apps cannot run it.
 - The script makes a signing key (`client/zeta.keystore`) on the first run. Keep it: a new APK signed with the
   same key installs over the old one.

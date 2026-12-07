@@ -1,0 +1,167 @@
+"""Chat server (client: Chat_Manager, Lobby_Chatting).
+
+The client sends messages over HTTP (400 send_chat, 401 update_channel) and receives them on a TCP
+socket to port 6060 of the game server host. All numbers are big-endian.
+
+join (client -> server, once per connection):
+    4 bytes key 01 03 05 07, 8 bytes uid, 2 bytes channel, then the nick (UTF-8, no length)
+frame (server -> client):
+    1 byte type, 2 bytes payload length, then the payload
+    type 99: move to channel <length field>, no payload
+    type 2 : capsule announcements (not sent by this server)
+    other  : 4 bytes uid, 1 byte nick length, nick, 1 byte message length, message
+
+The client reads one frame per socket read and drops the rest of that read, so each connection
+sends its frames with a short pause between them.
+"""
+import queue
+import socket
+import struct
+import threading
+
+PORT = 6060
+DEFAULT_CHANNEL = 10        # Chat_Manager.StartChatting
+MAX_CHANNEL = 999           # the channel field takes 3 digits
+JOIN_KEY = b"\x01\x03\x05\x07"
+TYPE_CHAT = 1
+FRAME_GAP_S = 0.15
+
+
+def cut(text, limit=255):
+    """UTF-8 bytes of text, at most limit bytes, cut on a character boundary."""
+    data = text.encode("utf-8")[:limit]
+    return data.decode("utf-8", "ignore").encode("utf-8")
+
+
+def chat_frame(uid, nick, message, kind=TYPE_CHAT):
+    n, m = cut(nick), cut(message)
+    payload = struct.pack(">IB", uid & 0xFFFFFFFF, len(n)) + n + struct.pack(">B", len(m)) + m
+    return struct.pack(">BH", kind, len(payload)) + payload
+
+
+def parse_join(data):
+    """(uid, channel) from a join frame, or None."""
+    if len(data) < 14 or data[:4] != JOIN_KEY:
+        return None
+    uid, channel = struct.unpack(">QH", data[4:14])
+    return uid, channel
+
+
+class Conn:
+    def __init__(self, sock, uid, channel):
+        self.sock, self.uid, self.channel = sock, uid, channel
+        self.out = queue.Queue()
+        self.open = True
+
+    def send(self, frame):
+        if self.open:
+            self.out.put(frame)
+
+    def close(self):
+        self.open = False
+        self.out.put(None)
+
+    def write_loop(self):
+        while True:
+            frame = self.out.get()
+            if frame is None:
+                break
+            try:
+                self.sock.sendall(frame)
+            except OSError:
+                break
+            threading.Event().wait(FRAME_GAP_S)
+        self.open = False
+        try:
+            self.sock.close()
+        except OSError:
+            pass
+
+
+class ChatHub:
+    def __init__(self, log=print):
+        self.log = log
+        self.lock = threading.Lock()
+        self.conns = set()
+        self.channels = {}          # uid -> channel
+        self.sock = None
+
+    # ------------------------------------------------------------------ state
+    def channel_of(self, uid):
+        with self.lock:
+            return self.channels.get(uid, DEFAULT_CHANNEL)
+
+    def set_channel(self, uid, channel):
+        with self.lock:
+            self.channels[uid] = channel
+            for c in self.conns:
+                if c.uid == uid:
+                    c.channel = channel
+
+    def say(self, uid, nick, message):
+        """Send a message to every connection in the sender's channel, the sender included."""
+        channel = self.channel_of(uid)
+        frame = chat_frame(uid, nick, message)
+        with self.lock:
+            targets = [c for c in self.conns if c.channel == channel]
+        for c in targets:
+            c.send(frame)
+        self.log(f"chat [{channel}] {nick}: {message}")
+        return channel
+
+    # ------------------------------------------------------------------ network
+    def serve(self, port=PORT, host="0.0.0.0"):
+        """Listen in a background thread; return the bound port."""
+        self.sock = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+        self.sock.setsockopt(socket.SOL_SOCKET, socket.SO_REUSEADDR, 1)
+        self.sock.bind((host, port))
+        self.sock.listen()
+        threading.Thread(target=self._accept_loop, daemon=True).start()
+        return self.sock.getsockname()[1]
+
+    def stop(self):
+        if self.sock:
+            self.sock.close()
+        with self.lock:
+            conns = list(self.conns)
+        for c in conns:
+            c.close()
+
+    def _accept_loop(self):
+        while True:
+            try:
+                sock, _ = self.sock.accept()
+            except OSError:
+                return
+            threading.Thread(target=self._client, args=(sock,), daemon=True).start()
+
+    def _client(self, sock):
+        sock.settimeout(10)
+        data = b""
+        try:
+            while len(data) < 14:
+                part = sock.recv(1024)
+                if not part:
+                    break
+                data += part
+        except OSError:
+            pass
+        join = parse_join(data)
+        if join is None:
+            sock.close()
+            return
+        uid, channel = join
+        sock.settimeout(None)
+        conn = Conn(sock, uid, channel)
+        with self.lock:
+            self.channels[uid] = channel
+            self.conns.add(conn)
+        threading.Thread(target=conn.write_loop, daemon=True).start()
+        try:
+            while sock.recv(1024):      # the client sends nothing more; wait for it to close
+                pass
+        except OSError:
+            pass
+        with self.lock:
+            self.conns.discard(conn)
+        conn.close()

@@ -1,4 +1,4 @@
-"""Linezeta private server: CDN on :80, login server on :8181, game server on :8182,
+"""Linezeta private server: CDN on :80, login server on :8181, game server on :8182, chat on :6060,
 admin panel on http://127.0.0.1:8190/ (this machine only).
 
 usage: python server/run_server.py [--db server/data/linezeta.db] [--cdn server/cdn] [--log runs/server.log]
@@ -19,6 +19,7 @@ sys.path.insert(0, HERE)
 
 from lz import admin  # noqa: E402
 from lz.app import App  # noqa: E402
+from lz.chat import ChatHub  # noqa: E402
 from lz.db import DB  # noqa: E402
 from lz.events import Events  # noqa: E402
 from lz.gamedata import GameData  # noqa: E402
@@ -107,12 +108,14 @@ def main():
     LOG_PATH = args.log
     os.makedirs(os.path.dirname(os.path.abspath(args.db)), exist_ok=True)
     db, gd, events = DB(args.db), GameData(), Events(args.events)
-    app = App(db, gd, log=log, events=events)
+    chat = ChatHub(log=log)
+    app = App(db, gd, log=log, events=events, chat=chat)
     handler = make_handler(app, os.path.abspath(args.cdn))
     for port in (int(p) for p in args.ports.split(",")):
         srv = Server(("0.0.0.0", port), handler)
         threading.Thread(target=srv.serve_forever, daemon=True).start()
         log(f"listening on :{port}")
+    log(f"chat on :{chat.serve()}")
     if args.admin_port:
         admin.serve(admin.AdminApi(db, gd, events, log=log), args.admin_port)
         log(f"admin panel on http://127.0.0.1:{args.admin_port}/")

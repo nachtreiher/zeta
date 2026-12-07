@@ -19,6 +19,7 @@ class Ctx:
     path: str = ""
     extra: dict = field(default_factory=dict)
     events: object = None
+    chat: object = None
 
 
 def _parse_query(raw):
@@ -39,8 +40,8 @@ def _match(path):
 
 
 class App:
-    def __init__(self, db, gd, log=print, events=None, clock=None):
-        self.db, self.gd, self.log = db, gd, log
+    def __init__(self, db, gd, log=print, events=None, clock=None, chat=None):
+        self.db, self.gd, self.log, self.chat = db, gd, log, chat
         self.events = events if events is not None else Events()
         self.clock = clock or handlers.now_ms
 
@@ -61,7 +62,7 @@ class App:
             pkt, fn, needs_token = handlers.KNOWN_IDS[prefix], handlers.h_ok, False  # no-op answers
 
         ctx = Ctx(db=self.db, gd=self.gd, uid=uid, q=q, now=self.clock(), path=path,
-                  events=self.events)
+                  events=self.events, chat=self.chat)
         try:
             with self.db:
                 if needs_token:

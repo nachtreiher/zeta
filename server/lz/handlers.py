@@ -18,7 +18,7 @@ import secrets
 import time
 
 from .dungeon import decode_done, drops_of, dumps, robot_level_to_exp
-from . import ranking
+from . import chat, ranking
 from .events import BONUS_DROP, BONUS_ENERGY, BONUS_GOLD, BONUS_PLUS, kst
 
 ENERGY_INTERVAL_MS = 5 * 60 * 1000  # Lobby_MyInfo_EnergyText adds 5 minutes per point
@@ -1328,6 +1328,24 @@ def h_coupon(ctx):  # 700; the client reads nothing from the reply, so the chang
     return reward_blocks(ctx, reload(ctx), [rtype])
 
 
+def h_send_chat(ctx):  # 400; the message comes back to the sender on the chat socket (lz/chat.py)
+    u = user(ctx)
+    msg = ctx.q.get("msg", "").strip()
+    if msg and ctx.chat is not None:
+        ctx.chat.say(ctx.uid, u["nick"], msg)
+    return {}
+
+
+def h_change_channel(ctx):  # 401; a "channel" that is not a number shows "Failed to connect to the channel."
+    user(ctx)
+    channel = q_int(ctx, "channel", -1)
+    if not 1 <= channel <= chat.MAX_CHANNEL:
+        return {"channel": "-"}
+    if ctx.chat is not None:
+        ctx.chat.set_channel(ctx.uid, channel)
+    return {"channel": channel}
+
+
 def h_gem_events(ctx):  # 310
     return {"list": ctx.events.gem_events(ctx.now)}   # the reply body is the block itself
 
@@ -1575,6 +1593,8 @@ ROUTES = {
     "/buy_gem/pay/murodem/": ("90", h_buy_gem, True),
     "/info/pay/murodem/": ("91", h_pay_info, True),
     "/static_coupon/coupon/murodem/": ("700", h_coupon, True),
+    "/send_chat/chat/murodem/": ("400", h_send_chat, True),
+    "/update_channel/chat/murodem/": ("401", h_change_channel, True),
     "/info/recommend/murodem/": ("250", h_referral_info, True),
     "/recommend_user/recommend/murodem/": ("251", h_refer, True),
     "/get_user_reward/recommend/murodem/": ("252", h_referral_reward, True),
