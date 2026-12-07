@@ -8,7 +8,8 @@ join (client -> server, once per connection):
 frame (server -> client):
     1 byte type, 2 bytes payload length, then the payload
     type 99: move to channel <length field>, no payload
-    type 2 : capsule announcements (not sent by this server)
+    type 2 : capsule announcements: 8 bytes (not used by the client, sent as 0), 4 bytes display time in s,
+             2 bytes count, then per entry 1 byte nick length, nick, 2 bytes robot index (MONSTER_INFO)
     other  : 4 bytes uid, 1 byte nick length, nick, 1 byte message length, message
 
 The client reads one frame per socket read and drops the rest of that read, so each connection
@@ -24,6 +25,7 @@ DEFAULT_CHANNEL = 10        # Chat_Manager.StartChatting
 MAX_CHANNEL = 999           # the channel field takes 3 digits
 JOIN_KEY = b"\x01\x03\x05\x07"
 TYPE_CHAT = 1
+TYPE_CAPSULE = 2
 FRAME_GAP_S = 0.15
 
 
@@ -37,6 +39,16 @@ def chat_frame(uid, nick, message, kind=TYPE_CHAT):
     n, m = cut(nick), cut(message)
     payload = struct.pack(">IB", uid & 0xFFFFFFFF, len(n)) + n + struct.pack(">B", len(m)) + m
     return struct.pack(">BH", kind, len(payload)) + payload
+
+
+def capsule_frame(entries):
+    """entries: [(nick, robot index)]. Display time 0: the client adds all lines at once. With a longer time,
+    a second list that comes in while the first is shown makes the first one read the new names."""
+    payload = struct.pack(">qIH", 0, 0, len(entries))
+    for nick, robot in entries:
+        n = cut(nick)
+        payload += struct.pack(">B", len(n)) + n + struct.pack(">H", robot)
+    return struct.pack(">BH", TYPE_CAPSULE, len(payload)) + payload
 
 
 def parse_join(data):
@@ -108,6 +120,15 @@ class ChatHub:
             c.send(frame)
         self.log(f"chat [{channel}] {nick}: {message}")
         return channel
+
+    def announce(self, entries):
+        """Capsule announcements ("{0} acquired {1}* {2} from Rare Capsule.") to every channel."""
+        frame = capsule_frame(entries)
+        with self.lock:
+            targets = list(self.conns)
+        for c in targets:
+            c.send(frame)
+        self.log(f"chat capsule {entries}")
 
     # ------------------------------------------------------------------ network
     def serve(self, port=PORT, host="0.0.0.0"):

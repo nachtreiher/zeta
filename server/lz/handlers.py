@@ -1020,11 +1020,26 @@ def run_gacha(ctx, pool, column, balance_pkt, balance_key, cost_one, cost_ten=No
     return out
 
 
+ANNOUNCE_MIN_STARS = 5   # rare capsule odds: 4 stars 64 %, 5 stars 36 %, 6 stars 0.1 %
+
+
+def announce_capsule(ctx, robots):
+    """Tell every chat channel about the rare-capsule robots of ANNOUNCE_MIN_STARS and up."""
+    if ctx.chat is None:
+        return
+    picks = [r["mon_index"] for r in robots if ctx.gd.monster(r["mon_index"])["rare"] >= ANNOUNCE_MIN_STARS]
+    if picks:
+        nick = user(ctx)["nick"]
+        ctx.chat.announce([(nick, i) for i in picks])
+
+
 def h_gacha_gem(ctx):  # 63: gacha_type 2 = rare capsule, 3 = special (event) capsule; both 5 gems
     special = ctx.events.special_capsule(ctx.now) if q_int(ctx, "gacha_type", 2) == 3 else None
     pool = [(int(i), 1.0) for i in special["pool"]] if special and special.get("pool") else "rare"
     out = run_gacha(ctx, pool, "gem", "22", "gem", 5, 50)
     bump(ctx, COUNT_CAPSULE_SPECIAL if q_int(ctx, "gacha_type", 2) == 3 else COUNT_CAPSULE_RARE)
+    if special is None:
+        announce_capsule(ctx, out["31"]["list"] if "31" in out else [out["26"]])
     # RUtil.GetTutorial: the client treats the tutorial as finished once a rare capsule was pulled
     ctx.db.run("UPDATE users SET tutorial_clear=1 WHERE uid=?", ctx.uid)
     return out

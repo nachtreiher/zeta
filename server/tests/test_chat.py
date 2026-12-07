@@ -5,6 +5,7 @@ import struct
 import sys
 import time
 import unittest
+from unittest import mock
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 
@@ -38,6 +39,26 @@ def read_frame(sock):
     nick = body[5:5 + n].decode("utf-8")
     m = body[5 + n]
     return kind, uid, nick, body[6 + n:6 + n + m].decode("utf-8")
+
+
+def read_capsule(sock):
+    """Parse a type 2 frame the way Chat_Manager.ReceiveComplete does: [(nick, robot index)]."""
+    kind, length = struct.unpack(">BH", recv_exact(sock, 3))
+    body = recv_exact(sock, length)
+    assert kind == chat.TYPE_CAPSULE, kind
+    _, gap, count = struct.unpack(">qIH", body[:14])
+    out, at = [], 14
+    for _ in range(count):
+        n = body[at]
+        nick = body[at + 1:at + 1 + n].decode("utf-8")
+        robot, = struct.unpack(">H", body[at + 1 + n:at + 3 + n])
+        out.append((nick, robot))
+        at += 3 + n
+    return out
+
+
+def robot_with_stars(stars):
+    return next(i for i, _ in GD.gacha.pools["rare"] if GD.monster(i)["rare"] == stars)
 
 
 class ChatTest(unittest.TestCase):
@@ -100,6 +121,28 @@ class ChatTest(unittest.TestCase):
     def test_long_text_is_cut_on_a_character_boundary(self):
         self.assertEqual(len(chat.cut("a" * 300)), 255)
         self.assertEqual(chat.cut("é" * 200).decode("utf-8"), "é" * 127)
+
+    def pull(self, c, robots, ten=False):
+        self.app.db.run("UPDATE users SET gem=100 WHERE uid=?", int(c.uid))
+        rolls = iter(robots)
+        with mock.patch.object(GD.gacha, "roll", lambda pool, rng: next(rolls)):
+            r = c.send("/consume_gem/gacha/murodem/", "63", "gacha_type=2" + ("&gacha_num=10" if ten else ""))
+        self.assertEqual(r["cmderr"], 0, r)
+
+    def test_rare_capsule_pull_is_announced_in_every_channel(self):
+        a, b = self.player("Alice"), self.player("Bob")
+        sa, sb = self.connect(a), self.connect(b, channel=7)
+        five, four = robot_with_stars(5), robot_with_stars(4)
+        self.pull(a, [five, four] * 5 + [five], ten=True)
+        for s in (sa, sb):
+            self.assertEqual(read_capsule(s), [("Alice", five)] * 6)
+
+    def test_low_stars_are_not_announced(self):
+        a = self.player("Alice")
+        s = self.connect(a)
+        self.pull(a, [robot_with_stars(4)])
+        a.send("/send_chat/chat/murodem/", "400", "msg=next")
+        self.assertEqual(read_frame(s)[3], "next")        # no capsule frame came before it
 
     def test_bad_join_is_closed(self):
         s = socket.create_connection(("127.0.0.1", self.port), timeout=5)
