@@ -24,6 +24,10 @@ In 2015, the game was shutdown and removed from app stores.
 - **Client patcher**: Modifies a [legitimate 1.5.2.0 LINEZETA APK](client/LINEZETA_1.5.2.0.apk) to connect to the new server.
 - The in-game purchases that required real money (gem stones, VIP, etc.) are now **completely free**.
 
+### Screenshot of the administrator panel
+
+![Administrator panel](assets/admin-panel.png)
+
 ## Install
 
 ### Server
