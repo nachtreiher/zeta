@@ -4,7 +4,7 @@ The client asks for the time each event list last changed (602 -> 204-208, 217) 
 list whose time differs from the one it saved. Lists: 75 special planets, 302 planet bonuses, 304 skill-up
 bonuses, 301 capsule events, 310 gem-pack bonuses, 303 the monthly login calendar. "news" is the text of
 the in-game NEWS popup (201). "coupons" are the codes for 700; while one is open, 213 shows the shop's
-coupon menu.
+coupon menu. "image_notices" are the picture popups (216) shown when the lobby opens.
 
 Every timed entry has one of:
   "always": true                              open for the whole visible window (the next 7 days)
@@ -143,6 +143,10 @@ class Events:
 
     def gem_events(self, now_ms):  # 310: bonus gems per pack, in shop order 1, 6, 12, 30, 60, 85
         return self._timed("gem_events", now_ms, lambda e: {"bonus_list": e["bonus"]})
+
+    def image_notices(self, now_ms):  # 216
+        """[(image URL, link URL)] of the open entries."""
+        return [(e["image"], e.get("link") or e["image"]) for e in self.get("image_notices") if _active(e, now_ms)]
 
     def news(self):
         self._load()

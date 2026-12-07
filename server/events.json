@@ -8,6 +8,7 @@
   "gacha_events: gacha_type 3 + event_sub_type 31 (Madchen Armor) or 32 (Elemental Armor) shows the special capsule; optional pool = [MONSTER_INFO ids].",
   "login_calendar: 'default' or 'YYYY-MM' -> {day: [type, number] or [5, 1, robot id, level]}; types 1 gold, 2 helper points, 3 gems, 5 robot, 8 shooting-star tickets, 9 zeta tickets.",
   "coupons: codes players type in Shop > Coupon. {\"code\": 9 or 10 letters and digits, \"reward\": [type, number] or [5, copies, robot id, level], \"uses\": total redemptions allowed (0 or left out = no limit)} plus a timing. Each player can redeem a code once. The shop shows the coupon menu only while a coupon is open.",
+  "image_notices: picture popups shown when the lobby opens (once a day at most). {\"image\": address of a 576x864 picture, \"link\": address opened by a tap (must start with http://; left out = the picture)} plus a timing. A picture can go in server/cdn/, e.g. http://HOST/notice/1.png.",
   "news: the text of the in-game NEWS popup, shown when the game starts. New lines are kept. A color code such as [FF0000] colors the text after it, as in the game's own texts. The | character is not allowed."
  ],
  "news": "Welcome to the ZETA server.",

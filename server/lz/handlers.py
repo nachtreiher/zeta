@@ -285,11 +285,27 @@ def h_get_token(ctx):
     return {"3": {"token": token}}
 
 
-def h_change_password(ctx):  # 151 relocate: password + new_password
+TRANSFER_CLOSED = 107   # Char_Continue_Game: "Game Data Transfer Disabled"
+
+
+def h_transfer_setting(ctx):  # 150: Settings > Transfer Game Data; set=1 allows a transfer, set=0 stops it
+    u = user(ctx)
+    if u["password"] != ctx.q.get("password", ""):
+        raise CmdErr(104)
+    allow = q_int(ctx, "set") == 1
+    ctx.db.run("UPDATE users SET transfer_open=? WHERE uid=?", int(allow), ctx.uid)
+    return {"set": allow}
+
+
+def h_change_password(ctx):  # 151 relocate, from the new device: uid + passcode, and a new passcode
     u = ctx.db.one("SELECT * FROM users WHERE uid=?", ctx.uid)
     if u is None or u["password"] != ctx.q.get("password", ""):
         raise CmdErr(104)
-    ctx.db.run("UPDATE users SET password=? WHERE uid=?", ctx.q.get("new_password", u["password"]), ctx.uid)
+    if not u["transfer_open"]:
+        raise CmdErr(TRANSFER_CLOSED)
+    # The old device keeps the old passcode, so it can no longer log in; its token stops working now.
+    ctx.db.run("UPDATE users SET password=?, transfer_open=0, token='' WHERE uid=?",
+               ctx.q.get("new_password", u["password"]), ctx.uid)
     return {}
 
 
@@ -1134,10 +1150,46 @@ EVENT_STAMPS = ("204", "205", "206", "207", "208", "217")   # special planets, c
                                                             # skill-up, gem-pack lists (PacketParser CheckPacket)
 
 
+def event_stamp(ctx):
+    return max(ctx.events.stamp(ctx.now),   # a new time-attack season brings a new planet in 75
+               ranking.bounds(ranking.TIME_ATTACK, ranking.season(ranking.TIME_ATTACK, ctx.now))[0])
+
+
 def h_event_times(ctx):  # 602, sent before login: when each event list last changed
-    stamp = max(ctx.events.stamp(ctx.now),   # a new time-attack season brings a new planet in 75
-                ranking.bounds(ranking.TIME_ATTACK, ranking.season(ranking.TIME_ATTACK, ctx.now))[0])
+    stamp = event_stamp(ctx)
     return {k: {"timestamp": stamp} for k in EVENT_STAMPS}
+
+
+def h_skillup_time(ctx):  # 208: the skill-up list's time alone (the reply body is the block itself)
+    return {"timestamp": event_stamp(ctx)}
+
+
+def h_ping(ctx):  # 203: sent after 45 minutes without a request
+    user(ctx)
+    ctx.db.run("UPDATE users SET last_seen_ts=? WHERE uid=?", ctx.now, ctx.uid)
+    return {}
+
+
+def h_image_notice(ctx):  # 216; Lobby_Image_Notice reads each <FileName> (a 576x864 picture) and its <LinkUrl>
+    def text(url):   # the client turns "&amp;" into "&" before it parses the XML, so "&" is escaped twice
+        return url.replace("&", "&amp;amp;").replace("<", "&amp;lt;").replace(">", "&amp;gt;")
+    items = "".join(f"<Notice><FileName>{text(img)}</FileName><LinkUrl>{text(link)}</LinkUrl></Notice>"
+                    for img, link in ctx.events.image_notices(ctx.now))
+    return {"notice_xml": f"<Notices>{items}</Notices>"}   # an empty list closes the popup at once
+
+
+SOCIAL_GEMS = 1   # LangaugePack 3013/3015/3017, 9507: "1 Gem Stone has been added to your account."
+
+
+def social_reward(kind):
+    def run(ctx):  # 306-308: Shop > Like Facebook / Follow Twitter / LINEZETA Video, once per player each
+        user(ctx)
+        if ctx.db.one("SELECT 1 FROM social_claims WHERE uid=? AND kind=?", ctx.uid, kind):
+            return {}
+        ctx.db.run("INSERT INTO social_claims (uid, kind, ts) VALUES (?, ?, ?)", ctx.uid, kind, ctx.now)
+        grant(ctx, ctx.uid, 3, SOCIAL_GEMS)
+        return reward_blocks(ctx, reload(ctx), [3])
+    return run
 
 
 def h_special_dungeons(ctx):  # 75; the client's time-attack planet is the 1000000+ entry here
@@ -1609,6 +1661,13 @@ ROUTES = {
     "/info/pay/murodem/": ("91", h_pay_info, True),
     "/static_coupon/coupon/murodem/": ("700", h_coupon, True),
     "/send_chat/chat/murodem/": ("400", h_send_chat, True),
+    "/set_relocate/data_relocate/murodel/": ("150", h_transfer_setting, True),
+    "/ping/common/murodem/": ("203", h_ping, True),
+    "/skillup_event_ts/common/murodem/": ("208", h_skillup_time, True),
+    "/notice_xml/common/murodem/": ("216", h_image_notice, True),
+    "/facebook_event/event/murodem/": ("306", social_reward("facebook"), True),
+    "/twitter_event/event/murodem/": ("307", social_reward("twitter"), True),
+    "/youtube_event/event/murodem/": ("308", social_reward("youtube"), True),
     "/update_channel/chat/murodem/": ("401", h_change_channel, True),
     "/info/recommend/murodem/": ("250", h_referral_info, True),
     "/recommend_user/recommend/murodem/": ("251", h_refer, True),

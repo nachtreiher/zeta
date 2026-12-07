@@ -120,6 +120,12 @@ CREATE TABLE IF NOT EXISTS coupon_uses (
     ts       INTEGER NOT NULL,
     PRIMARY KEY (code, uid)
 );
+CREATE TABLE IF NOT EXISTS social_claims (     -- 1-gem rewards of Shop > Facebook / Twitter / Video (306-308)
+    uid      INTEGER NOT NULL,
+    kind     TEXT NOT NULL,
+    ts       INTEGER NOT NULL,
+    PRIMARY KEY (uid, kind)
+);
 CREATE TABLE IF NOT EXISTS referral_claims (   -- referral count rewards claimed (252)
     uid      INTEGER NOT NULL,
     num      INTEGER NOT NULL,
@@ -185,6 +191,8 @@ class DB:
             self.conn.execute("ALTER TABLE users ADD COLUMN vvip_end_ts INTEGER NOT NULL DEFAULT 0")
         if "referred_by" not in have:
             self.conn.execute("ALTER TABLE users ADD COLUMN referred_by INTEGER NOT NULL DEFAULT 0")
+        if "transfer_open" not in have:   # 150: the player allowed a game data transfer (151)
+            self.conn.execute("ALTER TABLE users ADD COLUMN transfer_open INTEGER NOT NULL DEFAULT 0")
         mail = {r["name"] for r in self.conn.execute("PRAGMA table_info(mail)")}
         if "from_uid" not in mail:
             self.conn.execute("ALTER TABLE mail ADD COLUMN from_uid INTEGER NOT NULL DEFAULT 0")

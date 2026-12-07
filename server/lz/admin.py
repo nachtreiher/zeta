@@ -435,6 +435,12 @@ class AdminApi:
                     raise ValueError(f"{key} must be a list")
             for d in range(1, 13):
                 trial.calendar(f"{kst(now).year}-{d:02d}")
+            for e in trial.get("image_notices"):
+                if not isinstance(e.get("image"), str) or not e["image"].startswith(("http://", "https://")):
+                    raise ValueError("each image notice needs an \"image\" address that starts with http://")
+                if e.get("link") and not e["link"].startswith("http://"):
+                    raise ValueError("an image notice \"link\" must start with http:// (the game breaks https:// links)")
+            trial.image_notices(now)
             if not isinstance(data.get("news", ""), str):
                 raise ValueError("news must be text")
         except Exception as e:  # noqa: BLE001 - report any shape problem to the editor
