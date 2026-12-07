@@ -1,0 +1,7 @@
+						
+Mis_index	P_page	P_align	Type	Type_con	Type_val	Loop
+7010	0	0	1	0	0	0
+7020	0	0	1	0	0	0
+7030	0	0	1	0	0	0
+7040	0	0	1	0	0	0
+7050	0	0	1	0	0	0

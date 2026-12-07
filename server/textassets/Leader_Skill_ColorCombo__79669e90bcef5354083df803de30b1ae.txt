@@ -1,0 +1,4 @@
+인덱스	색상	최소개수	시작배수	증가배수	최대배수
+colorcombo_index	color	act	min	x	max
+1	13	2	300	50	600
+2	11	2	350	50	650

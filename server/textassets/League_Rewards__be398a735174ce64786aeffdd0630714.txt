@@ -1,0 +1,10 @@
+Index	rank from	rank to	Reward1_type	Reward1_val	Reward2_type	Reward2_val	Reward3_type	Reward3_val	Reward4_type	Reward4_val	Reward5_type	Reward5_val
+1	1	1	5	235	5	645	5	645	5	617	5	309
+2	2	2	5	235	5	645	5	617	5	309	0	0
+3	3	3	5	235	5	645	5	617	0	0	0	0
+4	4	10	5	235	5	645	0	0	0	0	0	0
+5	11	50	5	235	5	617	0	0	0	0	0	0
+6	51	150	5	261	5	309	5	617	5	618	5	619
+7	151	450	5	261	5	617	5	618	5	619	0	0
+8	451	950	5	617	5	618	5	619	0	0	0	0
+9	951	0	5	309	0	0	0	0	0	0	0	0

@@ -1,0 +1,2 @@
+index	login	game	patch
+0	http://login2.linezeta.com	http://game2.linezeta.com	http://download.linezeta.com/live_kakao/

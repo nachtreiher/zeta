@@ -1,0 +1,3 @@
+index	login	game	patch
+0	http://login0.linezeta.com	http://game0.linezeta.com	http://download.linezeta.com/live/
+1	http://login1.linezeta.com	http://game1.linezeta.com	http://download.linezeta.com/live/

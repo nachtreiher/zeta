@@ -1,0 +1,4343 @@
+ 	ENG
+1	NEWS
+10	Login Bonus!
+11	 \nConsecutive login day {0}!\n\nLogin day {1}!\n\n{2} Golds acquired!\n{3} Helper Points acquired!\n*Your bonus has already been applied.
+51	Restore Energy
+52	You can fully restore your Evergy by spending 1 Gem Stone.
+53	Restore
+54	Back
+55	You have full energy. Can't restore energy.
+56	 \nEnergy restored.
+61	Increase Capacity
+62	You can increase your Hanger's capacity by 5 by spending a Gem Stone
+63	Current Max : {0}
+64	Add
+65	Back
+66	You've reached maximum capacity of Hanger.
+67	 \nCapacity has been increased.
+71	Increase Friend List
+72	You can increase your Friend List's capacity by 1 by spending a Gem Stone
+73	Current Max : {0}
+74	Add
+75	Back
+76	You've reached maximum number of friends list.
+77	 \nFriends List has been increased.
+81	Insufficient Gem Stones.\nWould you like to puchase some?
+82	Yes
+83	No
+111	Helper Capsule
+112	Use your Helper Points to play this Capsule!\nPlay to acquire RARE ZMs!
+113	1 Play : 200 Helper Points
+114	Current Helper Points : {0}
+115	Insufficient Helper Points.
+116	Start
+117	{0} Capsules
+121	Rare Capsule
+122	ZM with Rarity of 4★+ Guaranteed!
+123	1 Play : 5 Gem Stones!
+124	Gem Stones Owned : {0}
+125	Insufficient Gem Stones.
+126	Buy
+127	{0} Rare Capsule(s) can be purchased.
+128	Start
+161	Your ID
+162	Search for friends using their ID!
+163	Search
+164	Write Mail
+165	[777777]Text(max 256 characters)[FFFFFF]
+166	Cancel
+167	Done
+168	Send
+171	News
+172	☆ Guerrilla Mission({0})\nEmergence of Metal Zeta
+181	Data Install
+182	What is Data Install?
+183	Please only use this option if it takes too long to load the app.
+189	Normal
+190	Fast
+191	Option
+192	BGM
+193	SFX
+194	Force
+195	Skills
+196	Language
+197	Battle Speed
+199	MENU
+200	[0ff370]ENE : {0}      [FFFFFF]Battle : {1}
+202	Leader Skill : [45ff63]{0}\n[ffffff]{1}
+203	Helper Skill : [45ff63]{0}\n[ffffff]{1}
+204	[FF0000]Non-friends Leader Skills won't activate.
+205	Enter
+206	Options
+207	My Items
+208	Quit
+209	Back
+210	Golds Acquired
+211	EXP Acquired
+212	to the next Rank : {0:#,#}
+213	ZM(s) Acquired
+214	Max Costs has increased by {0}.\nIt is now {1}!
+215	Max no. of friends has increased by {0}.\nIt is now {1}!
+216	Max Stamina has increased by {0}.\nIt is now {1}!
+217	 \nEnergy has been fully restored!
+218	RANK UP!
+219	1st Exploration Bonus!\n\nYou got [00FF00]1[FFFFFF] Gem Stone(s)!
+220	 
+222	Req. Rank :\nCosts :\nHP :\nATK :\nREC :
+223	HP :\nATK :\nREC :\nDEF :\nCosts :
+224	Lv. {0}\nCosts : {1}
+228	B.S. Skill : {0}
+229	Skill 1 : {0}
+230	Skill 2 : {0}
+231	Skill 3 : {0}
+232	Lv.1
+233	Turn :
+234	Leader
+235	Sub
+236	Total Cost:
+237	REC:
+238	ATK:
+239	Total HP:
+240	Leader Skill : [45ff63]{0}[ffffff]
+241	Parameter
+242	HP :
+243	ATK :
+244	REC :
+245	Cost :
+246	Max Lv. :
+247	Next Lv. In :
+248	Skill : [67a6ff]{0}[ffffff]
+249	Lv. {0} 
+250	Turn : {0}
+254	Select
+255	Check Info
+256	Cancel
+257	Lv. :\nSkill Lv. :\nHP :\nATK :\nREC :
+258	Delete
+259	Current EXP :
+260	To Next Lv. :
+261	{0}
+262	Back
+263	Base ZM
+264	Rank : {0}
+265	Current EXP : {0}
+266	Next Rank In : {0}
+267	[48ec55]{0:00}:{1:00} rem.[ffffff]
+269	Current EXP :\nTo Next Lv. :\n\n\nGolds Needed :
+270	{0}\n\n{1}\n\n{2}
+271	Maximum Level\nReached
+272	Material
+273	EXP gained :
+274	Add Many
+275	Begin Fusion!
+276	Base ZM
+282	Evo Material
+283	Coins Needed :
+284	Result
+285	Lv. :
+286	Skill Lv. :
+287	HP :
+288	ATK :
+289	REC :
+290	Evolve
+291	Add to Favorites
+292	My ID
+293	Remove from Favorites
+294	None
+300	Enter Nickname
+301	Choose your Nickname.
+302	Proceed with the selected ZM?
+400	MON
+401	TUE
+402	WED
+403	THU
+404	FRI
+405	SAT
+406	SUN
+501	Change Nickname
+502	Please enter a new Nickname.
+503	Confirm Nickname : "{0}" Would like to change it?
+511	Copyright
+512	 \nNKOONSTAR Co.,Ltd.\nAll Rights Reserved.\n
+523	Input Ch.
+524	Move Ch.
+525	{0} Ch.
+526	Connecting to Chat Server…
+527	Wait for {0} sec
+528	Entered [ff0000]{0}[ffffff] channel.
+529	Failed to connect to the channel.
+530	[ffa500]System[ffffff]
+531	There are previous data of exploration.\n\nYou can choose to continue to explore from previous spot, or you can prepare new exploration.
+532	Cont.
+533	Main
+534	{0} acquired {1}★ {2} from Rare Capsule. 
+601	{0} Cost(s) Increase
+602	Reduce {1} turns after {0} turns
+603	Owned:
+604	{0}\n\nAvailable again after {1} turns.\n\nAre you sure you want to use this skill?
+605	[45ff63]Change[ffffff]\n[45ff63]Order[ffffff]
+606	[ffa500]Reset[ffffff]
+607	[FFA500]In Use[FFFFFF]
+608	Select Language
+609	English
+610	Fav.
+611	Acq.
+612	Force
+613	ATK
+614	HP
+615	Rec
+616	+
+617	Type
+700	Are you sure you want to play LineZeta with English?
+701	Are you sure you want to change the language settings?
+702	Insufficient Energy
+703	Use 1 Gem Stone\nto restore Energy?
+704	Use
+705	Back
+706	Reached Maximum Capacity
+707	[dc143c]{0}[ffffff] ZMs exceeded the max number of capacity.
+708	Empty your cargo to proceed with exploration.
+709	 \nExpand, Fusion, or Sell your ZMs inorder to make empty slots in your cargo.
+710	Expand
+711	Fusion
+712	Sell ZMs
+713	LineZeta Terms and Privacy Policy
+714	Terms and Privacy Policy
+715	You need to agree with all Terms and Privacy Policy in order to play LineZeta.
+716	Check Terms and Privacy Policy\nthen click 'Agree' button
+717	To use the service of LINEZETA.
+718	Privacy Policy
+719	Agree
+722	Have you checked the Terms and Privacy Policy?
+723	Yes
+724	No
+725	Add
+726	Acquired Helper Points [ffbf30]{0}[ffffff]
+727	Explorer who helped you
+728	Would you like to send a friend request?
+729	[FDC62D]Explorer[FFFFFF]
+730	[9FDCFB]Friend[FFFFFF]
+731	Friend who helped you
+732	You max energy is too low.
+733	Empty your cargo to use Rare Capsule Machine.
+734	Would you like to skip tutorial missions?\n\nIf you skip tutorial missions, you will directed to use of Rare Capsule Machine.
+735	Skip
+736	Start
+737	{0} Points
+738	Your connection is unstable.\nPlease try again.
+739	Force : {0}   ATK : {1}\nZD Reserves\n
+740	{0}/{1}
+741	 \n\n{0}\n\n[ff0000]{1} ZD Costs[ffffff]\n\n
+742	 \n\n{0}\n\n{1}\n\n
+743	[00ff00]Ready[ffffff]
+744	[9FDCFB]10 Points[ffffff]
+745	[FDC62D]5 Points[ffffff]
+746	{0}\n\n[ff0000]{1} ZD Consume[ffffff]
+747	Leave your ID at Game Review\nand gather more friends.
+748	ZD :
+800	Game Data Transfer
+801	Input ID
+802	Please enter ID of game data which you wish to transfer.
+803	Certify Passcode
+804	Please certify your ID with passcode of game data which you wish to transfer.
+805	Certify
+806	Transfer Game Data
+807	Start to transfer Game Data.
+808	Please finish to certify your ID by entering passcode.
+809	 \nYou can authorize "Transfer Game Data" to transfer game dtat to other devices.\n\nWould you like to authorize?
+810	Able
+811	Disable
+812	Saving the setting
+813	Saving the setting complete.
+814	ID Input Error
+815	Please check your ID and re-enter them again.
+816	Passcode Input Error
+817	Your ID and Passcode does not match. Please check your passcode again and re-enter them.
+818	Certify Error
+819	You have failed to certify your ID and Passcode more than 3 times. Please contact LINEZETA support at LINEZETA homepage or try again after check your ID and Passcode.
+820	 \nYou can authorize "Transfer Game Data" to transfer game dtat to other devices.\n\nWould you like to unauthorize?
+821	Successfully changed your Game Data Transfer setting.\n\nYou can use your ID and passcode to use Game Data Transfer feature and your current passcode will be changed once you successfully transfer your game data other device. Please save below ID and passcode somewhere safe.
+822	Sauccessfully disabled Game Data Transfer Option.
+823	Failed to change Game Data Transfer setting.
+824	Access Granted
+825	Confirmation is complete.
+826	Access Denied
+827	Please check your ID and passcode.
+828	Game Data Transfer Disabled
+829	Game Data Transfer option is disabled.
+1000	Red
+1001	Blue
+1002	Green
+1003	Yellow
+1004	Black
+1005	Heal
+1006	Void
+1007	Offense Type
+1008	Physical Type+D314
+1009	Balance Type
+1010	Healer Type
+1011	Abyss Type
+1012	 
+1013	Zeta Drive Type
+1014	Zeta Type
+1015	Power-Up Material
+1016	Evo. Material
+1100	{0} mins remain
+1101	{0} hrs remain
+1102	{0} days remain
+1103	[00ff34]1/2 Energy[ffffff]
+1104	[00bfff]2x Drop[ffffff]
+1105	[fffb00]2x Golds[ffffff]
+1106	Processing your request.
+1107	Loading
+1108	Friend Request
+1109	ID : {0}
+1110	Friends : {0}/{1}
+1111	Would you like to send a friend request?
+1112	[00bfff]{0}x Drop[ffffff]
+1113	[fffb00]{0}x Gold[ffffff]
+1114	[00bfff]{0}x +Capsule[ffffff]
+1115	[ffff00]{0}x Skill up[ffffff]
+1201	New Version has been released
+1202	Please update your application in order to play LINEZETA.
+1203	Update
+1204	Downloading new version of Language Pack.
+2000	Force : {0}   ATK : {1}\nSkill\n
+2001	None
+2002	[67a6ff]{0}[ffffff]\n[FF1313]{1} Turn(s) left[FFFFFF]
+2003	Insf. Cost : {0}
+2004	Req. Capt. Rank : {0}
+2005	Req. Rank : {0}
+2006	Connection Error
+2007	Could not connect to the server.\nPlease try to reconnect \nwhere you have better connection.
+2008	Retry
+2009	Connecting to server.
+2010	Edit Squad
+2011	Insuficient Costs
+2012	Please edit your squad or choose lower rarnked Battle Ship to proceed with the exploration.
+2013	Exceed {0} Cost(s)
+2014	Select Captain
+2015	Lower Captain's Rank
+2016	You need a Captain with higher Rank in order to use this Battle Ship.\nPlease choose lower class of Battle Ship or Captain with higher Rank.
+2017	Req. Rank : {0}, Current Rank : {1}
+2100	Abort exploration
+2101	All Golds, Capsules and EXP collected from this mission will be lost.\n\nAre you sure you want to abort?
+2102	My Items
+2103	EXP Acquired\n\nGolds Acquired
+2104	Send a friend request to {0:0,0} user?
+2105	★ Warning ★\n\nPlease don't delete this App.\nDeleting this app will also delete all its data.\nDeleting app data will also cause the reset!\n\nLINEZETA is a free to play app, but it contains some in app purchase contents. Be aware of purchase completion by others.
+2106	 \nFrendis request has been sent to user {0:0,0}.
+2107	 \nThere is no user with such ID.
+2108	 \nCannot send a friend request due to unkown error.
+2109	 \n\nUser is already in your friend lists.
+2110	Delete ID
+2111	Deleting your current ID. This is cause you to create New ID and nickname when you restart the application.\n\nDo you still want to delete your ID?
+2112	Do you really want to delete your current ID? If is impossible to recover your current data once you delete your current ID.
+2113	You cannot add yourself as a friend.
+2114	End Game
+2115	Do you really want to end LINEZETA?
+2117	Return to Title Screen
+2118	Would you like to go back to Title Screen?
+2119	Leave a Comment
+2120	Would you like to rate LINEZETA?
+3000	Passcode
+3001	Your Passcode
+3002	Your Passcode proves that you are the owner of the game data on this device. Should you lose this data, you may be required to present your passcode to customer support.
+3003	※This is your unique passcode※\nDO NOT share this passcode with anyone else.
+3004	Display
+3005	Copy
+3006	Contact Us
+3007	Failed to send a Friend request because your Friends List is full.
+3008	Cannot accept a Friend request because your Friends List is full.
+3009	Base ZM's Lv. is low for Evo. Fusion. Please level up your ZM to the max level.
+3010	Material ZM is missing. Please check if one of your material ZM is on your Favorite list or in your squad.
+3011	Insufficient Golds. You do not have enough gold for Evo. Fusion.
+9000	Select a Server
+9001	Magellan
+9002	Seyfert
+9100	Would you like to play LINEZETA at this server?
+9101	[FF0000]※Notice : You cannot change the server once you choose one.※[FFFFFF]
+9200	http://linezeta.wordpress.com/
+9201	https://www.facebook.com/LINEZETA
+9202	http://linezeta.wordpress.com/
+9203	 
+9204	 
+9205	https://www.facebook.com/LINEZETA
+9500	Installing new updates.
+9501	Connecting to the Server.
+9502	Stocking ZMs in the Hanger.
+9503	Ready for Exploration. Please prepare for launch.
+9504	Thank you for leaving a comment.\nPlease keep paying attention to LINEZETA as we will do our best to provide better game experience.\n2 Gem Stones have been added to your account as a reward of participating our Event.\nTouch [OK] or [Delete] button to claim your reward.\n
+9505	 \n2 Gem Stones have been added to your account.\n
+9506	The coupon is expired.
+9607	The coupon has been used.
+9508	Invalid coupon. Please check your coupon again.
+9509	The product has been successfully added to your account
+9995	Server Maintainance
+9996	Server is under maintainance\n\n\nStart Date & Time : {0}.{1}.{2} {3} : {4}\nEnd Date & Time : {5}.{6}.{7} {8} : {9}\n\n\n※You cannot play LINEZETA during the server maintainance.
+9997	Unable to Connect to Log-in Server
+9998	Unable to connect to log-in server.\nPlease try again where you have better connection.\n\n\n※If you cannot persistantly connect to the server, please check Notice at our homepage.
+9999	Website
+10001	Owned : {0}
+11001	Terms and Condition
+11002	Agree to all Terms and Cond.
+11003	Kakao Login
+11004	Guest Login
+21001	News
+50001	Yes
+50002	No
+50003	OK
+50004	Cancel
+50005	Login Event
+90000	Continue?
+90001	Use 1 Gem Stone to continue?
+90002	 \nYou have {0} Gem Stone(s).
+90010	Do you really want to abort?
+90011	If you abort the mission, all\nGolds, Capsules and EXP collected\nfrom this mission will be lost.
+90012	Yes
+90013	No
+90014	Are you sure you want to abort?
+90015	Continue?
+90016	You have insuficient Gem Stones.\nWould you like to purchase them now?
+99981	Login Bonuses of {0} Gold(s) has been successfully added to your account.
+99982	Login Bonuses of {0} Helper Point(s) has been successfully added to your account.
+99983	Login Bonuses of {0} Gem Stone(s) has been successfully added to your account.
+99985	Login Bonuses of Lv. {1} {0} ZM(s) has been successfully added to your account.
+99991	Login Bonuses of {0} Gold(s) has been sent.\nTouch [OK] to receive your bonuses.
+99992	Login Bonuses of {0} Helper Point(s) has been sent.\nTouch [OK] to receive your bonuses.
+99993	Login Bonuses of {0} Gem Stone(s) has been sent.\nTouch [OK] to receive your bonuses.
+99995	Login Bonuses of Lv. {1} {0} ZM(s) has been sent.\nTouch [OK] to receive your bonuses.
+100001	Mission
+110001	Leader Skill :
+110002	Helper's Leader Skill :
+200001	ZM
+210001	Ship Dock
+210002	Edit Squad
+210003	Power-Up Fusion
+210004	Evo. Fusion
+210005	Sell ZMs
+210006	Hanger
+211001	Edit Squad
+211002	Select ZM
+211101	Lv.
+211102	Cost :
+211103	Max
+212001	Select Base ZM
+212002	Power-Up Fusion
+212003	Select Material ZM
+213001	Select Evo. ZM
+213002	Evolve
+214001	Sell ZMs
+214002	You are about to sell these ZMs.
+214003	The sales price is {0} Golds.
+214004	Are you sure you wish to continue?
+214005	[FF0000]***WARNING***[FFFFFF]
+214006	ZMs with a Rarity of 3★
+214007	or higher are included.
+214008	Are you sure?
+220001	Golds Needed :
+220002	EXP gained :
+220003	Total Sale Price :
+220004	No. Selected :
+220005	Owned :
+300001	Shop
+310001	[00FF00]Gem Stone Shop[FFFFFF]
+310004	Restore Energy
+310005	Increase Capacity
+310006	Increase Friend List
+310010	Enter the Coupon
+311001	$
+311002	Gem Stones {0}
+400001	Capsule
+410001	Helper Capsule
+410002	Rare Capsule
+500001	Friend
+510002	Friend List
+510003	Search ID
+510004	Mail / Friend Invitation
+510005	Send Mail
+511001	Lv.
+511002	Rank :
+511003	Last Login Time :
+511004	{0} mins ago
+511005	{0} hr ago
+511006	{0} d ago
+511007	Last login
+511008	Last login {0} mins ago
+511009	Last login {0} hr ago
+511010	Last login {0} d ago
+511011	Mail has been sent.
+513001	You have no mail.
+513101	Add Friend
+513102	Will you [00FF00]accept[FFFFFF] this friend's request?
+513103	[FFD700]FRIEND[FFFFFF]
+513104	[00FF00]ACCEPT[FFFFFF]
+513105	[B22222]DENY[FFFFFF]
+513106	Receive
+513107	[B22222]Deny[FFFFFF] this friend request?
+513108	Friends Request
+513109	Accept
+513110	Decline
+513111	Rank :
+514001	To : {0}
+514002	Delete
+514003	OK
+514004	From : {0}
+600001	ETC
+610001	News
+610002	Recent News
+610003	ZM Book
+610004	Game Data Transfer
+610006	Return to Title Screen
+610007	Option
+610008	Help
+610009	Support
+610010	Change Nickname
+610011	Delete ID
+610012	Copyright
+612001	Event/Update Info.
+612002	Blog
+612003	 
+612004	 
+612005	Facebook
+618001	Basic Rules
+618002	Game Tips
+618003	Useful Info
+618101	How to Line Cores\nLinning 2 or more Cores of the same color in a vertical, horizontal or diagonal!
+618102	Forces\nThere are 5 different Forces. Red, Blue, and Green are like Rock, Paper and Scissors, while Yellow and Black are vulnerable against each other.
+618103	HP Recovery\nRestore HP by lining Heal Cores!
+618104	Turn Count\nA turn passes every time you line a Core!
+618105	Enemy Attack\nEvemy ZMs will attack you after a certain number of turns have passed.
+618106	Squad\nSelect your favorite ZMs and assemble a dream squad! Your squad can contain up to 5 ZMs.
+618201	Edit Squad\nIf you're finding it difficult to clear a mission, it may be time to edit your squad!
+618202	Power-Up Fusion\nAre your ZMs leveling up?\n\nKeep fusing your ZMs to make them stronger!
+618203	Combos\nHave you been using combos?\n\nTry to line as many Cores as you can to gain benefits of combos!
+618204	Mass Attack\nWhen you're facing a lot of enemies, line 5 or more Cores to launch a Mass Attack!
+618205	Skills\nWhen an ally ZM's icon start to blink, it's time to unleash their Skill!\n\nThese Skills can come in handy!
+618206	Leader Skill\nZMs that have Leasder Skills will unleash these special abilities when you select them as your leader!
+618207	Attack Power\nThe more Cores you line at once, the more powerful your attack will be!
+618208	Defense Power\nAttacks are less effective when evemy DEF is high.\n\nIf this is the case, use the "Penetrate Shield" skill to make your enemies more vulnerable!
+618301	Targeting\nTap an enemy to focus attacks on it! Tap again to cancel the focus attacks!
+618302	Time Limit\nYou have a limited time to line Cores.\nYou can check the time gauge at the bottom of screen!
+618303	Helper\nPlay every day to increase your chances of being selected as another player's Helper!
+618304	Consecutive Login\nLogin for several consecutive days to receive a special bonus!
+618305	Rank Up\nWhen you increase in rank, your max Stamina, max team cost, or max No. of Friends will go up!
+618306	Helper Points\nHelper Points are awarded once per day. Come back tomorrow to get more Helper Points!
+618307	Fusion Bonus\nPerform Power-Up Fusion using ZMs that have the same Force to get an EXP bonus!
+618308	Evolve Fusion\nThere are certain ZMs that are eligible for Evo Fusion once they reach their maximum level.
+618309	Code Red Missions\nLogin every day and check out the LineZeta Code Red Events!
+618310	Helper Time!\nFor a short period after a Friend has logged in, you can select their leader as your helper. The closer in rank you are, the longer this period will be!
+618311	Helper Selection\nChoose helpers wisely! Once you have used a helper ZMs, you cannot use it again until its owner has logged out and logged back in once more!
+618312	Don’t Delete This App!\nDeleting this app will also delete all its data. Deleting app data will also cause the reset!
+618313	Favorite ZMs\nSelect "Add to Favorites" from the "Hanger" menu to add ZMs to your favorites!
+618314	Operation Mission\nOperation Missions are unlocked by clearing specific Episode Mission.
+618315	Conditional Mission\nConditional Missions will appear after you clear specific Operation Missions. Assemble a team of ZMs which meet a mission's conditions, and give it a try!
+618316	Set Skill\nCertain Zeta Mobiles have their unique Set Skill.\nComplete the Set Zeta Mobiles and form a powerful squad.
+618317	Your ID\nIn case you lose your app data, take a screen shot of the ID Search Screen, where your own ID is displayed!
+700001	Battle
+710001	League Mission
+710002	Time Attack
+800001	Captain List
+810001	Select
+810002	[00FF00]HIRE[FFFFFF]
+810003	Info
+810004	Cancel
+810005	[FFA500]Hired[FFFFFF]
+810006	[00FF00]Selected[FFFFFF]
+811001	Name :
+811002	Age :
+811003	Captain Skill :
+811004	Unit :
+811005	Rank :
+811501	Staff Serg.
+811502	Serg. 1st Class
+811503	Master Serg.
+811504	Serg. Major
+811505	Warrnat Officer
+811506	2nd Lieutenant
+811507	1st Lieutenant
+811508	Captain
+811509	Major
+811510	Lieutenant Major
+811511	Colonel
+811512	Brigadier General
+811513	Major General
+811514	Lieutenant General
+811515	General
+820001	Do you really want to hire this captain?
+820002	Price :
+820003	Purchase
+820004	Remove all non-leader ZMs\n\nfrom the squad.
+820005	Remove
+820006	$ 0.99
+820007	$ 4.99
+820008	$ 9.99
+820009	$ 19.99
+820010	$ 37.99
+820011	$ 49.99
+1000000	0
+1000001	Victo
+1000002	Victo Jr.
+1000003	Victor 
+1000004	Victor Zeta
+1000005	Plaga
+1000006	Plaga Jr.
+1000007	Plagas
+1000008	Plagas Zeta
+1000009	Halo
+1000010	Halo Jr.
+1000011	Haloro
+1000012	Haloro Zeta
+1000013	Sparky
+1000014	Sparky Jr.
+1000015	Sparkies
+1000016	Sparkies Zeta
+1000017	Predo
+1000018	Predo Jr.
+1000019	Predos
+1000020	Predos Zeta
+1000021	Red Jr. ZX
+1000022	Red ZX
+1000023	Volcano ZX
+1000024	Blue Jr. ZX
+1000025	Blue ZX
+1000026	Aurora ZX
+1000027	Green Jr. ZX
+1000028	Green ZX
+1000029	Stone ZX
+1000030	White Jr. ZX
+1000031	White ZX
+1000032	Holy ZX
+1000033	Black Jr. ZX
+1000034	Black ZX
+1000035	Devil ZX
+1000036	MA-I Boom
+1000037	MA-II Boom
+1000038	MA-I Sniper
+1000039	MA-II Sniper
+1000040	MA-I Launcher
+1000041	MA-II Launcher
+1000042	MA-I Electric
+1000043	MA-II Electric
+1000044	MA-I Shadow
+1000045	MA-II Shadow
+1000046	MK-I Red
+1000047	MK-II Red
+1000048	MK-I Blue
+1000049	MK-II Blue
+1000050	MK-I Green
+1000051	MK-II Green
+1000052	MK-I Sunrise
+1000053	MK-II Sunrise
+1000054	MK-I Dark
+1000055	MK-II Dark
+1000056	Red Retro
+1000057	Red Wolf Retro
+1000058	Blue Retro
+1000059	Blue Wolf Retro
+1000060	Retro
+1000061	Wolf Retro
+1000062	Red Schmidt
+1000063	Red Bear Schmidt
+1000064	Blue Schmidt
+1000065	Blue Bear Schmidt
+1000066	Green Schmidt
+1000067	Green Bear Schmidt
+1000068	Fenrir Fighter
+1000069	Fenrir Knight
+1000070	Ran Fighter
+1000071	Ran Knight
+1000072	Nanna Fighter
+1000073	Nanna Knight
+1000074	Balder Fighter
+1000075	Balder Knight
+1000076	Nott Fighter
+1000077	Nott Knight
+1000078	Fenrir Guardian
+1000079	Fenrir Big Guardian
+1000080	Ran Guardian
+1000081	Ran Big Guardian
+1000082	Nanna Guardian
+1000083	Nanna Big Guardian
+1000084	Balder Guardian
+1000085	Balder Big Guardian
+1000086	Nott Guardian
+1000087	Nott Big Guardian
+1000088	Kannery
+1000089	Kannery X-I
+1000090	Robin
+1000091	Robin X-I
+1000092	Grass
+1000093	Herba
+1000094	Solare
+1000095	Luce
+1000096	De Ryn
+1000097	De Luna
+1000098	Mars Soldier
+1000099	Mars General
+1000100	Maiquo Soldier
+1000101	Maiquo General
+1000102	Jupiter Soldier
+1000103	Jupiter General
+1000104	Harnus Soldier
+1000105	Harnus General
+1000106	Gigantes
+1000107	Evo. Gigantes
+1000108	Pluto Soldier
+1000109	Pluto General
+1000110	Twilight
+1000111	Evo. Twilight
+1000112	Vulcanu
+1000113	Vulcanus
+1000114	Schutoum
+1000115	Gebieter
+1000116	Vint
+1000117	Shtarker Vint
+1000118	Shock
+1000119	Blitz
+1000120	Unter
+1000121	Grund
+1000122	Velum
+1000123	Omega Velum
+1000124	Tempestars
+1000125	Omega Tempestars
+1000126	Ventus
+1000127	Omega Ventus
+1000128	Venus
+1000129	Omega Venus
+1000130	Mors
+1000131	Omega Mors
+1000132	Honooh
+1000133	Omikron Honooh
+1000134	Tatsumaki
+1000135	Omikron Tatsumaki
+1000136	Jisin
+1000137	Omikron Jisin
+1000138	Hikari
+1000139	Omikron Hikari
+1000140	Yami
+1000141	Omikron Yami
+1000142	Laxion Legend Zeta
+1000143	Furis Legend Zeta
+1000144	Grinder Legend Zeta
+1000145	Chevalier Legend Zeta
+1000146	Latune Legend Zeta
+1000147	Red Bandit
+1000148	Blue Bandit
+1000149	Green Bandit
+1000150	Sunrise Bandit
+1000151	Dark Bandit
+1000152	Core
+1000153	Zeta Core
+1000154	Mystic Zeta Core
+1000155	Red Anima
+1000156	Blue Anima
+1000157	Green Anima
+1000158	Sunrise Anima
+1000159	Dark Anima
+1000160	Aurora Anima
+1000161	Red Persona
+1000162	Blue Persona
+1000163	Green Persona
+1000164	Sunrise Persona
+1000165	Dark Persona
+1000166	Red Persona II
+1000167	Blue Persona II
+1000168	Green Persona II
+1000169	Sunrise Persona II
+1000170	Dark Persona II
+1000171	Red Persona III
+1000172	Blue Persona III
+1000173	Green Persona III
+1000174	Sunrise Persona III
+1000175	Dark Persona III
+1000176	Metal Force
+1000177	Hi-Metal Force
+1000178	Mega Metal Force
+1000179	Sunrise Force
+1000180	Hi-Sunrise Force
+1000181	Mega Sunrise Force
+1000182	Red Box
+1000183	Blue Box
+1000184	Green Box
+1000185	Yellow Box
+1000186	Dark Box
+1000187	Deus
+1000188	Evo. Deus
+1000189	Dea
+1000190	Evo. Dea
+1000191	Rot Roumi
+1000192	Rot Roumister
+1000193	Mag Roumi
+1000194	Mag Roumister
+1000195	Vert Roumi
+1000196	Vert Roumister
+1000197	Shara Roumi
+1000198	Shara Roumister
+1000199	Zeil Roumi
+1000200	Zeil Roumister
+1000201	Kannery Eagle
+1000202	Cruiser Robin
+1000203	Herba Saint
+1000204	Luce Solare
+1000205	Montshine
+1000206	Mars Zepeto
+1000207	Mercury Zepeto
+1000208	Jupitar Zepeto
+1000209	Solar Zepeto
+1000210	Lunatic Zepato
+1000211	Krater Volcano ZX
+1000212	Ze Aurora ZX
+1000213	Berg Stone ZX
+1000214	Blitz Holy ZX
+1000215	Chaos Devil ZX
+1000216	Patriot Zeta Original
+1000217	Runt Zeta Original
+1000218	Zerico Zeta Original
+1000219	Cluster Zeta Original
+1000220	Hellfire Zeta Original
+1000221	Siegfried
+1000222	Evo. Siegfried
+1000223	Viper
+1000224	Evo. Viper
+1000225	Valkyrie
+1000226	Evo. Valkyrie
+1000227	Zeta Seed
+1000228	Golden Boxer
+1000229	Flamme Mars
+1000230	Kalt Maiquo
+1000231	Eitbeven Jupiter Zeta
+1000232	Glanz Uranus
+1000233	Chaos Pluto Zeta
+1000234	Mystic Persona
+1000235	Mega KOON
+1000236	Spaher Trix
+1000237	Destiny Spaher Trix
+1000238	Eid Frost
+1000239	Destiny Eid Frost
+1000240	Succor Schild
+1000241	Destiny Succor Schild
+1000242	Gigantic Mirage
+1000243	Destiny Gigantic Mirage
+1000244	Vice Stil
+1000245	Destiny Vice Stil
+1000246	Double Red Anima
+1000247	Double Blue Anima
+1000248	Double Green Anima
+1000249	Double Sunrise Anima
+1000250	Double Dark Anima
+1000251	Double Aurora Anima
+1000252	Red Force
+1000253	Hi-Red Force
+1000254	Mega Red Force
+1000255	Blue Force
+1000256	Hi-Blue Force
+1000257	Mega Blue Force
+1000258	Green Force
+1000259	Hi-Green Force
+1000260	Mega Green Force
+1000261	Ultra Dark Force
+1000262	Flame Hardship
+1000263	Brave Hardship
+1000264	Vint Hardship
+1000265	Miz Hardship
+1000266	Root Hardship
+1000267	Viper Hardship
+1000268	Fulmen Hardship
+1000269	Leon Hardship
+1000270	Myst Hardship
+1000271	Death Hardship
+1000272	Thrud
+1000273	C.O.V Thrud
+1000274	Randgriz
+1000275	C.O.V Randgriz
+1000276	Alvitr
+1000277	C.O.V Alvitr
+1000278	Hlocc
+1000279	C.O.V Hlocc
+1000280	Mist
+1000281	C.O.V Mist
+1000282	KOON 
+1000283	Python Destrution Zeta
+1000284	Underwater Destruction Zeta
+1000285	Hawk Destruction Zeta
+1000286	Starstrick Destruction Zeta
+1000287	Yakhont Destruction Zeta
+1000288	Boom
+1000289	Strike
+1000290	Super Strike Boom
+1000291	Ice
+1000292	Ice Tempest
+1000293	Mega Ice Tempest
+1000294	Hawk
+1000295	Hawk Rock
+1000296	Ultra Hawk Rock
+1000297	Star
+1000298	Starlight
+1000299	Starlight Angel
+1000300	Darkness
+1000301	Shadow
+1000302	Shadow Joker
+1000303	Red Satellite
+1000304	Red Satellite II
+1000305	Blue Satellite
+1000306	Blue Satellite II
+1000307	Green Satellite
+1000308	Green Satellite II
+1000309	Ultra Gold Force
+1000310	Blue Armor Schmied
+1000311	Green Armor Schmied
+1000312	Red Armor Schmied
+1000313	Green Metal Schmied
+1000314	Blue Metal Schmied
+1000315	Blue Metal Schmied
+1000316	Fenrir Mega Guardian
+1000317	Ran Mega Guardian
+1000318	Nanna Mega Guardian
+1000319	Balder Mega Guardian
+1000320	Nott Mega Guardian
+1000321	Aurora Bandit
+1000322	Kalt Vulcanus
+1000323	Eitbeven Vulcanus
+1000324	Glanz Vulcanus
+1000325	Chaos Vulcanus
+1000326	Flamme Gebieter
+1000327	Eitbeven Gebieter
+1000328	Glanz Gebieter
+1000329	Chaos Gebieter
+1000330	Flamme Shtarker
+1000331	Kalt Shtarker Vint
+1000332	Glanz Shtarker Vint
+1000333	Chaos Shtarker Vint
+1000334	Flamme Blitz
+1000335	Kalt Blitz
+1000336	Eitbeven Blitz
+1000337	Chaos Blitz
+1000338	Flamme Grund
+1000339	Kalt Grund
+1000340	Eitbeven Grund
+1000341	Glanz Grund
+1000342	Faust
+1000343	Faust Arms
+1000344	Rai
+1000345	Viridian Rai
+1000346	Repulsor
+1000347	Radiant Repulsor
+1000348	Shine Lancer
+1000349	Shine Superior Lancer
+1000350	Shadow Lancer
+1000351	Shadow Superior Lancer
+1000352	Ignis
+1000353	SC Ignis
+1000354	Aqua
+1000355	SC Aqua
+1000356	Tera
+1000357	SC Tera
+1000358	Stella
+1000359	SC Stella
+1000360	Chaos
+1000361	SC Chaos
+1000362	Baltoz
+1000363	Xi Baltoz
+1000364	Kyma
+1000365	Xi Kyma
+1000366	Reiter
+1000367	Klein Reiter
+1000368	Victoria
+1000369	Xi Victoria
+1000370	Iceberg
+1000371	Xi Iceberg
+1000372	Highland
+1000373	Xi Highland
+1000374	Thunder
+1000375	Xi Thunder
+1000376	Loki
+1000377	Xi Loki
+1000378	Fire Beast
+1000379	Fire Beast Rex
+1000380	Storm Beast
+1000381	Storm Beast Martin
+1000382	Prairie Beast
+1000383	Prairie Beast Tara
+1000384	Blitz Beast
+1000385	Blitz Beast Luna
+1000386	Darkness Beast
+1000387	Darkness Beast Schla
+1000388	Omega Light Velum
+1000389	Omega Dark Velum
+1000390	Omega Kelum Tempestars
+1000391	Omega Abyss Tempestars
+1000392	Omega Fulmen St. Ventus
+1000393	Omega Devil St. Ventus
+1000394	Omega Cosmos Venus
+1000395	Omega Chaos Venus
+1000396	Omega Arch Mors
+1000397	Omega Abyss Mors
+1000398	Magnus Gladius
+1000399	Antiquss Magnus Gladius
+1000400	Glacies Lamina
+1000401	Antiquss Glacies Lamina
+1000402	Dolor Ululo
+1000403	Antiquss Dolor Ululo
+1000404	Lux Arcus
+1000405	Antiquss Lux Arcus
+1000406	Tonitrus Malleus
+1000407	Antiquss Tonitrus Malleus
+1000408	Ultimate Laxion LZ
+1000409	Ultimate Furis LZ
+1000410	Ultimate Grinder LZ
+1000411	Ultimate Chevalier LZ
+1000412	Ultimate Latune LZ
+1000413	Black Jewel
+1000414	Samurai
+1000415	Ryu
+1000416	Tanuki
+1000417	Saru
+1000418	Akuma
+1000419	S.G. Samurai
+1000420	S.G. Ryu
+1000421	S.G. Tanuki
+1000422	S.G. Saru
+1000423	S.G. Akuma
+1000424	Little Satan
+1000425	Little Rhino
+1000426	Little Python
+1000427	Little Bee
+1000428	Little Bison
+1000429	Super Queen Sunrise Force
+1000430	Super Queen Dark Force
+1000431	Fenrir Rebel V77
+1000432	Fenrir Elite Rebel V77
+1000433	Ran Rebel C68
+1000434	Ran Elite Rebel C68
+1000435	Nanna Rebel H01
+1000436	Nanna Elite Rebel H01
+1000437	Balder Rebel E29
+1000438	Balder Elite Rebel E29
+1000439	Nott Rebel X16
+1000440	Nott Elite Rebel X16
+1000441	Sunburn Zeta Seed
+1000442	Sea Dragon Zeta Seed
+1000443	Granit Zeta Seed
+1000444	Fave Row Zeta Seed
+1000445	Sticks Zeta Seed
+1000446	Ronin
+1000447	Akumyou Ronin
+1000448	Blue Wing
+1000449	Angelic Blue Wing
+1000450	Head Hunter
+1000451	Knight Hunter
+1000452	Kite
+1000453	Kite Slinger
+1000454	Shot
+1000455	Drop Shot
+1000456	Kuma
+1000457	Heavy Kuma
+1000458	Waffe
+1000459	Farbe Rot Waffe
+1000460	Plural
+1000461	Farbe Blau Plural
+1000462	Modal
+1000463	Farbe Grun Modal
+1000464	Landkrieg
+1000465	Farbe Gelb Landkrieg
+1000466	Schuhwerk
+1000467	Farbe Violett Schuhwerk
+1000468	A
+1000469	A
+1000470	A
+1000471	A
+1000472	A
+1000473	A
+1000474	A
+1000475	Rot Roumi Meister
+1000476	Mag Roumi Meister
+1000477	Vert Roumi Meister
+1000478	Shara Roumi Meister
+1000479	Zeil Roumi Meister
+1000480	Victor Grand Zeta
+1000481	Plagas Depth Zeta
+1000482	Haloro Gaia Zeta
+1000483	Sparkies Sol Zeta
+1000484	Predos Lunar Zeta
+1000485	A
+1000486	A
+1000487	A
+1000488	A
+1000489	A
+1000490	Vulcan
+1000491	Lambda Vulcan
+1000492	Iceberk
+1000493	Lambda Iceberk
+1000494	Berg
+1000495	Lambda Berg
+1000496	Scheinen
+1000497	Lambda Scheinen
+1000498	Tot
+1000499	Lambda Tot
+1000500	A
+1000501	A
+1000502	Hainzel
+1000503	Abyss Hainzel
+1000504	Schueler
+1000505	Abyss Schueler
+1000506	Lindauer
+1000507	Abyss Lindauer
+1000508	Maestlin
+1000509	Abyss Maestlin
+1000510	Maurolyco
+1000511	Abyss Maurolyco
+1000512	Phase II Gigantes
+1000513	Phase II Siegfried
+1000514	Phase II Viper
+1000515	Phase II Valkyrie
+1000516	Phase II Twilight
+1000517	Gift Capsule (Red)
+1000518	Gift Capsule (Blue)
+1000519	Gift Capsule (Green)
+1000520	Rico Zeta Fire
+1000521	Rico Zeta Aqua
+1000522	Rico Zeta Peace
+1000523	Red Force Zeta
+1000524	Blue Force Zeta
+1000525	Green Force Zeta
+1000526	Satan
+1000527	Noble Satan
+1000528	Rhino
+1000529	Noble Rhino
+1000530	Python
+1000531	Noble Python
+1000532	Bee
+1000533	Noble Bee
+1000534	Bison
+1000535	Noble Bison
+1000536	A
+1000537	A
+1000538	A
+1000539	A
+1000540	A
+1000541	A
+1000542	A
+1000543	A
+1000544	A
+1000545	A
+1000546	A
+1000547	A
+1000548	A
+1000549	A
+1000550	A
+1000551	A
+1000552	A
+1000553	A
+1000554	A
+1000555	Epel
+1000556	Blazing Epel
+1000557	Eridia
+1000558	Cyclone Eridia
+1000559	Lartirs
+1000560	Dryad Lartris
+1000561	Prious
+1000562	Lightning Prious
+1000563	Ksebett
+1000564	Cursed Ksebett
+1000565	Thraces
+1000566	Cavalier Thraces
+1000567	Murmilo
+1000568	Cavalier Murmilo
+1000569	Retiari
+1000570	Cavalier Retiari
+1000571	Equite
+1000572	Cavalier Equite
+1000573	Secutor
+1000574	Cavalier Secutor
+1000595	A
+1000596	Dea EX
+1000597	Evolution Dea EX
+1000598	Dea FX
+1000599	Evolution Dea FX
+1000600	Sunrise Satellite I
+1000601	Sunrise Satellite II
+1000602	Dark Satellite I
+1000603	Dark Satellite II
+1000604	A
+1000605	A
+1000606	A
+1000607	A
+1000608	A
+1000609	A
+1000610	A
+1000611	A
+1000612	A
+1000613	A
+1000614	A
+1000615	A
+1000616	A
+1000617	Ultra Red Force
+1000618	Ultra Blue Force
+1000619	Ultra Green Force
+1000620	A
+1000621	A
+1000622	A
+1000623	A
+1000624	A
+1000625	A
+1000626	A
+1000627	A
+1000628	A
+1000629	A
+1000630	A
+1000631	A
+1000632	A
+1000633	A
+1000634	A
+1000635	A
+1000636	A
+1000637	A
+1000638	A
+1000639	A
+1000640	Red - Origin of Z
+1000641	Blue - Origin of Z
+1000642	Green - Origin of Z
+1000643	Yellow - Origin of Z
+1000644	Black - Origin of Z
+1000645	Mystic - Origin of Z
+1000646	A
+1000647	A
+1000648	A
+1000649	A
+1000650	A
+1000651	A
+1000652	A
+1000653	A
+1000654	A
+1000655	A
+1000656	A
+1000657	A
+1000658	A
+1000659	ZMroid
+1000660	Super ZMroid
+1000661	A
+1000662	A
+1000663	A
+1000664	A
+1000665	A
+1000666	A
+1000667	A
+1000668	A
+1000669	Executor
+1000670	Nell Executor
+1000671	Ariel
+1000672	FW Ariel
+1000673	A
+1000674	A
+1000675	A
+1000676	A
+1000677	A
+1000678	A
+1000679	A
+1000680	A
+1000681	A
+1000682	A
+1000683	A
+1010000	Hermes
+1010001	Seres
+1010002	Ares
+1010003	Venus
+1010004	Hades
+1010005	Abyss Neptune
+1010006	Dark Minerva
+1100000	None
+1100001	Reinforced Durablity
+1100002	Green Hyper Booster
+1100003	Green Sync Booster
+1100004	Dark Flame Booster
+1100005	Black Light Booster
+1100006	Black Ice Booster
+1100007	Hybrid Blue Droid
+1100008	Enhance Blue Plasma 
+1100009	Yellow Flame Plasma
+1100010	Chain Attack
+1100011	Offense Field
+1100012	Offense Booster
+1100013	Red Droid
+1100014	Abyss Field
+1100015	Emergency Evade
+1100016	Green Hyper Booster
+1100017	Penta Combo
+1100018	Alpha Shield
+1100019	Alpha Armor
+1100020	Green Armor
+1100021	Green Shield
+1100022	Hyper Support
+1100023	Ever Green
+1100024	United Tactics
+1100025	Balance A Field
+1100026	Delay Field
+1100027	Black Dragon
+1100028	Black Reflector
+1100029	Repair Booster
+1100030	Green Alpha Support
+1100031	Devil Field
+1100032	Offensive Converter
+1100033	Light Reflector
+1100034	Repair Alpha Droid
+1100035	Repair Support
+1100036	Reinforced Shield
+1100037	Golden Frame Boster
+1100038	Balance Hyper Booster
+1100039	Balance A Support
+1100040	Completed Offense Droid
+1100041	Proto-type Offense Droid
+1100042	Flame Ice Shield
+1100043	Enhance Blue Frame 
+1100044	Blue Reinforced Armor
+1100045	Blue Shield
+1100046	Blue Defensive Mode
+1100047	Blue Hyper Support
+1100048	Blue Plasma
+1100049	Shivering Heaven
+1100050	Frame Converter
+1100051	Green Reinforced Frame
+1100052	Green Reinforced Armor
+1100053	Green Defensive Mode
+1100054	Proto-type Repair Droid
+1100055	Repair Droid
+1100056	Nine Tres
+1100057	D Hyper Booster
+1100058	Golden Hyper Booster
+1100059	Reinforced Armor
+1100060	Berserker Mode
+1100061	Shadow Evade
+1100062	Red Enhance Frame
+1100063	Green Flame Armor
+1100064	Green Flame Shield
+1100065	Red Omega Booster
+1100066	Balance Repair Droid
+1100067	Red Reinforced Frame
+1100068	Double Quatro
+1100069	Flame Oath
+1100070	Flame Oath
+1100071	Red Armor
+1100072	Red Shield
+1100073	Red Reinforced Droid
+1100074	Red Hyper Support
+1100075	Red Support
+1100076	Green Flame Star
+1100077	Red Light Star
+1100078	Black Flame Star
+1100079	Chilling Red Star
+1100080	Plant Droid
+1100081	Flame Reflector
+1100082	Blue Dragon Booster
+1100083	Mad King
+1100084	Green Light Shield
+1100085	Twinkle Green Star
+1100086	Twinkle Burning Star
+1100087	Twinkle Dark Star
+1100088	Twinkle Cold Star
+1100089	Light Canceler
+1100090	Yellow Reinforced Armor
+1100091	Yellow Reinforce Shield
+1100092	Yellow Reinforce Shield
+1100093	Yellow Armor
+1100094	Yellow Shield
+1100095	Flash Defense Mode
+1100096	Flash Hyper Support
+1100097	Flash Droid
+1100098	Deca Combo
+1100099	Black Mega Shield
+1100100	Burning Ice Armor
+1100101	Shivering Armor Droid
+1100102	Balance Droid
+1100103	Yellow Alpha Droid
+1100104	Abyss Alpha Droid
+1100105	Emerald Armor
+1100106	Sapphire Armor
+1100107	Black Light Armor
+1100108	Green Siege Mode
+1100109	Blue Siege Mode
+1100110	Red Siege Mode
+1100111	Black Ice Plasma
+1100112	Green Hyper Booster
+1100113	Proto-type Shield
+1100114	Full Charged Shiled
+1100115	Enhance Balance Shield
+1100116	Green Reflector
+1100117	Burning Offensive Mode
+1100118	Half Charged Delta Field
+1100119	Sword of Heaven
+1100120	Alpha Repair Droid
+1100121	Double Slash
+1100122	Freeze Time
+1100123	Dragon Berett
+1100124	Abyss Alpha Field
+1100125	Abyss Reinforced Armor
+1100126	Abyss Defense Mode
+1100127	Offensive Mode
+1100128	Blue Metal Armor
+1100129	Abyss Hyper Support
+1100130	Abyss Hyper Droid
+1100131	Abyss Booster
+1100132	Black Hyper Booster
+1100133	Hybrid Dragon
+1100134	Black Hybrid Droid
+1100135	Black A Booster
+1100136	Green Dragon Droid
+1100137	Cold Black Shield
+1100138	Black Reinforced Armor
+1100139	Black Reinforced Shield
+1100140	Black Reinforced Shield
+1100141	Black Armor
+1100142	Black Shield
+1100143	Black Defense Mode
+1100144	Black Droid
+1100145	Black A Support
+1100146	Cold Fire Armor
+1100147	Blue Hyper Droid
+1100148	Blue Armor
+1100149	Blue Hyper Booster
+1100150	Double Attack
+1100151	Double Strike
+1100152	Balance Support
+1100153	Dragon's Skin
+1100154	Dragon's Fang
+1100155	Heaven's Dragon
+1100156	Demi Dragon
+1100157	Demi Dragon's Fang
+1100158	Demi Dragon's Berett
+1100159	Alpha Dragon Boost
+1100160	Burning Emerald
+1100161	Reinforced Shield
+1100162	Black Hyper Booster
+1100163	Black Plant Armor
+1100164	Balance Shield
+1100165	Green Hyper Support
+1100166	Balance Stance
+1100167	Balance Omega Droid
+1100168	Hell's Shouting
+1100169	Survival
+1100170	Reinforced Shield
+1100171	Abril Converter
+1100172	Hyper Converter
+1100173	Last Stand
+1100174	Green Flame Star
+1100175	Green Twinkle Star
+1100176	Dark Green Star
+1100177	Green Ice Star
+1100178	Emergency Repair
+1100179	Repair
+1100180	Repair Droid
+1100181	Alpha Dragon Support
+1100182	Black Plasma
+1100183	Quick
+1100184	Quick Boost
+1100185	Defensive Formation
+1100186	Reinforced Shield
+1100187	Yellow Hyper Booster
+1100188	Penta Plasma
+1100189	Gold Dragon's Beam
+1100190	Black Abyss Droid
+1100191	Green Ice Star
+1100192	Flame Ice Star
+1100193	Blue Light Star
+1100194	Black Ice Star
+1100195	Full Charged Attack
+1100196	Offensive Droid
+1100197	Offensive Hyper Support
+1100198	Red Hyper Booster
+1100199	Red Omega Droid
+1100200	Flame Booster
+1100201	Red Dragon Droid
+1100202	Quadruple Combo
+1100203	Blue Reflector
+1100204	Reinforced Frame
+1100205	Golden Frame Armor
+1100206	Blue Hybrid Booster
+1100207	Green A Booster
+1100208	Golden Energy
+1100209	Green Reflector
+1100210	Heaven's Plasma
+1100211	Rot Particle
+1100212	Blau Pulse
+1100213	Massive Force
+1100214	Yellow Lancer
+1100215	Balck Lancer
+1100216	Shield & Gunner
+1200000	None
+1200001	2.5x HP for Physical type Robots.
+1200002	2x ATK and RCV for Green Force Robots.
+1200003	2x ATK for Green and Black Force Robots.
+1200004	2x ATK for Red and Black Force Robots.
+1200005	2x ATK for Yellow and Black Force Robots.
+1200006	2x ATK for Blue and Black Force Robots.
+1200007	1.5x HP, ATK, and RCV for Blue Force Robots.
+1200008	When lining 4 or more Cores, damage start to increase up to 2.5x.
+1200009	2x ATK for Yellow and Red Force Robots.
+1200010	2x to all attacks when reaching 8 combos or above.
+1200011	2.5x ATK for Offense type Robots.
+1200012	2x ATK for Offense Force Robots.
+1200013	2x HP and ATK for Red Force Robots.
+1200014	2.5x ATK for Abyss Force Robots.
+1200015	May survive when HP is reduced to 0.
+1200016	2x ATK and RCV for Green Force Robots.
+1200017	1.5x to all attacks when reaching 5 combos or above.
+1200018	Takes less damage from Green and Blue Force enemy robots.
+1200019	Take half damage from Green and Blue Force enemy robots.
+1200020	Take half damage from Green Force enemy robots.
+1200021	Take less damage from Green Force enemy robots.
+1200022	1.5x ATK and RCV for Green Force Robots.
+1200023	When lining 4 or more Cores, damage start to increase up to 2x.
+1200024	2.5x to all attacks when ZD guage is full.
+1200025	2.5x ATK for Balance type Robots.
+1200026	Extend time limit for linning Core by a little.
+1200027	2x ATK for Black Force and Zeta type Robots.
+1200028	Occasionally counter with Black Force.
+1200029	2x HP for Healer type Robots.
+1200030	1.5x HP, ATK, and RCV for Green Force Robots.
+1200031	Massively reduce damage taken from Black Force enemy Robots.
+1200032	2.5x ATK for Physical type Robots.
+1200033	Occasionally counter with Yellow Force.
+1200034	1.5x HP, ATK, and RCV for all Healer type Robots.
+1200035	1.5x ATK and RCV for Healer type Robots.
+1200036	Reduce all damage taken.
+1200037	2x ATK and RCV for Yellow Force and Physical type Robots.
+1200038	2x HP and ATK for Balance type Robots.
+1200039	1.5x ATK for Balance type Robots.
+1200040	2x HP and ATK for Offense type Robots.
+1200041	1.5x ATK for Offense type Robots.
+1200042	Take less damage from Blue and Red Force enemy robots.
+1200043	2.5x HP for Blue Force Robots.
+1200044	2x HP for Blue Force Robots.
+1200045	Take less damage from Blue Force enemy robots.
+1200046	2x HP and RCV for Blue Force Robots.
+1200047	1.5x ATK and RCV for Blue Force Robots.
+1200048	When lining 4 or more Cores, damage start to increase up to 2x.
+1200049	2.5x ATK for all Zeta Drive type and Blue Force Robots .
+1200050	2x ATK for Physical type Robots.
+1200051	2.5x HP for Green Force Robots.
+1200052	2x HP for Green Force Robots.
+1200053	2x HP and RCV for Green Force Robots.
+1200054	2x ATK for Healer type Robots.
+1200055	2.5x ATK for Healer type Robots.
+1200056	3x to all attacks when reaching 9 combos or above.
+1200057	2x HP and ATK for Zeta type Robots.
+1200058	2x ATK and RCV for Yellow Force Robots.
+1200059	2.5x HP for Healer Force Robots.
+1200060	3x ATK for all Robots when HP is less than 30%.
+1200061	Reduce all damage taken by 20%.
+1200062	2x HP for Red and Yellow Force Robots.
+1200063	Take half damage from Red and Green Force enemy robots.
+1200064	Take less damage from Red and Green Force enemy robots.
+1200065	2x ATK and RCV for Red Force Robots.
+1200066	2.5x RCV for Balance type Robots.
+1200067	2.5x HP for Red Force Robots.
+1200068	When lining 4 or more Cores, damage start to increase up to 3.5x.
+1200069	2x HP for Red Force Robots.
+1200070	2x HP for Red Force Robots.
+1200071	Take half damage from Red Force enemy robots.
+1200072	Take less damage from Red Force enemy robots.
+1200073	2x HP and RCV for Red Force Robots.
+1200074	1.5x ATK and RCV for Red Force Robots.
+1200075	When lining 4 or more Cores, damage start to increase up to 2x.
+1200076	2x ATK for Green and Red Force Robots.
+1200077	2x ATK for Yellow and Red Force Robots.
+1200078	2x ATK for Black and Red Force Robots.
+1200079	2x ATK for Blue and Red Force Robots.
+1200080	2x ATK and RCV for Green Force and Healer type Robots.
+1200081	Rarely counter with massive Red Force.
+1200082	2x ATK for Blue Force and Zeta type Robots.
+1200083	3x ATK for all Robots when HP is less than 30%.
+1200084	Take less damage from Yellow and Green Force enemy robots.
+1200085	2x ATK for Green and Yellow Force Robots.
+1200086	2x ATK for Red and Yellow Force Robots.
+1200087	2x ATK for Black and Yellow Force Robots.
+1200088	2x ATK for Blue and Yellow Force Robots.
+1200089	Massively reduce damage taken from Yellow Force enemy Robots.
+1200090	2.5x HP for Yellow Force Robots.
+1200091	2x HP for Yellow Force Robots.
+1200092	2x HP for Yellow Force Robots.
+1200093	Take half damage from Yellow Force enemy robots.
+1200094	Take less damage from Yellow Force enemy robots.
+1200095	2x HP and RCV for Yellow Force Robots.
+1200096	1.5x ATK and RCV for Yellow Force Robots.
+1200097	When lining 4 or more Cores, damage start to increase up to 2x.
+1200098	4x to all attacks when reaching 10 combos or above.
+1200099	Massively reduce damage taken from Black Force enemy Robots.
+1200100	Take half damage from Red and Black Force enemy robots.
+1200101	2x HP and ATK for Blue Force Robots.
+1200102	2x ATK for Balance type Robots.
+1200103	1.5x HP, ATK, and RCV for Yellow Force Robots.
+1200104	2x ATK and RCV for Abyss type Robots.
+1200105	Take half damage from Yellow and Green Force enemy robots.
+1200106	Take half damage from Blue and Yellow Force enemy robots.
+1200107	Take half damage from Yellow and Black Force enemy robots.
+1200108	2x HP and RCV for Green Force Robots.
+1200109	2x HP and RCV for Blue Force Robots.
+1200110	2x HP and RCV for Red Force Robots.
+1200111	2x ATK for Black and Blue Force Robots.
+1200112	2x HP and ATK for Green Force Robots.
+1200113	Reduce all damage taken by a little.
+1200114	Sharply reduce all damage taken when HP is at 100%.
+1200115	2.5x HP for Balance type Robots.
+1200116	Rarely counter with massive Green Force.
+1200117	2x ATK and RCV for Red Force and Offense type Robots.
+1200118	2.5x to all attacks when HP is above 50%.
+1200119	2x ATK for all Zeta Drive type Robots.
+1200120	Extremely repairs HP when Cores are lined.
+1200121	Inflict extra damage after lining Cores.
+1200122	Extend time limit for linning Core by a lot.
+1200123	2x ATK for Zeta type Robots.
+1200124	3.5x ATK for Abyss type Robots.
+1200125	2x RCV for Abyss type Robots.
+1200126	2x HP and RCV for Abyss type Robots.
+1200127	2x ATK for Offense type Robots.
+1200128	Take half damage from Black and Blue Force enemy Robots.
+1200129	1.5x ATK and RCV for Abyss type Robots.
+1200130	1.5x HP, ATK, and RCV for Abyss type Robots.
+1200131	2x ATK for Abyss type Robots.
+1200132	2x ATK and RCV for Black type Robots.
+1200133	2x ATK and RCV for Zeta type Robots.
+1200134	1.5x HP, ATK, and RCV for Black Force Robots.
+1200135	When lining 4 or more Cores, damage start to increase up to 2.5x.
+1200136	2x ATK for Green Force and Zeta type Robots.
+1200137	Take less damage from Black and Blue Force enemy Robots.
+1200138	2.5x HP for Black Force Robots.
+1200139	2x HP for Black Force Robots.
+1200140	2x HP for Black Force Robots.
+1200141	Take half damage from Black Force enemy Robots.
+1200142	Take less damage from Black Force enemy Robots.
+1200143	2x HP for Black Force Robots.
+1200144	1.5x ATK and RCV for Black Force Robots.
+1200145	When lining 4 or more Cores, damage start to increase up to 2x.
+1200146	Take half damage from Red and Blue Force enemy Robots.
+1200147	2x ATK and RCV for Blue Force Robots.
+1200148	Take half damage from Blue Force enemy Robots.
+1200149	2x ATK and RCV for Blue Force Robots.
+1200150	Inflict extra damage after lining Cores.
+1200151	Inflict extra damage after lining Cores.
+1200152	1.5x ATK for Balance type Robots.
+1200153	2x HP for all Zeta type Robots.
+1200154	2.5x ATK for all Zeta type Robots.
+1200155	2x HP for all Zeta and Zeta Drive type Robots.
+1200156	1.5x HP for all Zeta and Zeta Drive type Robots.
+1200157	1.5x ATK for all Zeta and Zeta Drive type Robots.
+1200158	2x ATK for all Zeta and Zeta Drive type Robots.
+1200159	2.5x ATK for Zeta type Robots.
+1200160	2x HP for Green and Blue Force Robots.
+1200161	Reduce all damage received by 20%.
+1200162	2x ATK and RCV for Black Force Robots.
+1200163	Take half damage from Black Force enemy Robots.
+1200164	1.5x HP for Balance type Robots.
+1200165	1.5x ATK and RCV for Green Force Robots.
+1200166	1.5x ATK and RCV for Balance type Robots.
+1200167	1.5x HP, ATK, and RCV for Balance type Robots.
+1200168	10x to all attacks when reaching 13 combos or above.
+1200169	5x to all attacks when HP is below 20%.
+1200170	Reduce all damage taken.
+1200171	1.5x HP, ATK, and RCV for Physical type Robots.
+1200172	1.5x ATK and RCV for Physical type Robots.
+1200173	May survive when HP is reduced to 0.
+1200174	2x ATK for Red and Green Force Robots.
+1200175	2x ATK for Yellow and Green Force Robots.
+1200176	2x ATK for Black and Green Force Robots.
+1200177	2x ATK for Blue and Green Force Robots.
+1200178	Repairs HP by a little when Cores are lined.
+1200179	Repairs HP when Cores are lined.
+1200180	Repairs HP by a lot when Cores are lined.
+1200181	1.5x ATK for Zeta type Robots.
+1200182	2.5x ATK for Black Force Robots.
+1200183	Extend time limit for lining Cores by a little.
+1200184	Extend time limit for lining Cores .
+1200185	1.5x HP and RCV for Healer type Robots.
+1200186	Reduce all damage taken.
+1200187	2x ATK and RCV for Yellow Force Robots.
+1200188	When lining 6 or more Cores, damage start to increase up to 6x.
+1200189	2x ATK for Yellow Force and Zeta type Robots.
+1200190	2x ATK and RCV for Black Force and Abyss type Robots.
+1200191	2x ATK for Green and Blue Force Robots.
+1200192	2x ATK for Red and Blue Force Robots.
+1200193	2x ATK for Yellow and Blue Force Robots.
+1200194	2x ATK for Black and Blue Force Robots.
+1200195	3x to all attacks when HP is full.
+1200196	1.5x HP, ATK, and RCV for Offense type Robots.
+1200197	1.5x ATK and RCV for Offense type Robots.
+1200198	2x ATK and RCV for Red Force Robots.
+1200199	1.5x HP, ATK, and RCV for Red Force Robots.
+1200200	When lining 4 or more Cores, damage start to increase up to 2.5x.
+1200201	2x ATK for Red Force and Physical type Robots.
+1200202	2x to all attacks when reaching 4 combos or above.
+1200203	Rarely counter with massive Blue Force.
+1200204	2x HP for Physical type Robots.
+1200205	Take half damage from Red and Yellow Force enemy Robots.
+1200206	2x ATK and RCV for Blue Force and Balance type Robots.
+1200207	When lining 4 or more Cores, damage start to increase up to 2.5x.
+1200208	When lining 4 or more Cores, damage start to increase up to 2.5x.
+1200209	Occasionally counter with Green Force.
+1200210	2.5x ATK for Zeta Drive type Robots.
+1200211	2x HP and ATK for Offense type ZMs.
+1200212	1.5x HP, ATK and RCV for Blue Force ZMs.
+1200213	2x ATK and RCV for Offense type ZMs.
+1200214	2x HP and RCV for Physical type ZMs.
+1200215	1.5x HP, ATK and RCV for Balance type ZMs.
+1200216	2x RCV and ATK for Physical type ZMs.
+1300000	None
+1300001	Penetrate Shield
+1300002	Green Plasma Beam
+1300003	Green Plasma Berett
+1300004	Zero Down Shield
+1300005	Red Canceler
+1300006	Splash Strike
+1300007	Offensive Position - Green
+1300008	Offensive Position - Blue
+1300009	Offensive Position - Red
+1300010	Offensive Position - Yellow
+1300011	Offensive Position - Black
+1300012	Exceed Convict
+1300013	Gravity
+1300014	Gravity Cannon
+1300015	Savage Parts
+1300016	Emergency Repair
+1300017	Green Reflector
+1300018	Insert Virus
+1300019	Yellow Plasma Beam
+1300020	Massive Core Shift - Red
+1300021	Black Ball
+1300022	Black Berett
+1300023	Black Strike
+1300024	Black Canceler
+1300025	Blue Canceler
+1300026	Rush Plasma Beam
+1300027	Double Offensive Position - Green
+1300028	Double Offensive Position - Blue
+1300029	Double Offensive Position - Red
+1300030	Double Offensive Position - yellow
+1300031	Double Offensive Position - Black
+1300032	Double Core Shift - Green & Blue
+1300033	Double Core Shift - Blue & Red
+1300034	Double Core Shift - Red & Green
+1300035	Double Core Shift - Yellow & Black
+1300036	Double Core Shift - Black & Yellow
+1300037	Double Defensive Position - Green
+1300038	Double Defensive Position - Blue
+1300039	Double Defensive Position - Red
+1300040	Double Defensive Position - Yellow
+1300041	Double Defensive Position - Black
+1300043	Virus Cloud
+1300044	Droid Dance
+1300045	Core Enhance - Green
+1300046	Core Enhance - Blue
+1300047	Core Enhance - Red
+1300048	Core Enhance - Yellow
+1300049	Core Enhance - Black
+1300050	Core Refresh
+1300051	Core Shift - Green
+1300052	Core Shift - Blue
+1300053	Core Shift - Red
+1300054	Core Shift - Yellow
+1300055	Core Shift - Black
+1300056	Green Berett
+1300057	Green Strike
+1300058	Red Plasma Beam
+1300059	Red Plasma Strike
+1300060	Black Plasma Strike
+1300061	Alpha Armor
+1300062	Penta Gungnir
+1300063	Virus Field
+1300064	Mega Flare
+1300065	Seven Freeze
+1300066	Omega Shield
+1300067	Defensive Position - Green
+1300068	Defensive Position - Blue
+1300069	Defensive Position - Red
+1300070	Defensive Position - Yellow
+1300071	Defensive Position - Black
+1300072	Buster Beam
+1300073	Enhance Force - Yellow
+1300074	Yellow Reflector
+1300075	Proto-type Static Field
+1300076	Berserker Strike
+1300077	Red Reflector
+1300078	Blast Cannon
+1300079	Blaze Beam
+1300080	Blue Plasma
+1300081	Blue Plasma Berett
+1300082	Blue Plasma Cannon
+1300083	Blue Plasma Beam
+1300084	Chilling Plasma Berett
+1300085	Buckshot Bomb
+1300086	Side Winder
+1300087	Rising Star
+1300088	Black Barrier
+1300089	Septir
+1300090	Bladablik
+1300091	Valdur Judgement
+1300092	Ice Swrod & Shield
+1300094	Reinforced Blue Force
+1300095	Shield Break
+1300096	Sweet Shot
+1300097	Splash Beam
+1300098	Splash Berett
+1300099	Slow
+1300100	Reverse Time
+1300101	Emerald Core Changer
+1300102	Total Core Shift - Heal
+1300103	Green Gamma Berett
+1300104	Red Gamma Berett
+1300105	Completed Static Field
+1300106	Blue Gamma Berett
+1300107	Black Gamma Berett
+1300108	Yellow Gamma Berett
+1300109	Blada Beam
+1300110	Blada Berett
+1300111	Blada Strike
+1300112	Penetrate Armor
+1300113	Ice Beam
+1300114	Ice Berett
+1300115	Ice Plasma Beam
+1300116	Black Core Changer - Blue
+1300117	Yellow Barrier
+1300118	Dark Reflector
+1300119	Reinforced Black Force
+1300120	Green Force Cannon
+1300121	Green Force Berett
+1300122	Blue Reflector
+1300123	Red Core Changer - Black
+1300124	Energy Bomb
+1300125	Mega Reinfored Shield
+1300126	Final Flash
+1300127	Complete Repair
+1300128	Ultra Gravity
+1300129	Dark Strike
+1300130	Core Apprentice
+1300131	World End
+1300132	E.M.P Field
+1300133	E.M.P Shock
+1300134	Draft Beam
+1300135	Draft Berett
+1300136	Blue Core Changer - Green
+1300137	Evil Nova
+1300138	Curse Berett
+1300139	Reinforced Green Force
+1300140	Random Plasma Beam
+1300141	Sixth Sense
+1300142	Green Support Droid
+1300143	Defense Shield
+1300144	Core Master
+1300145	Choco Attack
+1300146	Emergency Patch
+1300147	Repair
+1300148	Dual Chaos Beam
+1300149	Chaos Beam
+1300150	Chaos Berett
+1300151	Dual Black Beam
+1300152	Blue Particle Beam
+1300153	Blue Particle Berett
+1300154	Dual Penta Repair Droid
+1300155	Repair Droid
+1300156	Fixed Octa
+1300157	Locked up 8
+1300158	Green Particle Plasma Cannon
+1300159	Flame Beam
+1300160	Flame Penta Beam
+1300161	DeFon Vet
+1300162	Green Force Canceler
+1300163	Buster
+1300164	Green Core Changer - Yellow
+1300165	Alpha Red Buster
+1300166	Gamma Red Buster
+1300167	Plasma Beam
+1300168	Plasma Berett
+1300169	Plasma Cannon
+1300170	Flash Ball
+1300171	Flash Berett
+1300172	Flash Plasma Beam
+1300173	Green Particle Cannon
+1300174	Flame Plasma
+1300175	Flame Buster
+1300176	Flame Berett
+1300177	Flash Strike
+1300178	Massive Dark Beam
+1300179	Massive Dark Berett
+1300180	Nova Flash
+1300181	Nova Flash Berett
+1300182	Reinforced Red Force
+1300183	Flame Nova Generator
+1300184	Double Emergency Patch
+1300185	Yellow Core Changer - Red
+1300186	Annihilation
+1300187	Hydra Virus
+1300188	Heat Beam
+1300189	Heat Berett
+1300190	Penta Repair
+1300191	Dupont Vet
+1300192	Shut Down
+1300193	Black Out
+1300194	Red Flash
+1300195	Dual Blue Shift
+1300196	Durable
+1300197	Yellow Force Charge
+1300198	Superior Stance
+1300199	Body Check
+1300200	Blue Annihilation
+1310000	Yamato Cannon
+1310001	Ultra Shield
+1310002	Font Vet
+1310003	Hermes Cannon
+1310004	Neglect Tranfer
+1310005	Mega Hermes Cannon
+1310006	Seres Shield
+1310007	Main Cannon
+1310008	Energy Transfer
+1310009	Ares Strike
+1310010	Ares Fusion
+1310011	Ares Plasma
+1310012	Venus Shield
+1310013	Venus Barrier
+1310014	Mega Energy Transfer
+1310015	Black Plasma
+1310016	Black Fusion
+1310017	Mega Hades
+1310018	Abyss Freeze
+1310019	Abyss Barrier
+1310020	Neptune Shield
+1400000	 
+1400001	Reduce all enemy's Defense.
+1400002	Deals massive Green Force damage.
+1400003	Deal Green Force damage of 20x ZM's ATK .
+1400004	For 1 turn, defense of all enemies become 0.
+1400005	Red Force damage is nullified for a short time.
+1400006	All attacks become mass-target for 3 turns.
+1400007	Change Heal Cores to Green Cores.
+1400008	Change Heal Cores to Blue Cores.
+1400009	Change Heal Cores to Red Cores.
+1400010	Change Heal Cores to Yellow Cores.
+1400011	Change Heal Cores to Black Cores.
+1400012	Deal Yellow damage of 20x ATK to a single target.
+1400013	Decrease 15% of enemy's current HP.
+1400014	Deals extreme Black Force damage.
+1400015	Convert some of damge done to HP.
+1400016	Recover HP of 3x the ZM's RCV.
+1400017	For 5 rounds, counter all damage with a Green Force.
+1400018	Insert Super Virus to all enemies.
+1400019	Deal Yellow Force damage of 30x ZM's ATK.
+1400020	Change all Cores to Red Cores.
+1400021	Deal small Black Force damage.
+1400022	Deal Black Force damage of 3x ZM's ATK.
+1400023	Deal 30000 Black Force damage to Yellow Force enemies.
+1400024	Black Force damage is nullified for a short time.
+1400025	Blue Force damage is nullified for a short time.
+1400026	Deal Green Force damage of 30x ZM's ATK.
+1400027	Change Red and Heal Cores to Green Cores.
+1400028	Change Green and Heal Cores to Blue Cores.
+1400029	Change Blue and Heal Cores to Red Cores.
+1400030	Change Black and Heal Cores to Yellow Cores.
+1400031	Change Yellow and Heal Cores to Black Cores.
+1400032	Change Blue to Green Cores, Heal to Blue Cores.
+1400033	Change Red to Blue Cores, Heal to Red Cores.
+1400034	Change Green to Red Cores, Heal to Green Cores.
+1400035	Change Black to Yellow Cores, Heal to Black Cores.
+1400036	Change Yellow to Black Cores, Heal to Yellow Cores.
+1400037	Change Blue and Yellow Cores to Heal Cores.
+1400038	Change Red and Black Cores to Heal Cores.
+1400039	Change Green and Yellow Cores to Heal Cores.
+1400040	Change Green and Black Cores to Heal Cores.
+1400041	Change Red and Yellow Cores to Heal Cores.
+1400043	Insert Virus to all enemies.
+1400044	Refresh the entire board.
+1400045	Enhance ATK of Green Force Cores.
+1400046	Enhance ATK of Blue Force Cores.
+1400047	Enhance ATK of Red Force Cores.
+1400048	Enhance ATK of Yellow Force Cores.
+1400049	Enhance ATK of Black Force Cores.
+1400050	Refresh the entire board.
+1400051	Change Red Cores to Green Cores.
+1400052	Change Green Cores to Blue Cores.
+1400053	Change Blue Cores to Red Cores.
+1400054	Change Black Cores to Yellow Cores.
+1400055	Change Yellow Cores to Black Cores.
+1400056	Deal Green Force damage of 5x ZM's ATK.
+1400057	Deal extreme Green Force damage to Blue Force enemies.
+1400058	Deal massive Red Force damage.
+1400059	Deal Red Force damage of 20x ZM's ATK.
+1400060	Deal Black Force damage of 30x ZM's ATK.
+1400061	Reduce damage taken for a little time.
+1400062	Deal Black damage of 50x ATK to an enemy.
+1400063	Insert Super Virus to all enemies.
+1400064	Deal 10,000 set damage , ignore defense.
+1400065	Freeze time for 7 secs to line Cores.
+1400066	Takes half damage for a little time.
+1400067	Change Blue to Heal Cores.
+1400068	Change Red to Heal Cores.
+1400069	Change Green to Heal Cores.
+1400070	Change Black to Heal Cores.
+1400071	Change Yellow to Heal Cores.
+1400072	Do damage of 50x ZM's ATK to an enemy.
+1400073	1.5x ATK to Yellow Force ZMs for 1 turn.
+1400074	For 5 rounds, counter damage with Yellow Force.
+1400075	Decrease 15% of enemy's current HP.
+1400076	Deals large Red Force damage based on HP%.
+1400077	For 5 rounds, counter damage with a Red Force.
+1400078	Deal extreme Red Force damage.
+1400079	Deal massive Red Force damage.
+1400080	Deal extremely large Blue Force damage.
+1400081	Deal Blue Force damage of 20x ZM's ATK.
+1400082	Deal extreme Blue Force damage.
+1400083	Deal massive Blue Force damage.
+1400084	Deal Blue Force damage of 30x ZM's ATK.
+1400085	Deals larger Red Force damage based on HP%.
+1400086	Deal Red Force damage of 30x ZM's ATK.
+1400087	Deal extremely massive damage, but HP become 1.
+1400088	Black Force damage is nullified for a short time.
+1400089	Change Yellow to Green Cores, Black to Heal Cores.
+1400090	Change Yellow to Red Cores, Black to Heal Cores.
+1400091	For 3 rounds, counter damage with a Yellow Force.
+1400092	Change Yellow to Blue Cores, Black to Heal Cores.
+1400094	1.5x ATK to Blue Force ZMs for 1 turn.
+1400095	Reduce all enemy's Defense.
+1400096	Deal Yellow Force damage of 30x ZM's ATK.
+1400097	Deal massive Blue Force damage.
+1400098	Deal Blue Force damage of 5x ZM's ATK.
+1400099	Delay enemy's ATK rate.
+1400100	Freeze time for 6 secs to line Cores.
+1400101	Change Yellow to Green Cores, Heal to Black Cores.
+1400102	Change all Cores to Heal Cores.
+1400103	Deal Green Force damage of 40x ZM's ATK.
+1400104	Deal Red Force damage of 40x ZM's ATK.
+1400105	Decrease 35% of enemy's current HP.
+1400106	Deal Blue Force damage of 40x ZM's ATK.
+1400107	Deal Black Force damage of 40x ZM's ATK.
+1400108	Deal Yellow Force damage of 40x ZM's ATK.
+1400109	Deal fair Yellow Force damage.
+1400110	Deal Yellow Force damage of 5x ZM's ATK.
+1400111	Deal extreme Yellow Force damage to Black Force enemies.
+1400112	Reduce all enemy's Defense by a lot.
+1400113	Deal fair Blue Force damage.
+1400114	Deal Blue Force damage of 5x ZM's ATK.
+1400115	Blue Force of 30x ZM's ATK to an enemy.
+1400116	Change Black Cores to Blue Cores.
+1400117	Yellow damage is nullified for a short time.
+1400118	For 5 turns, counter all damage with a Black Force.
+1400119	1.5x ATK to Black Force ZMs for 1 turn.
+1400120	Deal fair Green Force damage.
+1400121	Deal Green Force damage of 5x ZM's ATK.
+1400122	For 5 rounds, counter all damage with a Blue Force.
+1400123	Change Red Cores to Black Cores.
+1400124	Deal damage of 15x ZM's ATK to an enemy.
+1400125	Greatly reduce damage taken for a short time.
+1400126	Deal Red Force damage of 30x ZM's ATK.
+1400127	Recover all HP.
+1400128	Decrease 30% of enemy's current HP.
+1400129	Deals large Black Force damage based on HP%.
+1400130	Switch Core's location for 5 secs.
+1400131	300x ATK in exchange for reducing HP to 1.
+1400132	Greatly delay enemy's ATK rate.
+1400133	Delay enemy's ATK rate.
+1400134	Deal small Green Force damage.
+1400135	Deal Green Force damage of 3x ZM's ATK.
+1400136	Change Blue Cores to Green Cores.
+1400137	Inflict supoer damage to Yellow Force enemy.
+1400138	Deal Black Force damage of 5x ZM's ATK.
+1400139	1.5x ATK to Green Force ZMs for 1 turn.
+1400140	Deal random damage of 1-50x ZM's ATK.
+1400141	For 1 turn, DEF of all enemies become 0.
+1400142	1.5x ATK to Green Force ZMs for 1 turn.
+1400143	Takes half damage for a little time.
+1400144	Switch Core's location for 8 secs.
+1400145	Deal Yellow Force damage of 40x ZM's ATK.
+1400146	Recover 300 HP.
+1400147	Recover 2500 HP.
+1400148	Deal massive Black Force damage.
+1400149	Deal fair Black Force damage.
+1400150	Deal Black Force damage of 5x ZM's ATK.
+1400151	Deal massive Black Force damage.
+1400152	Deal small Blue Force damage to all enemies.
+1400153	Deal Blue Force damage of 3x ZM's ATK.
+1400154	Recover HP of 10x the ZM's RCV.
+1400155	Recover 2000 HP.
+1400156	Do 8000 set damage to all enemies.
+1400157	Do 8000 set damage to all enemies.
+1400158	Deal extreme Green Force damage.
+1400159	Deal fair Red Force damage.
+1400160	Deal Red Force damage of 5x ZM's ATK.
+1400161	Do 900 set damage to all enemies.
+1400162	Green Force damage is nullified for a short time.
+1400163	Do damage of 10x ZM's ATK to an enemy.
+1400164	Change Green Cores to Yellow Cores.
+1400165	Deal extremely massive Blue Force damage to Red Force enemies.
+1400166	Deal extreme Blue Force damage to Red Force enemies.
+1400167	Deal massive Yellow Force damage.
+1400168	Deal Yellow Force damage of 5x ZM's ATK.
+1400169	Deal extreme Yellow Force damage.
+1400170	Deal small Yellow Force damage.
+1400171	Deal Yellow Force damage of 3x ZM's ATK.
+1400172	Green Force of 30x ZM's ATK to an enemy.
+1400173	Deal massive Green Force damage.
+1400174	Red Force of 30x ZM's ATK to an enemy.
+1400175	Extremely massive Red Force ATK to Green Force enemies.
+1400176	Deal Red Force damage of 5x ZM's ATK.
+1400177	Extreme Red Force damage to Green Force enemies.
+1400178	Deal massive Black Force damage.
+1400179	Deal Black Force damage of 20x ZM's ATK.
+1400180	Deal massive Yellow Force damage.
+1400181	Deal Yellow Force damage of 20x ZM's ATK.
+1400182	1.5x to Red Force ZMs for 1 turn.
+1400183	Deal Red Force damage of 30x ZM's ATK.
+1400184	Recover 500 HP.
+1400185	Change Yellow Cores to Red Cores.
+1400186	Blue Force of 2x total Blue Force ZM's ATK to all enemy.
+1400187	Insert Hydra Virus to all enemies.
+1400188	Deal small Red Force damage.
+1400189	Deal Red Force damage of 3x ZM's ATK.
+1400190	Recover HP of 5x the ZM's RCV.
+1400191	Do 900 set damage to all enemies.
+1400192	Change Yellow to Black Cores.
+1400193	Change Yellow to Black Cores.
+1400194	1.5x ATK to Red Force ZMs for 1 turn.
+1400195	Change Green and Heal Cores to Blue Cores.
+1400196	Increase DEF to 3000 for 3 turns.
+1400197	2x to Physical Type ZMs for 1 turn.
+1400198	For 3 rounds, counter all damage with a Black Force.
+1400199	Deal Black Force damage of 5x total HP of squad.
+1400200	Blue Force of 2.5x total Blue Force ZM's ATK to all enemy.
+1410000	Decrease 20% of enemy's current HP.
+1410001	Greatly reduce the damage taken from the Enemy ZM.
+1410002	2.5x to ATK if 5 or more Forces are used.
+1410003	Deal Blue Force damage of 10x Ship's ATK.
+1410004	Recover 25% of HP.
+1410005	Deal Blue Force damage of 25x Ship's ATK.
+1410006	Recover 30% of HP.
+1410007	Reduce all enemy's Defense.
+1410008	Reduce all ZM's skill turn count by 1.
+1410009	Decrease 10% of enemy's current HP.
+1410010	1.5x ATK to Zeta Drive type ZMs for 1 turn.
+1410011	Deals 4000 set damage to all enemies.
+1410012	Recover 35% of HP.
+1410013	Reduce the damage taken from the Enemy ZM.
+1410014	Reduce all ZM's skill turn count by 2.
+1410015	Take half damage from the Enemy ZM.
+1410016	Refresh the entire board.
+1410017	For 1 turn, 2x to ATK if reached 10 or more combos.
+1410018	Slightly delay enemy's ATK rate.
+1410019	Take Half damage from the Enemy ZM for period of time.
+1410020	Recover 40% of HP.
+1500000	0
+1500010	Lunar
+1500011	Enterance of Lunar
+1500012	Supply Depot of Lunar
+1500013	Base Camp of Lunar
+1500020	Mars 
+1500021	Mars CC
+1500022	Deimos
+1500023	Phobos
+1500030	Neptune
+1500031	Triton 
+1500032	Proteus 
+1500033	Nereid 
+1500040	Jupiter
+1500041	Metis
+1500042	Io
+1500043	Europa 
+1500050	Saturn
+1500051	Mimas 
+1500052	Enceladus 
+1500053	Tethys 
+1500060	Uranus
+1500061	Miranda
+1500062	Ariel
+1500063	Umbriel
+1500070	Pluto
+1500071	Charon
+1500072	Nix 
+1500073	Hydra 
+1500080	Draco
+1500081	Thuban
+1500082	Eltanin
+1500083	Abell 2218
+1500084	Cat's Eye Nebula
+1500085	Rastaban
+1500090	Canis Minor
+1500091	Procyon A
+1500092	Procyon B
+1500093	Elgomaisa
+1500094	Algomeysa
+1500095	Antecanis
+1500100	Centaurus
+1500101	Centauri α 
+1500102	Centauri α A
+1500103	Centauri α B
+1500104	Centauri α Bb
+1500105	Proxima Centauri
+1500110	Orion
+1500111	Rigel
+1500112	Mintaka
+1500113	Meissa
+1500114	Bellatrix
+1500115	Betelgeuse
+1500120	Cepheus
+1500121	Alderamin
+1500122	Alfirk
+1500123	Er Rai
+1500124	Gamet
+1500125	Kirdah
+1500130	Cygnus 
+1500131	Deneb
+1500132	Albireo
+1500133	Bessel 
+1500134	Sadr
+1500135	Gienah
+1500140	Apus
+1500141	Apus Yota
+1500142	Apus Kapa I
+1500143	Apus Kapa II
+1500144	Apus Seta
+1500145	Apus  NO
+1500150	Delphinus 
+1500151	Sualocin
+1500152	Rotanev
+1500153	Palermo
+1500154	Deneb Dulfim
+1500155	Mira
+1500160	Chamaeleon 
+1500161	Mamajek 1
+1500162	Chamaeleon 
+1500163	Chamaeleon 
+1500164	Chamaeleon 
+1500165	Chamaeleon 
+1500170	Virgo
+1500171	Virginis
+1500172	Porrima
+1500173	Auva
+1500174	Vindemiatrix
+1500175	Heze
+1500180	Corvus 
+1500181	Alkes
+1500182	Gienah
+1500183	Algorab
+1500184	Corvus TT
+1500185	Corvus R
+1500190	Puppis 
+1500191	Puppis K1
+1500192	Puppis K2
+1500193	Messier 46
+1500194	Messier 47
+1500195	Naus
+1500200	Fornax 
+1500201	Fornax Beta
+1500202	Fornax AI
+1500203	Fornax Loh
+1500204	Fornax Sigma
+1500205	Fornax Tau
+1500210	Scorpius
+1500211	Antares
+1500212	Graffias
+1500213	Sargas
+1500214	Jabbah
+1500215	Lesath
+1500220	Lupus 
+1500221	Lupi
+1500222	Ke Kouan
+1500223	GQ
+1500224	TR-3
+1500225	TR-3b
+1500230	Opiuchus
+1500231	Rasalhage
+1500232	Chele
+1500233	Muliphen
+1500234	Yed Prior
+1500235	Marfik
+1500240	Phoenix 
+1500241	Ankaa
+1500242	Phoenix 120
+1500243	Phoenix Mu
+1500244	Phoenix Loh
+1500245	Phoenix Zeta
+1500250	Aquarius
+1500251	Sadalmelik
+1500252	Sadalsuud
+1500253	Sadachbia
+1500254	Skat
+1500255	Albali
+1500260	Leo
+1500261	Regulus
+1500262	Denebola
+1500263	Algieba
+1500264	Zosma
+1500265	Rasalas
+1500270	Ursa Minor
+1500271	Polaris
+1500272	Kochab
+1500273	Calvera
+1500274	Pherkad
+1500275	Ursa Minor RR
+1500280	Cassiopeia
+1500281	Cassiopeia
+1500282	Ruchbar
+1500283	Schedar
+1500284	Caph
+1500285	Marfak
+1500290	Pegasus
+1500291	Scheat
+1500292	Enif
+1500293	Algenib
+1500294	Matar
+1500295	Markab
+1500300	Aquila
+1500301	Altair
+1500302	parallax
+1500303	Alshain
+1500304	Tarazed
+1500305	QS
+1500310	Ursa Major
+1500311	Phecda
+1500312	Nekkar
+1500313	Megrez
+1500314	Alcor
+1500315	Mizar
+1500320	Hydra Cluster
+1500321	Alphard
+1500322	Hydra Gamma
+1500323	Hydra Mu
+1500324	Hydra Epsilon
+1500325	Hydra Lambda
+1500330	Eridanus
+1500331	Achemar
+1500332	Cursa
+1500333	Zaurac
+1500334	Keid
+1500335	Azha
+1500340	Herculis
+1500341	Ras Algethi
+1500342	Kornephoros
+1500343	Sarin
+1500344	Maasym
+1500345	Cujam
+1500350	Cancer
+1500351	Acubens
+1500352	Al Tarf
+1500353	Manger
+1500354	Praesepe
+1500355	Beehive
+1500360	Perseus
+1500361	Mirfak
+1500362	Algol
+1500363	Atik
+1500364	Menkib
+1500365	Ati
+1501010	Striker
+1501011	Armor Breaker (Novice)
+1501012	Armor Breaker (Int)
+1501013	Armor Breaker (Expert)
+1501070	Friend Alien
+1501071	Hi! KOON!
+1501120	Advent Dea!
+1501121	New Moon
+1501130	Berserk
+1501131	Twin Hero
+1501160	Andromeda I
+1501161	M-31 (Novice)
+1501162	M-31 (Int)
+1501163	M-31 (Expert)
+1501170	Andromeda II
+1501171	M-32 (Novice)
+1501172	M-32 (Int)
+1501173	M-32 (Expert)
+1501180	Andromeda III
+1501181	M-110 (Novice)
+1501182	M-110 (Int)
+1501183	M-110 (Expert)
+1501190	Andromeda IV
+1501191	NGC 147 (Novice)
+1501192	NGC 147 (Int)
+1501193	NGC 147 (Expert)
+1501250	[Tuesday] Bandit Galaxy
+1501251	Red Anteras (Expert)
+1501252	Blue Anteras (Expert)
+1501253	Green Anteras (Expert)
+1501254	Aurora Anteras (Master)
+1501260	[Wednesday] Persona Galaxy
+1501261	Regulus (Int)
+1501262	Mystic Regulus (Expert)
+1501270	[Thursday] Core Galaxy
+1501271	Brahe
+1501280	[Friday] Anima Galaxy
+1501281	Sirius (Int)
+1501282	Double Sirius (Expert)
+1501290	[Weekend] Gold Rush!
+1501291	Void (Novice)
+1501292	Void (Int)
+1501293	Void (Expert)
+1501294	Void (Master)
+1501350	[Alert] Metal Force Advent!
+1501351	Into the Nott Wormhole!
+1501360	[Alert] Sunrise Force Advent!
+1501361	Into the Balder Wormhole!
+1501370	[Alert] Red Force Advent!
+1501371	Into the Fenrir Wormhole!
+1501380	[Alert] Blue Force Advent!
+1501381	Into the Ran Wormhole!
+1501390	[Alert] Green Force Advent!
+1501391	Into the Nanna Wormhole!
+1501410	Ultra Dark Force Advent!
+1501411	Into the Black Hole!
+1501420	Ultimate Weapon of Fenrir
+1501421	Weapon of Hellfire (Int)
+1501422	Weapon of Hellfire (Expert)
+1501423	Weapon of Hellfire (Master)
+1501430	Ultimate Weapon of Ran
+1501431	Absolute Weapon (Int)
+1501432	Absolute Weapon (Expert)
+1501433	Absolute Weapon (Master)
+1501440	Ultimate Weapon of Nanna
+1501441	Indestructible (Int)
+1501442	Indestructible (Expert)
+1501443	Indestructible (Master)
+1501450	Ultimate Weapon of Balder
+1501451	Glorious Invitation (Int)
+1501452	Glorious Invitation (Expert)
+1501453	Glorious Invitation (Master)
+1501460	Ultimate Weapon of Nott
+1501461	Into the Trap of Hell (Int)
+1501462	Into the Trap of Hell (Expert)
+1501463	Into the Trap of Hell (Master)
+1501470	Bernard's Loop
+1501471	Into the Darkness (Novice)
+1501472	Into the Darkness (Expert)
+1501473	Into the Darkness (Novice)
+1501490	Andromeda V
+1501491	M 99 (Novice)
+1501492	M 99 (Int)
+1501493	M 99 (Expert)
+1502010	Operation: Felix
+1502011	Amalthea
+1502012	Himalia
+1502013	Thebes
+1502014	Elara 
+1502015	Pasiphae
+1502020	Operation: Sea Lion
+1502021	Carme
+1502022	Metis
+1502023	Sinope
+1502024	Lysithea
+1502025	Anake 
+1502030	Operation: Kathrin
+1502031	Themisto
+1502032	Leda 
+1502033	Carpo
+1502034	Euporie 
+1502035	Thelxinoe
+1502040	Operation: Greif
+1502041	Euanthe
+1502042	Helike
+1502043	Orthosie
+1502044	Iocaste
+1502045	Praxidike
+1502050	Operation: Bernhard
+1502051	Ananke 
+1502052	Thyone
+1502053	Hermippe
+1502054	Mneme
+1502055	Harpalyke
+1502060	Operation: Aerial
+1502061	Herse
+1502062	Aitne
+1502063	Kale 
+1502064	Taygete
+1502065	Chaldene
+1509010	Start of Exploration I
+1509011	Basic Rules
+1509020	Start of Exploration II
+1509021	Enemy and Capsule
+1509030	Start of Exploration III
+1509031	Mass Attack
+1509040	Start of Exploration IV
+1509041	Forces
+1509050	Start of Exploration V
+1509051	Use of Skills
+1600000	1610000 : 타이틀 1620000: 타이틀 버튼 1630000: 공지 텍스트
+1610000	Episode
+1610001	Code Red
+1610002	Operation
+1610003	 
+1610004	ZM
+1610005	Shop
+1610006	Capsule
+1610007	Friend
+1610008	ETC
+1610009	 
+1610010	Start Mission
+1610011	Edit Squad
+1610012	Power-Up Fusion
+1610013	Evo. Fusion
+1610014	Sell ZMs
+1610015	Hanger
+1610016	Select ZMs
+1610017	Gem Stone Shop
+1610018	 
+1610019	Help
+1610020	Help_child
+1610021	Battle
+1610022	Friend List
+1610023	Start Battle
+1610024	Select Friend
+1610025	Start Battle
+1610026	Select Helper
+1610027	Select Helper
+1610028	Battle Arena
+1610029	ID Search
+1610030	Mail/Friend Invite
+1610031	Send Mail
+1610032	Captain List
+1610033	Mission Clear
+1610034	Battle Ship Dock
+1610035	Rare Capsule
+1610036	Use Gem Stone
+1610037	Helper Capsule
+1610038	ZM Box
+1610039	Expand Hanger
+1610040	Expand Friend List
+1610041	Restore Energy
+1610042	Recent News
+1610043	Support
+1610044	Game Data Transfer
+1610046	Enter the Coupon
+1620000	Code Red
+1620001	Operation
+1620002	Episode
+1620003	 
+1620004	 
+1620005	 
+1620006	 
+1620007	 
+1620008	 
+1620009	 
+1620010	 
+1620011	Reset
+1620012	Change
+1620013	Change
+1620014	Change
+1620015	Change
+1620016	Change
+1620017	 
+1620018	 
+1620019	 
+1620020	 
+1620021	 
+1620022	Change
+1620023	 
+1620024	Change
+1620025	 
+1620026	Change
+1620027	Change
+1620028	 
+1620029	 
+1620030	 
+1620031	Change
+1620032	 
+1620033	 
+1620034	 
+1620035	 
+1620036	 
+1620037	 
+1620038	 
+1620039	 
+1620040	 
+1620041	 
+1630000	Please select Episode Mission to explore.
+1630001	Explore Code Red Mission, including [FF0000]Limited Time Dungeon.[FFFFFF]
+1630002	Explore Operation Mission for mid to high rank player
+1630003	Select a Mission to explore.
+1630004	Edit your squad, Fuse or sell ZMs.
+1630005	Purchase Gem Stones, restore Energy, and expand your Hanger capacity.
+1630006	Select a Capsule Machine you would like to use.
+1630007	Search for Friends or manage your Friend List.
+1630008	Check game options, view the ZM Book, and check out the [FF0000]Latest News.[FFFFFF]
+1630009	 
+1630010	This is your last chance to check your squad before you start the mission. If everything is in order, tap "Enter" to begin! [FF0000]You can switch teams by flicking the screen left and right.[FFFFFF]
+1630011	Tap a ZM to swap it for another. Tap and hold a ZM to view its details.
+1630012	Select the ZM you with to power up. Tap and hold a ZM to view its details.
+1630013	ZMs can evolve in order to become more powerful. Tap and hold a ZM to view its details.
+1630014	Earn Golds by selling up to 10 ZMs at a time. Tap and hold a moster to view its details.
+1630015	View the ZMs that you own. ZMs can be locked by adding them to your favorites.
+1630016	Please select ZMs
+1630017	You can purchase Gem Stone(s). If you are teenager, please ask a parent or guardian for permission before purchasing Gem Stones.
+1630018	   
+1630019	   
+1630020	   
+1630021	Enjoy [FF0000]PVP[FFFFFF] with your friends and others!!
+1630022	Add Friends to your favorites or remove them from your Friend List.
+1630023	This is your last chance to check your squad before you start the battle. If everything is in order, tap "Enter" to begin! [FF0000]You can switch teams by flicking the screen left and right.[FFFFFF]
+1630024	Please select a opponent.
+1630025	This is your last chance to check your squad before you start the battle. If everything is in order, tap "Enter" to begin! [FF0000]You can switch teams by flicking the screen left and right.[FFFFFF]
+1630026	Select a helper.
+1630027	Select a helper to accompany you at the PvP.
+1630028	A
+1630029	Search for someone using their ID, and send them a Friend Invite.
+1630030	Accept a Friend Invite to become Friends with that user. They will then be added to your Friend List.
+1630031	You can send mail to your Friends.
+1630032	You can check info, select and hire Captain with Gem Stone.
+1630033	 
+1630034	You can check info and select Battle Ship.
+1630035	 
+1630036	 
+1630037	 
+1630038	You can Check info of acquired and encountered ZMs.
+1630039	    
+1630040	    
+1630041	    
+1630042	You can check out Official website, Blogs, and Facebook.
+1630043	Tap this link to go to the Support Page and view your Passcode.
+1630044	You authorize "Transfer Game Data" to continue your current account on other devices.
+1630045	Meet Limited Edition ZMs. Do not miss the chance to acquire them!
+1630046	Enter valid coupon code to acquire the prize.
+1700000	1710000: 함장 이름 // 1720000: 스킬 이름  //  1730000: 소속
+1710001	Mai Lynn
+1710002	Irene Becca
+1710003	Ellis Flinz
+1710004	Jennifer Taylor
+1710005	Alvin Kenes
+1720001	[00ffff]Leadership I[ffffff]
+1720002	[00ffff]Leadership II[ffffff]
+1720003	[00ffff]Leadership III[ffffff]
+1720004	[00ffff]Leadership IV[ffffff]
+1720005	[00ffff]Leadership V[ffffff]
+1730001	NEA
+1730002	LIS
+1730003	LUCA
+1730004	LUCA
+1730005	NEA
+1800000	Follow the arrow to edit your squad.asdfg
+1810001	Welcome to the LineZeta.
+1810004	Enemy ZMs has appeared.\nLine Cores to defeat enemies.
+1810005	These are the golds you have earned during your exploration.
+1810006	This is MENU button.\nTouch this button to pause the game and display the menu!
+1810007	Timer start to activate after\nyou start to line Cores.\n\nLine as many Cores as you can\nbefore the time expires.
+1810008	Follow the arrow to line Cores.
+1810011	Incredible!\n\nYou get Only ONE extra page count for series of combos.
+1810013	Please advance to finish exploration.
+1810016	You have finished exploration Episode.\n\nYou get a Gem Stone everytime you finish to explore a Mission.
+1820001	Advance to next Epdisode.\n\nPlease select a mission.
+1820004	You can ask your fellow explorers to lend you a ZM that will act as your helper!
+1820009	Number under the enemy ZM indicates remaining turn counts before the enemy launch an attack.
+1820010	Follow the arrow to line Cores.
+1820014	Did you just notice the number decrease?\n\nEnemy ZMs start to attack after their turn reaches 0.
+1820015	Follow the arrow to line Cores.
+1820020	You have taken the damage from enemy.\n\nYou can repair if you line Repair Cores.\nFollow the arrow to line Repair Cores.
+1820024	The HP has been fully repaired.\n\nIf you HP reaches 0, your exploration will fail. Always keep an eye on your HP bar.\n\nAdvance to finish exploration.
+1820027	The HP has been fully repaired.\n\nIf you HP reaches 0, your exploration will fail. Always keep an eye on your HP bar.\n\nAdvance to finish exploration.
+1830001	Follow the arrow to edit your squad.
+1830007	New ZMs has been added to your squad.\nFollow the arrow to select a Battle Ship.
+1830012	You can only select Heremes now but you can choose more powerful Battle Ship as your rank gets higher.
+1830020	Line five or more Cores to activate mass attack.\n\nFollow the arrow to line Cores.
+1830024	This is a Mass Attack!\n\nAlso, if you line 5 or more Cores, they will change to special Cores and provide ZD, a fuel for a Battle Ship.\nRemember, you need certain numbers of special Cores to use Battle Ship's skill!
+1830025	Activating Mass Attack will make combat easier when there are multiple enemies.\n\nAdvance to finish exploration.
+1840001	Proceed for Power-Up Fusion!\n\nPlease follow the arrow.
+1840004	You can make your ZM stronger by using Power-Up Fusion!\n\nLet's fuse your Leader ZM this time.\n\nPlease select your Leader ZM.
+1840007	You need material ZMs to Power-Up your base ZM.\n\nPlease follow the arrow to select a material ZM.
+1840009	Choose the ZM that you just acquired.
+1840012	Once you've selected your material ZM(s), tap the "Begin Fusion!" button!
+1840015	Gaining EXP will allow your ZM to level up!\n\nStronger ZM will help you explore harder Episode!
+1840016	Please follow the arrow to proceed to next Episode.
+1840024	Each Forces have strong and weak points.\n[ff0000]Red[ffffff] is stronger against [4169e1]Blue[ffffff] , [4169e1]Blue[ffffff] is stronger against [00ff00]Green[ffffff], [00ff00]Green[ffffff] is stronger against [ff0000]Red[ffffff].\n[ffff00]Yellow[ffffff] and [ba55d3]Black[ffffff] are stronger against each other.
+1840025	Please advance to finish exploration
+1850007	Let's learn how to use skill!!\n\nThere are ZMs that can use powerful skills!
+1850008	If you line Cores for certain amount of turn, there will be a ZM icons that will\nstart to blink.\nIt is a sign that it is ready to use their skill!\n\nTouch your leader ZM to use its skill!
+1850012	This is how you use your ZM's skill!\nThere are many different skills for each ZMs.\nTry to use them all!\n\nPlease advance to finish exploration.
+1860001	Gem Stones have many different usage in LineZeta.
+1860002	For a start, try purchase a Rare Capsule with Gem Stones you have acquired.
+1860007	Congratulation!\n\nYou have acquired a RARE ZMs!\nAdd acquired ZM to your squad.
+1860008	This is the end of basic tutorial for LineZeta.\nIf you have further questions,\ncheck [ETC] > [Help] menus.\n\nLet's begin the journey to find the planet with massive amount of Z!
+1900000	0
+1900001	Core Malfunction
+1900002	Core Malfunction
+1900003	Core Malfunction
+1900004	Core Malfunction
+1900005	Core Malfunction
+1900006	Core Malfunction
+1900007	Red EMP
+1900008	Blue EMP
+1900009	Green EMP
+1900010	Yellow EMP
+1900011	Black EMP
+1900012	Double Attack
+1900013	Twin Gun
+1900014	Black Pulse
+1900015	Energy Charge
+1900016	Repair
+1900017	Full Repair
+1900018	Red Core Tapping
+1900019	Blue Core Tapping
+1900020	Green Core Tapping
+1900021	Yellow Core Tapping
+1900022	Black Core Tapping
+1900023	Repair Core Tapping
+1900024	Double EMP
+1900025	EMP Attack
+1900026	Black Screen
+1900027	Neutral Field
+3003000	0
+3003100	Madchen Armor
+3003101	Limited Edition Madchen Armor ZMs Guaranteed!
+281	[ffd700]Represent ZM[ffffff]
+618	Rarity
+619	Sub. Force
+620	Sub. Type
+3012	Like Facebook
+3013	Would you move to LINEZETA Facebook page? 'Like' LINEZETA Facebook to acquire 1 Gem Stone.
+3014	Follow Twitter
+3015	Would you move to LINEZETA Twitter page? 'Follow' LINEZETA Twitter to acquire 1 Gem Stone.
+9206	https://www.facebook.com/LINEZETA
+9207	https://twitter.com/LINEZETA_World
+9507	 \n1 Gem Stone has been added to your account.\n
+9700	★★First Purchase at T-Store★★\nThank you for playing LINEZETA.\nPlease keep paying attention to LINEZETA as we will do our best to provide better game experience.\nAs a first purchase at T-Store gift, KOON ZM has been sent to your account.\nTouch [OK] or [Delete] button to claim your reward.\n
+9701	 \nZM has been successfully added to your account.\n
+310007	Like Facebook
+310008	Follow Twitter
+1501140	Advent Deus!
+1501141	Eclipse War
+1501500	Ultra Red Force Advent!
+1501501	Into the Red Hole!
+1501510	Ultra Blue Force Advent!
+1501511	Into the Blue Hole!
+1501520	Ultra Green Force Advent!
+1501521	Into the Green Hole!
+1501530	Ultra Gold Force Advent!
+1501531	Into the White Hole!
+1501540	Unindentified Planet
+1501541	Boxer Exploration (Int)
+1501542	Boxer Exploration (Expert)
+1501543	Boxer Exploration (Master)
+1900028	Cancler
+1900029	Double Tapping Field
+1900030	Double Plasma
+1900031	Charged Pulse Gun
+198	ZM Book
+30000	Reward Complete
+30001	Completely added reward to an account.
+30002	Able to get Reward.
+30003	Couldn't get Reward from Server.
+30004	Please complete the Achievement first.
+30005	Already received Rewards.
+30006	Uncompleted Achievement.
+30007	No Achievement Data.
+30008	Please complete the Achievement conditions first.
+30009	Finished Achievement.
+30010	Get Rewards
+30011	[00bfFf]In Progress[ffffff]
+30012	[00ff00]Complete[ffffff]
+30013	[ffff00]Receive Rewards[ffffff]
+610005	Achievement
+1610047	Achievement
+1630047	You can check progress and reward of Achievements, and get rewards of completed Achievements.
+4000000	업적 제목
+4000001	Reach Rank 7!
+4000002	Reach Rank 9!
+4000003	Reach Rank 10!
+4000004	Reach Rank 15!
+4000005	Reach Rank 20!
+4000006	Reach Rank 25!
+4000007	Reach Rank 30!
+4000008	Reach Rank 40!
+4000009	Reach Rank 50!
+4000010	Reach Rank 75!
+4000011	Reach Rank 100!
+4000012	Reach Rank 150!
+4000013	Reach Rank 200!
+4000014	First Hanger Expansion!
+4000015	Second Hanger Expansion!
+4000016	50 Hanger Slots!
+4000017	100 Hanger Slots!
+4000018	150 Hanger Slots!
+4000019	200 Hanger Slots!
+4000020	250 Hanger Slots!
+4000021	300 Hanger Slots!
+4000022	Conquer Lunar Planet
+4000023	Conquer Pluto Planet
+4000024	Conquer Cygnus Planet
+4000025	Conquer Puppis Planet
+4000026	Conquer Opiuchus Planet
+4100000	업적 설명 텍스트
+4100001	Reach User Rank 7
+4100002	Reach User Rank 9
+4100003	Reach User Rank 10
+4100004	Reach User Rank 15
+4100005	Reach User Rank 20
+4100006	Reach User Rank 25
+4100007	Reach User Rank 30
+4100008	Reach User Rank 40
+4100009	Reach User Rank 50
+4100010	Reach User Rank 75
+4100011	Reach User Rank 100
+4100012	Reach User Rank 150
+4100013	Reach User Rank 200
+4100014	Expand Max Slots of Hanger to 25
+4100015	Expand Max Slots of Hanger to 30
+4100016	Expand Max Slots of Hanger to 50
+4100017	Expand Max Slots of Hanger to 100
+4100018	Expand Max Slots of Hanger to 150
+4100019	Expand Max Slots of Hanger to 200
+4100020	Expand Max Slots of Hanger to 250
+4100021	Expand Max Slots of Hanger to 300
+4100022	Clear All Missions of Lunar Planet
+4100023	Clear All Missions of Pluto Planet
+4100024	Clear All Missions of Cygnus Planet
+4100025	Clear All Missions of Puppis Planet
+4100026	Clear All Missions of Opiuchus Planet
+303	Network Error
+304	Error has occurred during communicating with game Server.\nPlease restart LINEZETA after completely end the application.
+621	Rank
+622	Last Login
+1501150	Hercules Advant!
+1501151	War Machine (Hell)
+1501152	War Machine (Extreme)
+1900032	Quick Charge
+1900033	Beat Rain
+1900034	Four Barrel
+1900035	White Armor
+1900036	Static Field
+1900037	Double Barrel
+1900038	Second Parts
+1900039	Massive Pulse
+4000027	Conquer Pegasus Planet
+4000028	Conquer Aquila Planet
+4000029	Conquer Perseus Planet
+4000030	New Moon
+4000031	Twin Slayer
+4000032	Acquire Weapon of Hellfire
+4000033	Acquire Absolute Weapon
+4000034	Indestructible
+4000035	Invitation from Heaven
+4000036	Escape the Trap
+4000037	Eclipse War
+4000038	Black Hole!
+4000039	Red Hole!
+4000040	Blue Hole!
+4000041	Green Hole!
+4000042	White Hole!
+4000043	God of War
+4000044	U.F.O
+4000045	Gold Digger I
+4000046	Gold Digger II
+4000047	Gold Digger III
+4000048	Gold Digger IV
+4000049	Helper Capsule I
+4000050	Helper Capsule II
+4000051	Helper Capsule III
+4000052	Helper Capsule IV
+4000053	Helper Capsule V
+4000054	Helper Capsule VI
+4000055	Rare Capsule I
+4000056	Rare Capsule II
+4000057	Rare Capsule III
+4000058	Rare Capsule IV
+4000059	Rare Capsule V
+4000060	Rare Capsule VI
+4000061	Rare Capsule VII
+4000062	Rare Capsule VIII
+4000063	Rare Capsule IX
+4000064	Rare Capsule X
+4000065	Rare Capsule XI
+4000066	Log-in for 2 days
+4000067	Log-in for 15 days
+4000068	Log-in for 30 days
+4000069	Log-in for 45 days
+4000070	Log-in for 60 days
+4000071	Log-in for 100 days
+4000072	Log-in for 150 days
+4000073	Log-in for 200 days
+4000074	Log-in for 300 days
+4100027	Clear All Missions of Pegasus Planet
+4100028	Clear All Missions of Aquila Planet
+4100029	Clear All Missions of Perseus Planet
+4100030	Clear Dea Advent! Mission
+4100031	Clear Berserk Mission
+4100032	Clear Ultimate Weapon of Fenrir (Master) Mission
+4100033	Clear Ultimate Weapon of Ran (Master) Mission
+4100034	Clear Ultimate Weapon of Nanna (Master) Mission
+4100035	Clear Ultimate Weapon of Balder (Master) Mission
+4100036	Clear Ultimate Weapon of Nott (Master) Mission
+4100037	Clear Deus Advent! Mission
+4100038	Clear Black Hole! Mission
+4100039	Clear Red Hole! Mission
+4100040	Clear Blue Hole! Mission
+4100041	Clear Green Hole! Mission
+4100042	Clear White Hole! Mission
+4100043	Clear Hercules Advent! (Extreme) Mission
+4100044	Clear Unidentified Planet (Master) Mission
+4100045	Gold 500,000
+4100046	Gold 1,000,000 
+4100047	Gold 5,000,000
+4100048	Gold 10,000,000
+4100049	Use Helper Capsule 1 time
+4100050	Use Helper Capsule 5 times
+4100051	Use Helper Capsule 50 times
+4100052	Use Helper Capsule 100 times
+4100053	Use Helper Capsule 500 times
+4100054	Use Helper Capsule 1000 times
+4100055	Use Rare Capsule 2 times
+4100056	Use Rare Capsule 5 times
+4100057	Use Rare Capsule 10 times
+4100058	Use Rare Capsule 20 times
+4100059	Use Rare Capsule 35 times
+4100060	Use Rare Capsule 50 times
+4100061	Use Rare Capsule 75 times
+4100062	Use Rare Capsule 100 times
+4100063	Use Rare Capsule 200 times
+4100064	Use Rare Capsule 500 times
+4100065	Use Rare Capsule 1,000 times
+4100066	Log-in for 2 days
+4100067	Log-in for 15 days
+4100068	Log-in for 30 days
+4100069	Log-in for 45 days
+4100070	Log-in for 60 days
+4100071	Log-in for 100 days
+4100072	Log-in for 150 days
+4100073	Log-in for 200 days
+4100074	Log-in for 300 days
+11005	 
+11006	 
+131	Shooting-Star Capsule
+132	Gauranteed to acquire ★6 or ★7 Empress ZM!
+133	1 Play : 1 Shooting-Star Ticket
+134	Shooting-Star Ticket Owned : {0}
+135	{0} Capsule(s) can be purchased.
+136	Insufficient Shooting-Star Ticket.
+305	 
+830	UID : {0}
+831	Passcode : {0}
+9300	Event Bonus
+9301	Successfully rewarded Event Bonus to the Account.
+410003	[ff00ff]Shooting-Star Capsule[ffffff]
+510001	Invite Friends
+1610048	Shooting-Star Capsule
+1630048	Special Capsule Machine to acquire special ZMs which consumes Shooting-Star Ticket.
+1109000	Red - Skill Enhance
+1109001	Blue - Skill Enhance
+1109002	Green - Skill Enhance
+1109003	Yellow - Skill Enhance
+1109004	Black - Skill Enhance
+1109005	Z - Skill Enhance
+1209000	Enhance Red Force ZM's skill with certain probability
+1209001	Enhance Blue Force ZM's skill with certain probability
+1209002	Enhance Green Force ZM's skill with certain probability
+1209003	Enhance Yellow Force ZM's skill with certain probability
+1209004	Enhance Black Force ZM's skill with certain probability
+1209005	Enhance All Force ZM's skill with certain probability
+1300201	Gatling Burst
+1300202	Wings of Goddess
+1300203	Emerald Fusion
+1300204	Massive Plasma
+1300205	Mist Virus
+1400201	Deal Red Force damage of 40x ZM's ATK.
+1400202	Repairs half of full HP.
+1400203	Change Blue to Green Cores, Black to Heal Cores.
+1400204	2x to ATK to Yellow Force ZMs for 1 turn.
+1400205	Insert Mist Virus to all enemy ZMs.
+10000001	ATK
+10000002	HP
+10000003	REG
+10000004	DEF
+10000100	+ {1:0.0}x to {0} for each Squad member
+10000101	{0} Sets
+12010000	C.O.V Special
+12010001	C.O.V Special
+12010002	C.O.V Special
+12010003	C.O.V Special
+12010004	C.O.V Special
+13010000	2x to all attacks.\nSpecial ability will unlock if C.O.V is member of squad.
+13010001	2x to all attacks.\nSpecial ability will unlock if C.O.V is member of squad.
+13010002	2x to all attacks.\nSpecial ability will unlock if C.O.V is member of squad.
+13010003	2x to all attacks.\nSpecial ability will unlock if C.O.V is member of squad.
+13010004	2x to all attacks.\nSpecial ability will unlock if C.O.V is member of squad.
+30014	{0}! Completed Achievement!
+1017	Skill Enhance
+9510	 
+306	 
+307	※Warning※\nIf your Nickname contains Restricted Words, they will be displayed as ***.\n\nWould you like to proceed with current Nickname?
+10000102	, + {1:0.0}x to {0}
+10000103	Set Opt.
+1501550	Abandoned Warrior
+1501551	Abandoned Warrior (Extreme)
+1501560	Six Wings
+1501561	Six Wings (Extreme)
+1501570	Hunter of Battlefield
+1501571	Hunter of Battlefield (Extreme)
+1501580	Slick Shot
+1501581	Slick Shot (Extreme)
+1501590	Angel of Death
+1501591	Angel of Death (Extreme)
+1501600	War Front
+1501601	War Front (Extreme)
+1900040	Triple Shot
+1900041	Repair Core Tap
+1900042	Original Weapon
+600	[ffd700]Check\nReward[ffffff]
+3016	LINEZETA Video
+3017	Would you like to move and watch LINEZETA video?\nWatch LINEZETA's video and click 'LIKE' to receive 1 Gem Stone.
+9208	http://www.youtube.com/watch?v=nuu-94pfjJs&feature=youtu.be
+310009	LINEZETA Video
+1100217	Abandoned Sword
+1100218	Wings of Battlefield
+1100219	Striker TK
+1100220	Double Pulse Arms
+1100221	Trinity Fury
+1100222	Weapon Master
+1200217	Use 4 ZD to 3.5x ATK when ZD guage is full.
+1200218	Damage start to increase up to 3x as ZD guage charges.
+1200219	4x to ATK when using 4 or more Forces.
+1200220	When lining 5 or more Cores, damage start to increase up to 5x.
+1200221	3x to ATK when using 3 or more Forces.
+1200222	When acquire ZD, damage start to increase up to 4.5x.
+1300206	Last Man Standing
+1300207	Core Precursor
+1300208	Origin of Green Z
+1300209	Double Action
+1300210	Original Core Shift - Black
+1300211	Core Stomp
+1400206	1.5x to Offense Type ZMs for 1 turn.
+1400207	Change the Core's location for 3 secs.
+1400208	1.5x ATK to Green Force ZMs for 1 turn.
+1400209	Deal Yellow Force damage of 40x ZM's ATK.
+1400210	Change Heal to Black Cores.
+1400211	Refresh the entire board.
+1610049	Battle
+1610050	League Mission
+1610051	League Ranking
+1620051	Reward
+1630049	Enjoy [FF0000]PVP[FFFFFF] with your friends and others!!
+1630050	You can enter League Missions to acquire League Points. Higher Ranked Missions gives more League Points upon clear of the Mission.
+1630051	You can check your League Ranking and Top Ranker's League Points.
+900	Battle Unlock
+901	Congratulate reaching Rank 20! Join a League and compete with other players at Battle page.
+902	[ffa500]{0} LP[ffffff]
+903	Rewards
+904	Awards
+905	Your final League Points are {1} and finished a League with Rank of {2}.
+906	Error on Information
+907	Unexpected error has occurred while receiving information. Please try it again.
+908	Preparing Next Challenge
+909	Currently, preparing to Next Challenge. Users cannot enter between 17:00 to 18:00.
+910	Error on Rewards
+911	Unexpected error has occurred while receiving Rewards information. Please try it again.
+912	Award Complete
+913	You have already received Rewards.
+914	Rank
+915	League Points
+1508010	League Mission
+1508011	Mission I
+1508012	Mission II
+1508013	Mission III
+1508014	Mission IV
+1508015	Mission V
+141	Invited Friend's ID
+142	No. of Recommendations
+143	{0}
+144	[da3f3a]Completed Recommendation[ffffff]
+145	Successfully recommended Friend's ID.
+146	Please check your Friend's ID.
+1610052	Invite Friends
+1630052	Please recommend LINEZETA to your friends. Great rewards are bonus for playing LINEZETA with your friends.
+310	{0} RECO. Rewards
+311	{0} RECO. Acquired
+1610053	VIP Service
+1630053	Please choose the Service you wish to purchase.
+350	Benefits of LINEZETA Frontier
+351	+5% Exp. Acquired
+352	+5% Gold Acquired
+353	VVIP Service
+354	+15% Exp. Acquired
+355	+10% Gold Acquired
+356	+5% Increased Chance for Skill Lv. Up
+357	+10% EXP gains from Power-Up
+358	Applied
+359	Service not in use
+360	{0} days remaining
+361	{0} Days remaining for your Service.\nWould you like to extand the Service?
+362	VVIP Service ({0} Days)
+363	VIP Service ({0} Days)
+364	[ffd700]Service[ffffff]\n[ffd700]Info.[ffffff]
+365	{0} Gem Stones
+366	VVIP Time Remain :
+367	VIP Time Remain :
+1901000	Thank you for playing LINEZETA Frontier.
+1901001	Enjoy the benefits of the LINEZETA Frontier.
+1901002	We wish you to have fun playing LINEZETA.
+1901003	Feel and enjoy the unique game experience of LINEZETA.
+1901004	Please continue to support LINEZETA.
+1507010	Frontline I
+1507011	First Frontline
+1507020	Frontline II
+1507021	Second Frontline
+1507030	Frontline III
+1507031	Third Frontline
+1507040	Frontline IV
+1507041	Fourth Frontline
+1507050	Frontline V
+1507051	Fifth Frontline
+916	Rank {0}
+917	Rank {0} ~ Rank {1}
+918	Below Rank {0}
+919	Promoted!
+920	Demoted!
+921	You have not met the requirements for Battle Menu.\nPlease reach Rank 20 to participate in any Battle Menus.
+922	A new language has been added.\nWould you like to change your current language?
+923	 \n[ffd700]★Rules★[ffffff]\nYou can acquire LP(League Points) by participating and finishing League Missions.\nAlso, the Rank of League will be decided by accumulated LP on every Monday.\n\n[ffd700]★League Rewards★[ffffff]\nLeague will be finished at 17:00 on every Monday.\nAll participants can receive their Reward after 18:00 on Monday.\n\n[ffd700]★How to Acquire LP★[ffffff]\nAll participants acquire 1 LP by entering the League Missions. If a participant clear the League Mission, more LP will be given to the participant.\nMore difficult League Mission will provide higher LP upon clear of the Mission.
+84	Don't show Pop-up for a day
+85	Close
+1500370	Libra
+1500371	Elgenubi
+1500372	Eschamali
+1500373	Mululizi
+1500374	Elakribi
+1500375	Brachium
+1620053	Vip_Info
+310002	[ffd700]VIP Service[ffffff]
+368	{0} hours
+369	{0} mins remain
+370	& {0}others
+312	{0} has reached {1} Rank.\n{2} has been rewarded as a compensation.
+313	You have already recommended on this device.
+314	Mechanic Puzzle Action RPG! Take control of the Universe!\nDon't forget to recommend {0}!
+315	KAKAO\nFriend\nInvite
+1100223	Ember Weapon
+1100224	Rust Barrage
+1100225	Photon Drive
+1100226	Refraction Attack
+1100227	Shadow Strike
+1100228	Gambling
+1100229	TT Formation
+1200223	x3.5 to ATK when attack with Red, Green, Yellow Cores.
+1200224	x3.5 to ATK when attack with Blue, Green, Black Cores.
+1200225	x3.5 to ATK when attack with Green, Yellow, Black Cores.
+1200226	When attack with either Blue or Yellow Cores, ATK starts to increase up to x4.5
+1200227	When attack with either Red or Black Cores, ATK starts to increase up to x4.5
+1200228	x2.5 to ATK when combo counts are odd, x4.5 to ATK when even.
+1200229	When line 2 Cores, ATK starts to increase up to x5.
+1300212	Core Shift - Ember
+1300213	Core Shift - Rust
+1300214	Core Shift - Photon
+1300215	Core Shift - Refraction
+1300216	Core Shift - Shadow
+1300217	Death Roulette
+1300218	Time Out!
+1400212	Shift all Cores to Red, Green, Yellow Cores.
+1400213	Shift all Cores to Blue, Green, Black Cores.
+1400214	Shift all Cores to Green, Yellow, Black Cores.
+1400215	Shift all Cores to Blue and Yellow Cores.
+1400216	Shift all Cores to Red and Black Cores.
+1400217	Shift all Cores to 2 different random Cores.
+1400218	Switch Core's location for 10 secs.
+618004	 
+618401	 
+618402	 
+618403	 
+618404	 
+618405	 
+316	★LINEZETA★
+317	LINEZETA Frontier is getting ready to released on this market.
+1900043	Energy Pressure
+1900044	Double Shot
+1900045	Double Pulse Shot
+1900046	Double Wave Shot
+1900047	Twin Shot
+1900048	Dark Shot
+1900049	Cyanic Shot
+1900050	Dark Red Noise
+1900051	Dark Blue Noise
+1900052	Dark Yellow Noise
+1900053	Enhanced EMP
+1900054	Twin EMP
+1900055	Mass EMP
+1900056	Red Small EMP
+1900057	Blue Small EMP
+1900058	Green Small EMP
+1900059	Yellow Small EMP
+1900060	Black Small EMP
+1900061	Yellow EMP Net
+1900062	Dark EMP Net
+1900063	Yellow EMP Blast
+1900064	Dark EMP Blast
+1900065	Red EMP Blast
+1900066	Emergency Repair
+1900067	Yellow Blast
+1900068	Red Blast
+1900069	Red Explosion
+1900070	Yellow Explosion
+1900071	Cosmic Power
+318	Rank {0} Rewards
+1501610	Abyss Flare
+1501611	Abyss Flare (Int)
+1501612	Abyss Flare (Expert)
+1501613	Abyss Flare (Master)
+1501614	Abyss Flare (Hell)
+1501620	Abyss Zero
+1501621	Abyss Zero (Int)
+1501622	Abyss Zero (Expert)
+1501623	Abyss Zero (Master)
+1501624	Abyss Zero (Hell)
+1501630	Abyss Void
+1501631	Abyss Void (Int)
+1501632	Abyss Void (Expert)
+1501633	Abyss Void (Master)
+1501634	Abyss Void (Hell)
+1501640	Abyss Core
+1501641	Abyss Core (Int)
+1501642	Abyss Core (Expert)
+1501643	Abyss Core (Master)
+1501644	Abyss Core (Hell)
+1501650	Abyss Black Hole
+1501651	Abyss Black Hole (Int)
+1501652	Abyss Black Hole (Expert)
+1501653	Abyss Black Hole (Master)
+1501654	Abyss Black Hole (Hell)
+4000075	Conquer Saturn Planet
+4000076	Conquer Uranus Planet
+4100075	Clear All Missions of Saturn Planet
+4100076	Clear All Missions of Uranus Planet
+410004	Zeta Capsule
+1610054	Zeta Capsule
+1630054	Capsule which consumes Zeta Ticket to acquire Rare ZMs
+90	Zeta Capsule
+91	ZM with Rarity of 3★+ Guaranteed!
+92	1 Play : 1 Zeta Ticket
+93	Zeta Ticket Owned : {0}
+94	Insufficient Zeta Ticket.
+95	First Purchase Bonus
+96	 \nThere will be a bonus for the First Purchase.\nIt is only one time opportunity out of all Gem Stone products so be careful which product you choose to purchase.
+97	[ffd700] + {0}[ffffff]
+9511	This coupon is already used.\nPlease wait for next coupon event.
+319	 
+1300219	Bloody Trident
+1300220	Icy Stare
+1300221	Great Patience
+1300222	Sneaky Trick
+1300223	Endless Shooting
+1400219	Change Blue and Green Cores to Red Cores.
+1400220	Refresh the entire board.
+1400221	Change Red and Blue Cores to Heal Cores.
+1400222	Change the Core's location for 7 secs.
+1400223	Shift all Cores to Yellow and Black Cores.
+320	{0} days
+1501660	Super Queen Force Advent!
+1501661	Super Queen Force Search!
+23010000	S.G. Special
+23010001	S.G. Special
+23010002	S.G. Special
+23010003	S.G. Special
+23010004	S.G. Special
+24010000	When lining 4 or more Cores, damage start to increase up to 4x.\nSpecial ability will unlock if S.G. is member of squad.
+24010001	When lining 4 or more Cores, damage start to increase up to 4x.\nSpecial ability will unlock if S.G. is member of squad.
+24010002	When lining 4 or more Cores, damage start to increase up to 4x.\nSpecial ability will unlock if S.G. is member of squad.
+24010003	When lining 4 or more Cores, damage start to increase up to 4x.\nSpecial ability will unlock if S.G. is member of squad.
+24010004	When lining 4 or more Cores, damage start to increase up to 4x.\nSpecial ability will unlock if S.G. is member of squad.
+9512	Unexpected error has occured while connecting to Coupon Server. Please try them again.
+9513	You have already received Rewards from this event.
+10000104	, increase Leader Skill by x{0}.
+10000105	, increase Leader Skill by x{0}.
+99986	VIP Service {0} days has been added to your account as Login Bonus.
+99987	VVIP Service {0} days has been added to your account as Login Bonus.
+99988	Login Bonuses of Shooting-Star Ticket(s) has been successfully added to your account.
+99989	Login Bonuses of ZETA Ticket(s) has been successfully added to your account.
+99996	VIP Service {0} days has been added to your account as Login Bonus.\nTouch [OK] to receive your bonuses.
+99997	VVIP Service {0} days has been added to your account as Login Bonus.\nTouch [OK] to receive your bonuses.
+99998	Login Bonuses of Shooting-Star Ticket(s) has been sent as Login Bonus.\nTouch [OK] to receive your bonuses.
+99999	Login Bonuses of ZETA Ticket(s) has been sent as Login Bonus.\nTouch [OK] to receive your bonuses.
+321	B.S. Skill
+322	Line 4 or more Cores to fill ZD gauge then use B.S. Skill by using ZD gauge
+1100230	Rafale
+1100231	Guts Armor
+1100232	Defiance Shield
+1100233	Solar Charger
+1100234	Triangle Chain
+1200230	x3.5 ATK to Abyss type when HP is above 70%.
+1200231	x3.5 ATK to Physical type when HP is above 70%.
+1200232	Reduce all damage taken when HP is above 80%
+1200233	When making combo counts with Heal Cores, ATK start to increase up to x3.5.
+1200234	When line 3 Cores for combo counts, ATK start to increase up to x3.5.
+1300224	Quark Release
+1300225	Final Defensive Fire
+1300226	E.M.P Ground
+1300227	Sacrifice Armor
+1300228	Energy Shield
+1400224	2x ATK to Abyss Type ZMs for 1 turn.
+1400225	Deals larger Blue Force damage based on HP%.
+1400226	More delay enemy's ATK rate.
+1400227	Deal massive damage, but HP become 1.
+1400228	Takes half damage for a little time.
+1900072	Lockdown
+1900073	Guided Missile
+1900074	Auto Repair
+1900075	Flash Bomb
+1900076	Minefield
+1900077	Multiple Missile
+1900078	Gravity Missile
+1501670	Fenrir Rebellion
+1501671	Red Mark (Hell)
+1501672	Red Mark (Extreme)
+1501680	Ran Rebellion
+1501681	Blue Mark (Hell)
+1501682	Blue Mark (Extreme)
+1501690	Nanna Rebellion
+1501691	Green Mark (Hell)
+1501692	Green Mark (Extreme)
+1501700	Balder Rebellion
+1501701	Yellow Mark (Hell)
+1501702	Yellow Mark (Extreme)
+1501710	Nott Rebellion
+1501711	Black Mark (Hell)
+1501712	Black Mark (Extreme)
+310003	Captain
+9209	http://nkoonstar.com/en/cscenter06.php
+711001	League Mission
+711002	League Rank
+711003	League Rule
+712001	Time Attack
+712002	Time Attack Rank
+712003	Time Attack Rule
+712201	Rank 50 Limit Mission
+712202	Rank 100 Limit Mission
+712203	Unlimited Mission
+1610055	League Mission
+1610056	Time Attack
+1610057	Time Attack Mission
+1610058	Time Attack Rank
+1610059	Time Attack Rank
+1620059	Reward
+1630055	You can check League Mission, Rank , and Rule.
+1630056	You can enter Time Attack Mission, check Rank, and Rule.
+1630057	Show off your strength by Clearing Time Attack Missions.
+1630058	You can check Rank of each categories of Time Attack Missions.
+1630059	You can check the Rank of current Time Attack Mission and your records.
+2500010	Time Attack
+2500020	Time Attack
+2500030	Time Attack
+2500040	Time Attack
+2500050	Time Attack
+2500060	Time Attack
+2500070	Time Attack
+2500011	50 Rank Limit
+2500021	50 Rank Limit
+2500031	50 Rank Limit
+2500041	50 Rank Limit
+2500051	50 Rank Limit
+2500061	50 Rank Limit
+2500071	50 Rank Limit
+2500012	100 Rank Limit
+2500022	100 Rank Limit
+2500032	100 Rank Limit
+2500042	100 Rank Limit
+2500052	100 Rank Limit
+2500062	100 Rank Limit
+2500072	100 Rank Limit
+2500013	Unlimited
+2500023	Unlimited
+2500033	Unlimited
+2500043	Unlimited
+2500053	Unlimited
+2500063	Unlimited
+2500073	Unlimited
+924	Records
+925	{0:00}:{1:00}.{2:00}
+926	Rank 50 Limit\n\nYour Rank exceeded the Rank limit to enter current Time Attack Mission. Please enter higher level Mission.
+927	 \n[ffd700]★Rules★[ffffff]\nTime Attack Mission's Rank is decided based on Clear Time of each Players.\nEveyr participants MUST clear each Mission before time expires which means within 30 mins.\n\n[ffd700]★Time Attack Rewards★[ffffff]\nTime Attack will be finished at 17:00 on every Tuesday.\nAll participants can receive their Reward after 18:00 on Tuesday.\n\n[ffd700]★Enterance Limit★[ffffff]\nEach Time Attach Mission has its own enternace Limit. 50 Rank Limit Mission is for all users whose Rank is below 51, and 100 Rank Limit Mission for all users whose Rank is below 101.\nAnyone can enter Unlimited Time Attack Mission.
+928	Rank 100 Limit\n\nYour Rank exceeded the Rank limit to enter current Time Attack Mission. Please enter higher level Mission.
+1900079	Delay Time - Yellow
+1900080	Delay Time - Black
+1900081	Who?
+1900082	Who?
+1900083	Force Cancel
+1900084	Last Impact
+1900085	Disturb Time
+1900086	Disturb Time
+1900087	Full Repair
+1900088	Disturb Time
+1900089	Times Two
+1900090	Repair Core Tap
+1900091	Green Mega EMP
+1900092	EMP Shield
+1900093	Full Repair
+1900094	Force Start
+1900095	Force Start
+1900096	Force Start
+1900097	Red Core Tap
+1900098	Blue Core Tap
+1900099	Green Core Tap
+1900100	Yellow Core Tap
+1900101	Black Core Tap
+1100235	Berserker Rage 
+1100236	Dread Blade
+1100237	Quick Draw
+1100238	Holy Seeker
+1100239	Oath Keeper
+1200235	x4 ATK to Zeta Drive type when HP is above 50%.
+1200236	When line 2 Cores, ATK starts to increase up to x4.5.
+1200237	x2.5 to ATK when combo counts are even, x4 to ATK when odd.
+1200238	x3.5 ATK and x1.5 HP to Balance Type ZM.
+1200239	x4 ATK to Black Force ZM when HP is above 50%.
+1300229	Colossus Smash
+1300230	Vicious Blade
+1300231	Mystic Bullets
+1300232	Fusillade of Arrow
+1300233	Fatal Swing
+1400229	Change all selected horizontal line to Red Core.
+1400230	Change all selected vertical line to Blue Core.
+1400231	Change 4 random Cores to Joker Cores.
+1400232	Change 4 selected Cores to Yellow Core.
+1400233	Reduce all ZM's skill turn count by 3.
+1900102	Second Parts
+1900103	Force Start
+1900104	Disturb Time
+1900105	Full Repair
+1900106	Repair
+1900107	Red EMP
+1900108	Green EMP
+1900109	Disturb Time
+1900110	Green Core Tap
+1900111	Green EMP
+1900112	Repair
+1900113	Force Start
+1900114	Red Core Tap
+1900115	Blue Core Tap
+1900116	Green Core Tap
+1900117	Yellow Core Tap
+1900118	Black Core Tap
+1900119	Red EMP
+1900120	Blue EMP
+1900121	Green EMP
+1900122	Yellow EMP
+1900123	Black EMP
+1900124	Force Start
+1900125	Disturb Time
+1900126	Double Attack
+1900127	Mega Double Attack
+1900128	Magnatic Pulse
+1900129	Red Core Tap
+1900130	Blue Core Tap
+1900131	Green Core Tap
+1900132	Yellow Core Tap
+1900133	Black Core Tap
+929	Currently, preparing to start a new Time Attack Missions. Users cannot enter Time Attack menus on every Tuesday bewtween 17:00 to 18:00.
+1505010	Lunar
+1505011	Enterance of Lunar
+1505012	Supply Depot of Lunar
+1505013	Base Camp of Lunar
+1505020	Mars 
+1505021	Mars CC
+1505022	Deimos
+1505023	Phobos
+1505030	Neptune
+1505031	Triton 
+1505032	Proteus 
+1505033	Nereid 
+1505040	Jupiter
+1505041	Metis
+1505042	Io
+1505043	Europa 
+1505050	Saturn
+1505051	Mimas 
+1505052	Enceladus 
+1505053	Tethys 
+1505060	Uranus
+1505061	Miranda
+1505062	Ariel
+1505063	Umbriel
+1505070	Pluto
+1505071	Charon
+1505072	Nix 
+1505073	Hydra 
+1505080	Draco
+1505081	Thuban
+1505082	Eltanin
+1505083	Abell 2218
+1505084	Cat's Eye Nebula
+1505085	Rastaban
+1505090	Canis Minor
+1505091	Procyon A
+1505092	Procyon B
+1505093	Elgomaisa
+1505094	Algomeysa
+1505095	Antecanis
+1505100	Centaurus
+1505101	Centauri α 
+1505102	Centauri α A
+1505103	Centauri α B
+1505104	Centauri α Bb
+1505105	Proxima Centauri
+1505110	Orion
+1505111	Rigel
+1505112	Mintaka
+1505113	Meissa
+1505114	Bellatrix
+1505115	Betelgeuse
+1505120	Cepheus
+1505121	Alderamin
+1505122	Alfirk
+1505123	Er Rai
+1505124	Gamet
+1505125	Kirdah
+1505130	Cygnus 
+1505131	Deneb
+1505132	Albireo
+1505133	Bessel 
+1505134	Sadr
+1505135	Gienah
+1505140	Apus
+1505141	Apus Yota
+1505142	Apus Kapa I
+1505143	Apus Kapa II
+1505144	Apus Seta
+1505145	Apus  NO
+1505150	Delphinus 
+1505151	Sualocin
+1505152	Rotanev
+1505153	Palermo
+1505154	Deneb Dulfim
+1505155	Mira
+1505160	Chamaeleon 
+1505161	Mamajek 1
+1505162	Chamaeleon 
+1505163	Chamaeleon 
+1505164	Chamaeleon 
+1505165	Chamaeleon 
+1505170	Virgo
+1505171	Virginis
+1505172	Porrima
+1505173	Auva
+1505174	Vindemiatrix
+1505175	Heze
+1505180	Corvus 
+1505181	Alkes
+1505182	Gienah
+1505183	Algorab
+1505184	Corvus TT
+1505185	Corvus R
+1505190	Puppis 
+1505191	Puppis K1
+1505192	Puppis K2
+1505193	Messier 46
+1505194	Messier 47
+1505195	Naus
+1505200	Fornax 
+1505201	Fornax Beta
+1505202	Fornax AI
+1505203	Fornax Loh
+1505204	Fornax Sigma
+1505205	Fornax Tau
+1505210	Scorpius
+1505211	Antares
+1505212	Graffias
+1505213	Sargas
+1505214	Jabbah
+1505215	Lesath
+1505220	Lupus 
+1505221	Lupi
+1505222	Ke Kouan
+1505223	GQ
+1505224	TR-3
+1505225	TR-3b
+1505230	Opiuchus
+1505231	Rasalhage
+1505232	Chele
+1505233	Muliphen
+1505234	Yed Prior
+1505235	Marfik
+1505240	Phoenix 
+1505241	Ankaa
+1505242	Phoenix 120
+1505243	Phoenix Mu
+1505244	Phoenix Loh
+1505245	Phoenix Zeta
+1505250	Aquarius
+1505251	Sadalmelik
+1505252	Sadalsuud
+1505253	Sadachbia
+1505254	Skat
+1505255	Albali
+1505260	Leo
+1505261	Regulus
+1505262	Denebola
+1505263	Algieba
+1505264	Zosma
+1505265	Rasalas
+1505270	Ursa Minor
+1505271	Polaris
+1505272	Kochab
+1505273	Calvera
+1505274	Pherkad
+1505275	Ursa Minor RR
+1505280	Cassiopeia
+1505281	Cassiopeia
+1505282	Ruchbar
+1505283	Schedar
+1505284	Caph
+1505285	Marfak
+1505290	Pegasus
+1505291	Scheat
+1505292	Enif
+1505293	Algenib
+1505294	Matar
+1505295	Markab
+1505300	Aquila
+1505301	Altair
+1505302	parallax
+1505303	Alshain
+1505304	Tarazed
+1505305	QS
+1505310	Ursa Major
+1505311	Phecda
+1505312	Nekkar
+1505313	Megrez
+1505314	Alcor
+1505315	Mizar
+1505320	Hydra Cluster
+1505321	Alphard
+1505322	Hydra Gamma
+1505323	Hydra Mu
+1505324	Hydra Epsilon
+1505325	Hydra Lambda
+1505330	Eridanus
+1505331	Achemar
+1505332	Cursa
+1505333	Zaurac
+1505334	Keid
+1505335	Azha
+1505340	Herculis
+1505341	Ras Algethi
+1505342	Kornephoros
+1505343	Sarin
+1505344	Maasym
+1505345	Cujam
+1505350	Cancer
+1505351	Acubens
+1505352	Al Tarf
+1505353	Manger
+1505354	Praesepe
+1505355	Beehive
+1505360	Perseus
+1505361	Mirfak
+1505362	Algol
+1505363	Atik
+1505364	Menkib
+1505365	Ati
+1505370	Libra
+1505371	Elgenubi
+1505372	Eschamali
+1505373	Mululizi
+1505374	Elakribi
+1505375	Brachium
+1506010	Lunar
+1506011	Enterance of Lunar
+1506012	Supply Depot of Lunar
+1506013	Base Camp of Lunar
+1506020	Mars 
+1506021	Mars CC
+1506022	Deimos
+1506023	Phobos
+1506030	Neptune
+1506031	Triton 
+1506032	Proteus 
+1506033	Nereid 
+1506040	Jupiter
+1506041	Metis
+1506042	Io
+1506043	Europa 
+1506050	Saturn
+1506051	Mimas 
+1506052	Enceladus 
+1506053	Tethys 
+1506060	Uranus
+1506061	Miranda
+1506062	Ariel
+1506063	Umbriel
+1506070	Pluto
+1506071	Charon
+1506072	Nix 
+1506073	Hydra 
+1506080	Draco
+1506081	Thuban
+1506082	Eltanin
+1506083	Abell 2218
+1506084	Cat's Eye Nebula
+1506085	Rastaban
+1506090	Canis Minor
+1506091	Procyon A
+1506092	Procyon B
+1506093	Elgomaisa
+1506094	Algomeysa
+1506095	Antecanis
+1506100	Centaurus
+1506101	Centauri α 
+1506102	Centauri α A
+1506103	Centauri α B
+1506104	Centauri α Bb
+1506105	Proxima Centauri
+1506110	Orion
+1506111	Rigel
+1506112	Mintaka
+1506113	Meissa
+1506114	Bellatrix
+1506115	Betelgeuse
+1506120	Cepheus
+1506121	Alderamin
+1506122	Alfirk
+1506123	Er Rai
+1506124	Gamet
+1506125	Kirdah
+1506130	Cygnus 
+1506131	Deneb
+1506132	Albireo
+1506133	Bessel 
+1506134	Sadr
+1506135	Gienah
+1506140	Apus
+1506141	Apus Yota
+1506142	Apus Kapa I
+1506143	Apus Kapa II
+1506144	Apus Seta
+1506145	Apus  NO
+1506150	Delphinus 
+1506151	Sualocin
+1506152	Rotanev
+1506153	Palermo
+1506154	Deneb Dulfim
+1506155	Mira
+1506160	Chamaeleon 
+1506161	Mamajek 1
+1506162	Chamaeleon 
+1506163	Chamaeleon 
+1506164	Chamaeleon 
+1506165	Chamaeleon 
+1506170	Virgo
+1506171	Virginis
+1506172	Porrima
+1506173	Auva
+1506174	Vindemiatrix
+1506175	Heze
+1506180	Corvus 
+1506181	Alkes
+1506182	Gienah
+1506183	Algorab
+1506184	Corvus TT
+1506185	Corvus R
+1506190	Puppis 
+1506191	Puppis K1
+1506192	Puppis K2
+1506193	Messier 46
+1506194	Messier 47
+1506195	Naus
+1506200	Fornax 
+1506201	Fornax Beta
+1506202	Fornax AI
+1506203	Fornax Loh
+1506204	Fornax Sigma
+1506205	Fornax Tau
+1506210	Scorpius
+1506211	Antares
+1506212	Graffias
+1506213	Sargas
+1506214	Jabbah
+1506215	Lesath
+1506220	Lupus 
+1506221	Lupi
+1506222	Ke Kouan
+1506223	GQ
+1506224	TR-3
+1506225	TR-3b
+1506230	Opiuchus
+1506231	Rasalhage
+1506232	Chele
+1506233	Muliphen
+1506234	Yed Prior
+1506235	Marfik
+1506240	Phoenix 
+1506241	Ankaa
+1506242	Phoenix 120
+1506243	Phoenix Mu
+1506244	Phoenix Loh
+1506245	Phoenix Zeta
+1506250	Aquarius
+1506251	Sadalmelik
+1506252	Sadalsuud
+1506253	Sadachbia
+1506254	Skat
+1506255	Albali
+1506260	Leo
+1506261	Regulus
+1506262	Denebola
+1506263	Algieba
+1506264	Zosma
+1506265	Rasalas
+1506270	Ursa Minor
+1506271	Polaris
+1506272	Kochab
+1506273	Calvera
+1506274	Pherkad
+1506275	Ursa Minor RR
+1506280	Cassiopeia
+1506281	Cassiopeia
+1506282	Ruchbar
+1506283	Schedar
+1506284	Caph
+1506285	Marfak
+1506290	Pegasus
+1506291	Scheat
+1506292	Enif
+1506293	Algenib
+1506294	Matar
+1506295	Markab
+1506300	Aquila
+1506301	Altair
+1506302	parallax
+1506303	Alshain
+1506304	Tarazed
+1506305	QS
+1506310	Ursa Major
+1506311	Phecda
+1506312	Nekkar
+1506313	Megrez
+1506314	Alcor
+1506315	Mizar
+1506320	Hydra Cluster
+1506321	Alphard
+1506322	Hydra Gamma
+1506323	Hydra Mu
+1506324	Hydra Epsilon
+1506325	Hydra Lambda
+1506330	Eridanus
+1506331	Achemar
+1506332	Cursa
+1506333	Zaurac
+1506334	Keid
+1506335	Azha
+1506340	Herculis
+1506341	Ras Algethi
+1506342	Kornephoros
+1506343	Sarin
+1506344	Maasym
+1506345	Cujam
+1506350	Cancer
+1506351	Acubens
+1506352	Al Tarf
+1506353	Manger
+1506354	Praesepe
+1506355	Beehive
+1506360	Perseus
+1506361	Mirfak
+1506362	Algol
+1506363	Atik
+1506364	Menkib
+1506365	Ati
+1506370	Libra
+1506371	Elgenubi
+1506372	Eschamali
+1506373	Mululizi
+1506374	Elakribi
+1506375	Brachium
+1610061	Heroic Episode
+1610062	Legendary Episode
+1630061	Conquer Episodes with Heroic difficulty to acquire Heroic Zeta  Parts.
+1630062	Conquer Episodes with Legendary difficulty to acquire Legendary Zeta Parts.
+1018	Zeta Parts
+1005000	Force Shield I
+1005001	Force Shield II
+1005002	Force Shield III
+1005003	Attack Drone I
+1005004	Attack Drone II
+1005005	Attack Drone III
+1005006	Repair Drone I
+1005007	Repair Drone II
+1005008	Repair Drone III
+1005009	Superior Force Shield I
+1005010	Superior Force Shield II
+1005011	Superior Force Shield III
+1005012	Superior Attack Drone I
+1005013	Superior Attack Drone II
+1005014	Superior Attack Drone III
+1005015	Superior Repair Drone I
+1005016	Superior Repair Drone II
+1005017	Superior Repair Drone III
+1105000	HP Enhance
+1105001	ATK Enhance
+1105002	REG Enhance
+1105003	HP Enhance
+1105004	ATK Enhance
+1105005	REG Enhance
+1205000	Using Zeta Parts as Material ZM in Power-Up process will randomly add Zeta Part's stats to Base ZM.
+1205001	Using Zeta Parts as Material ZM in Power-Up process will randomly add Zeta Part's stats to Base ZM.
+1205002	Using Zeta Parts as Material ZM in Power-Up process will randomly add Zeta Part's stats to Base ZM.
+1205003	Using Zeta Parts as Material ZM in Power-Up process will randomly add Zeta Part's stats to Base ZM.
+1205004	Using Zeta Parts as Material ZM in Power-Up process will randomly add Zeta Part's stats to Base ZM.
+1205005	Using Zeta Parts as Material ZM in Power-Up process will randomly add Zeta Part's stats to Base ZM.
+1100240	Satanism
+1100241	Rhino Hide
+1100242	Snake Venom
+1100243	Bee Hive
+1100244	Bison Rush
+1200240	x4.5 to ATK when using 4 or more Forces.
+1200241	x2.5 HP and RCV to Physical type ZM.
+1200242	x3.5 ATK and x1.5 HP to Abyss Type ZM.
+1200243	x5 to all attacks when reaching 10 combos or above.
+1200244	x3.5 ATK and x1.5 RCV to Offense Type ZM.
+1300234	Twisted Mind
+1300235	Titanic Horn
+1300236	Poison Vortex
+1300237	Electric Sensor
+1300238	Herd Instinct
+1400234	Decrease 20% of enemy's current HP.
+1400235	For 5 rounds, counter all damage with a Blue Force.
+1400236	Refresh the entire board.
+1400237	Change Red, Green and Black Cores to Yellow Cores.
+1400238	Slightly delay enemy's ATK rate.
+1501720	Fenrir Sanctuary
+1501721	Red Shrine (Master)
+1501722	Red Shrine (Hell)
+1501730	Ran Sanctuary
+1501731	Blue Shrine (Master)
+1501732	Blue Shrine (Hell)
+1501740	Nanna Sanctuary
+1501741	Green Shrine (Master)
+1501742	Green Shrine (Hell)
+1501750	Balder Sanctuary
+1501751	Yellow Shrine (Master)
+1501752	Yellow Shrine (Hell)
+1501760	Nott Sanctuary
+1501761	Black Shrine (Master)
+1501762	Black Shrine (Hell)
+1900140	Red Core Tap
+1900141	Blue Core Tap
+1900142	Green Core Tap
+1900143	Yellow Core Tap
+1900144	Black Core Tap
+1900145	Double Attack
+1900146	Red EMP
+1900147	Blue EMP
+1900148	Green EMP
+1900149	Yellow EMP
+1900150	Black EMP
+1900151	Lockdown
+1900152	Triple Shot
+1900153	Neutral Field
+1900154	Lockdown
+1900155	Double Pulse Shot
+1900156	Double Shot
+1900157	Energy Charge
+1900158	Black Screen
+1900159	Repair
+1900160	Minefield
+1900161	Dark EMP Blast
+2500080	Time Attack
+2500090	Time Attack
+2500100	Time Attack
+2500110	Time Attack
+2500120	Time Attack
+2500130	Time Attack
+2500081	50 Rank Limit
+2500091	50 Rank Limit
+2500101	50 Rank Limit
+2500111	50 Rank Limit
+2500121	50 Rank Limit
+2500131	50 Rank Limit
+2500082	100 Rank Limit
+2500092	100 Rank Limit
+2500102	100 Rank Limit
+2500112	100 Rank Limit
+2500122	100 Rank Limit
+2500132	100 Rank Limit
+2500083	Unlimited
+2500093	Unlimited
+2500103	Unlimited
+2500113	Unlimited
+2500123	Unlimited
+2500133	Unlimited
+1900162	Lockdown
+1900163	Double Attack
+1900164	Full Repair
+1900165	Double Shot
+1900166	Force Start
+1900167	Double Attack
+1900168	Energy Charge
+1900169	Repair Core Tap
+1900170	Lockdown
+1900171	Force Start
+1900172	Double Attack
+1900173	Full Repair
+1900174	Lockdown
+1900175	Neutral Field
+1300	Under {0}
+1301	Above {0}
+1302	Limit Core : {0}
+1303	 (Include Sub-Force) : {0}
+1304	Required Force{0}
+1305	Banned Force{0}
+1306	Required Type{0}
+1307	Banned Type{0}
+1308	Rarity Limit : {0}
+1309	Cost Limit : {0}
+1310	Rank Limit : {0}
+1311	ZM Level Limit : {0}
+1312	ATK Stat Change ZM Type : {0}
+1313	ATK Stat Change ZM Force : {0}
+1314	Banned Duplicated ZM
+1315	Banned Friend ZM
+1316	Specific Range Damage Limit
+1317	Virus Area
+1318	Leader Skill Ban
+1319	Damage Return
+1320	Different ZD Acquire
+1321	Different Core Line Time
+1322	Void Core
+1323	Start without Friend's ZM
+1501770	Space +
+1501771	Space +
+1324	10+1 Play : 50 Gem Stones!
+1325	1Play
+1326	10+1 Play
+1327	Chose 10+1 Bonus Play.
+1328	50 Gem Stones will be consumed.
+1329	Would you like to proceed?
+1330	10+1 Play : 2000 Helper Points
+1331	2000 Helper Points will be consumed.
+1332	New Comer Login Bonus
+1333	Consecutive Login {0}
+1334	Today
+1335	Tomorrow
+1336	Today's Bonus : {0} {1}
+1337	Tomorrow's Bonus : {0} {1}
+1338	Please come back tomorrow.
+1339	Last Day
+1340	Last Day Bonus : {0} {1}
+1341	Please enjoy LINEZETA with more excitement.
+1342	Don't forget to login everyday~
+1343	New Comer Login Bonuses of {0} Gold(s) has been sent.\nTouch [OK] to receive your bonuses.
+1344	New Comer Login Bonuses of {0} Helper Point(s) has been sent.\nTouch [OK] to receive your bonuses.
+1345	New Comer Login Bonuses of {0} Gem Stone(s) has been sent.\nTouch [OK] to receive your bonuses.
+1346	New Comer Login Bonuses of Lv. {1} {0} ZM(s) has been sent.\nTouch [OK] to receive your bonuses.
+1347	New Comer Login Bonuses of Shooting-Star Ticket(s) has been sent as Login Bonus.\nTouch [OK] to receive your bonuses.
+1348	New Comer Login Bonuses of ZETA Ticket(s) has been sent as Login Bonus.\nTouch [OK] to receive your bonuses.
+1349	VIP Service {0} days has been added to your account as New Comer Login Bonus.\nTouch [OK] to receive your bonuses.
+1350	VVIP Service {0} days has been added to your account as New Comer Login Bonus.\nTouch [OK] to receive your bonuses.
+1351	New Comer Login Bonuses of {0} Gold(s) has been successfully added to your account.
+1352	New Comer Login Bonuses of {0} Helper Point(s) has been successfully added to your account.
+1353	New Comer Login Bonuses of {0} Gem Stone(s) has been successfully added to your account.
+1354	New Comer Login Bonuses of Lv. {1} {0} ZM(s) has been successfully added to your account.
+1355	New Comer Login Bonuses of Shooting-Star Ticket(s) has been successfully added to your account.
+1356	New Comer Login Bonuses of ZETA Ticket(s) has been successfully added to your account.
+1357	VIP Service {0} days has been added to your account as New Comer Login Bonus.
+1358	VVIP Service {0} days has been added to your account as New Comer Login Bonus.
+1359	[ffd700]Gold[ffffff]
+1360	[ffd700]Helper Points[ffffff]
+1361	[ffd700]Gem Stones[ffffff]
+1362	[ffd700]ZM[ffffff]
+1363	[ffd700]VIP Service[ffffff]
+1364	[ffd700]VVIP Service[ffffff]
+1365	[ffd700]Shooting-Star Ticket[ffffff]
+1366	[ffd700]Zeta Ticket[ffffff]
+1900134	Double Attack I
+1900135	Double Attack II
+1900136	Double Attack III
+1900137	Double Attack IV
+1900138	Double Attack V
+1900139	Full Repair
+308	 
+1740001	{0} Cost(s) Increase
+1740002	Dec. Req. Ene. By {0}
+1740003	Inc. Acq. Gold By {0}%
+1740004	Inc. Acq. EXP By {0}%
+1740005	Reduce {1} turns after {0} turns
+1740006	Acquire ZD by lining {0} Cores
+1740007	Dec. Req. ZD By {0}%
+1740008	Increase chance to drops Enhanced Core by {0}%
+201	{0}[ff0000]({1})[ffffff]
+1501780	Ancient Ruins
+1501781	Mystery Spot (Master)
+1501782	Mystery Spot (Hell)
+1501790	Military Academy
+1501791	Rank 1~45
+1501792	Rank 46~75
+1501793	Rank 76~105
+1501800	Parallel World
+1501801	Warp Portal (Int)
+1501802	Warp Portal (Expert)
+1501803	Warp Portal (Master)
+1501804	Warp Portal (Hell)
+1501805	Warp Portal (Extereme)
+1100245	Blazing Fury
+1100246	Storm Impuls
+1100247	Acid Aura
+1100248	Electronic Field
+1100249	Curse Virus
+1100250	Omega Prism
+1200245	x2 ATK and HP to Abyss type ZM.
+1200246	When reach 5 Combos, damage start to increase up to 3.5x.
+1200247	x2 ATK and HP to Zeta type ZM.
+1200248	When reach 2 or more Combos with Yellow Core, damage start to increase up to 6x.
+1200249	x2 ATK and RCV to Healer type ZM.
+1200250	When using 3 or more Forces, damage start to increase up to 4x.
+1300239	Magma Explosion
+1300240	Dual Hydro Burster
+1300241	Elemental Change
+1300242	Gamma Ray
+1300243	Critical Battlefield
+1300244	Energy Bubble
+1400239	Change 6 random Cores to Red Cores.
+1400240	Deals damage equal to x10 ATK and converts half of the damage to HP.
+1400241	Sacrify half of current HP to enhance ATK by x1.5.
+1400242	2x ATK to Balance Type ZMs for 1 turn.
+1400243	Instantly recover 25 ZD gauge of Battle Ship.
+1400244	Remove any debuffs from the squad.
+1007000	Core - Gladius
+1007001	Core - Lamina
+1007002	Core - Ululo
+1007003	Core - Arcus
+1007004	Core - Malleus
+1900208	Mega Double Attack
+1900176	Double Attack
+1900209	Red Core Tap
+1900177	Energy Charge
+1900210	Cancler
+1900178	Lockdown
+1900211	Double Pulse Shot
+1900179	Support
+1900212	Lockdown
+1900180	Red EMP
+3003200	Elemental Armor
+1900181	Blue EMP
+3003201	Limited Edition Elemental Armor ZMs Guaranteed!
+1900182	Green EMP
+1900183	Yellow EMP
+1900184	Black EMP
+1900185	Double Shot
+1900186	Double Slash
+1900187	Last Impact
+1900188	Neutral Field
+1900189	Mega Double Attack
+1900190	Lockdown
+1900191	Repair Core Tap
+1900192	Flash Bomb
+1900193	Rapid Fire
+1900194	Repair
+1900195	Double Attack
+1900196	Energy Charge
+1900197	Neutral Field
+1900198	Support
+1900199	Repair Core Tap
+1900200	Double Slash
+1900201	Energy Charge
+1900202	Rearrange
+1900203	Lockdown
+1900204	Neutral Field
+1900205	Black Screen
+1900206	Four Barrel
+1900207	Cancler
+40000	0
+40001	0
+40002	0
+40003	0
+40004	0
+40005	0
+40006	0
+40007	0
+40008	0
+40009	0
+40010	0
+40011	0
+40012	0
+40013	0
+40014	0
+40015	0
+40016	0
+40017	0
+40018	0
+40019	0
+40020	0
+40021	0
+40022	0
+40023	0
+40024	0
+40025	0
+40026	0
+40027	0
+40028	0
+40029	0
+40030	0
+40031	0
+40032	0
+40033	0
+40034	0
+40035	0
+40036	0
+40037	0
+40038	0
+40039	0
+40040	0
+40041	0
+40042	0
+40043	0
+40044	0
+40045	0
+40046	0
+40047	0
+40048	0
+40049	0
+40050	0
+40051	0
+40052	0
+40053	0
+40054	0
+40055	0
+40056	0
+40057	0
+40058	0
+40059	0
+40060	0
+40061	0
+40062	0
+40063	0
+40064	0
+40065	0
+40066	0
+40067	0
+40068	0
+40069	0
+40070	0
+40071	0
+40072	0
+1610060	0
+1620060	0
+1630060	0
+1100251	Death Line
+1100252	Sapphire Bless
+1100253	Blade Web
+1100254	Revolver Shots
+1100255	Chaose Weapon
+1300245	Nuclear Fusion
+1300246	Aqua Eruption
+1300247	Melt Armor
+1300248	Gravitational collapsel
+1300249	Core Conversion
+1200251	When lining 4 or more Cores, damage start to increase up to 5.5x.
+1200252	x3.5 ATK and x1.5 RCV to Blue Force and Offence type ZM.
+1200253	x3.5 ATK and x1.5 HP to Green Force and Pysical type ZM.
+1200254	When reach 5 Combos, damage start to increase up to 4.5x.
+1200255	x5 to ATK when using 4 or more Forces.
+1400245	Change Blue and Green Cores to Red Cores.
+1400246	2x ATK to ofence Type ZMs for 1 turn.
+1400247	Massively reduce enemy's ATK for 1 turn
+1400248	Decrease 25% of enemy's current HP.
+1400249	Change the Core's location for 6 secs.
+1116	Avail
+100000	Login Bonuses of {0} Energy has been sent.\nTouch [OK] to receive your bonuses.
+1000575	Nyogtha
+1000576	Eternal Nyogtha
+1000577	Inpesca
+1000578	Eternal Inpesca
+1000579	Byatis
+1000580	Eternal Byatis
+1000581	Dagon
+1000582	Eternal Dagon
+1000583	Leniqua
+1000584	Eternal Leniqua
+1100256	Satellite Shield
+1100257	Rising Spear
+1100258	Neutron Explosion
+1100259	Electronic Storm
+1100260	Dual Wield
+1300250	Critical Strike
+1300251	Perfect Amor
+1300252	Acid Bullet
+1300253	Spectrum Blast
+1300254	Shadow Claw
+1200256	x3.5 ATK and x1.5 HP to Blue Force and Offence type ZM.
+1200257	When reach 8 Combos, damage start to increase up to 5.5x.
+1200258	When line 2 Cores, ATK starts to increase up to x4.5.
+1200259	x4.5 to ATK when combo counts are even, x3 to ATK when odd.
+1200260	x2.5 HP and RCV to Black Force ZM.
+1400250	Greatly delay enemy's ATK rate.
+1400251	Massively decrease damage taken from Enemy ZM.
+1400252	Corrupts all enemy ZMs.
+1400253	Change all selected vertical line to Yellow Core.
+1400254	Change 5 random Cores to Joker Cores.
+1000585	Prana
+1000586	Empress Prana
+1000587	Wibbel
+1000588	Empress Wibbel
+1000589	Yenicheri
+1000590	Empress Yenicheri
+1000591	Canaria
+1000592	Empress Canaria
+1000593	Scheherazade
+1000594	Empress Scheherazade
+1100261	Spitfire Phantom
+1100262	Misty Veil
+1100263	Giant Arms
+1100264	Optical Support Unit
+1100265	Cosmic Horizon
+1300255	Omega Flare
+1300256	Blue Universe
+1300257	Full Throttle
+1300258	Luminous Rush
+1300259	Dark Matter
+1200261	When attack with Red or Yellow or Black Cores, ATK starts to increase up to x5.
+1200262	When reach 2 or more Combos with Blue Core, damage start to increase up to 6.5x.
+1200263	x3 ATK and x2 HP to Green Force and Physical type ZMs.
+1200264	x3.5 ATK and x1.5 HP to Yellow Force and Zeta Drive type ZMs.
+1200265	When lining 4 or more Cores, damage start to increase up to 5x.
+1400255	Sacrify 30% of current HP to enhance ATK by x1.5.
+1400256	Change Yellow, Black and Heal Cores to Blue Cores.
+1400257	Reduce all ZM's skill turn count by 3.
+1400258	All attacks become mass-target for 2 turns.
+1400259	Change 3 selected Cores to Black Cores.
+1900213	Lockdown
+1900214	Support
+1900215	Core Malfunction
+1900216	Double Attack
+1900217	Original Weapon
+1900218	Core Tapping - Red
+1900219	Core Tapping - Blue
+1900220	Core Tapping - Green
+1900221	Core Tapping - Yellow
+1900222	Core Tapping - Black
+1900223	Core Tapping - Blaze
+1900224	Core Tapping - Cyclone
+1900225	Core Tapping - Dryad
+1900226	Core Tapping - Lightning
+1900227	Core Tapping - Curse
+1900228	Core Tapping - Trinity
+1900229	Core Tapping - Trinity
+1900230	Core Tapping - World
+1900231	Satellite Shield
+1900232	Critical Strike
+1900233	Sapphire Bless
+1900234	Aqua Eruption
+1900235	Snake Venom
+1900236	Poison Vortex
+1900237	Alpha Repair Droid
+1900238	Complete Repair
+1900239	Gambling
+1900240	Gambling
+1900241	Death Roulette
+1900242	Double Attack
+1900243	Triple Shot
+1900244	Delay Time
+1900245	Total Core Shift - Heal
+1900246	Repair Core Tap
+1900247	Force Start
+2500140	Time Attack
+2500141	50 Rank Limit
+2500142	100 Rank Limit
+2500143	Unlimited
+2500150	Time Attack
+2500151	50 Rank Limit
+2500152	100 Rank Limit
+2500153	Unlimited
+2500160	Time Attack
+2500161	50 Rank Limit
+2500162	100 Rank Limit
+2500163	Unlimited
+2500170	Time Attack
+2500171	50 Rank Limit
+2500172	100 Rank Limit
+2500173	Unlimited
+2500180	Time Attack
+2500181	50 Rank Limit
+2500182	100 Rank Limit
+2500183	Unlimited

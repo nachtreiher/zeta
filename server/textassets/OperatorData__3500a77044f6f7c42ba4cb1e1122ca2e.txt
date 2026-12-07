@@ -1,0 +1,6 @@
+인덱스	계급	나이	엠블렘	가격	비전투스킬	전투스킬	아틀라스	스프라이트1	InGame아틀라스	INGAME	로비아틀라스	로비	선택아틀라스	선택
+1	1	15	3	0	1	0	Pilot_Atlas01	Operator_Full_01	Pilot_Battle01	cutin_01	Operator_Portrait_Win	operator_portrait_win_01	Operator_Portrait	oper_choice01
+2	2	17	1	26	2	5	Pilot_Atlas01	Operator_Full_02	Pilot_Battle01	cutin_02	Operator_Portrait_Win	operator_portrait_win_02	Operator_Portrait	oper_choice02
+3	3	16	2	26	4	3	Pilot_Atlas01	Operator_Full_03	Pilot_Battle01	cutin_03	Operator_Portrait_Win	operator_portrait_win_03	Operator_Portrait	oper_choice03
+4	4	18	2	26	6	7	Pilot_Atlas02	Operator_Full_04	Pilot_Battle01	cutin_04	Operator_Portrait_Win	operator_portrait_win_04	Operator_Portrait	oper_choice04
+5	4	17	3	26	8	9	Pilot_Atlas02	Operator_Full_05	Pilot_Battle01	cutin_05	Operator_Portrait_Win	operator_portrait_win_05	Operator_Portrait	oper_choice05

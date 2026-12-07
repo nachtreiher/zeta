@@ -1,0 +1,16 @@
+# Local reverse-engineering material (not published)
+research/
+
+# Runtime data and logs
+server/data/
+runs/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+
+# Agent instruction files
+CLAUDE.md
+AGENTS.md
+EXTRA.md

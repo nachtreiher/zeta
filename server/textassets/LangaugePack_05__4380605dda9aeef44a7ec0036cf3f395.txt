@@ -1,0 +1,4343 @@
+ 	FRA
+1	NOUVELLES
+10	Bonus de connexion !
+11	 \n{0}e jour de connexion consécutif !\n\nJour de connexion {1} !\n\n{2} Or acquis !\n{3} Points d'aide acquis !\n*Votre bonus a déjà été activé.
+51	Récupérer de l'énergie
+52	Vous pouvez récupérer toute votre énergie en dépensant 1 gemme.
+53	Réc.
+54	Retour
+55	Votre énergie est pleine. Impossible de récupérer de l'énergie.
+56	 \nÉnergie rétablie.
+61	Augmenter la capacité
+62	Vous pouvez augmenter la capacité de votre hangar de 5 en dépensant une gemme.
+63	Maximum actuel : {0}
+64	Ajouter
+65	Retour
+66	Vous avez atteint la capacité maximum du hangar.
+67	 \nLa capacité a été augmentée.
+71	Agrandir la liste d'amis
+72	Vous pouvez augmenter la taille maximum de votre liste d'amis en dépensant une gemme.
+73	Maximum actuel : {0}
+74	Ajouter
+75	Retour
+76	Vous avez atteint le nombre d'amis maximum pour la liste d'amis.
+77	 \nLa taille de la liste d'amis a été augmentée.
+81	Gemmes insuffisantes.\nVoulez-vous en acheter ?
+82	Oui
+83	Non
+111	Capsule d'aide
+112	Utiliser vos points d'aide pour jouer cette capsule !\nJouez pour gagner des ZM RARES !
+113	1 partie : 200 points d'aide
+114	Points d'aide actuels : {0}
+115	Points d'aide insuffisants.
+116	Démarrer
+117	{0} Capsules
+121	Capsule rare
+122	Rareté ZM 4★ ou + garanti !
+123	1 partie : 5 gemmes !
+124	Nbre de gemmes possédées : {0}
+125	Nombre de gemmes insuffisant.
+126	Acheter
+127	{0} Poss. achat de capsules rares.
+128	Démarrer
+161	Votre ID
+162	Recherchez des amis à l'aide de leur ID !
+163	Chercher
+164	Écrire un message
+165	[777777]Texte (max 256 caractères)[FFFFFF]
+166	Annuler
+167	Terminé
+168	Envoyer
+171	Nouvelles
+172	Mission guérilla ☆({0})\nApparition de Metal Zeta
+181	Installation des données
+182	Qu'est-ce que l'installation des données ?
+183	Veuillez n'utiliser cette option que si le chargement de l'application est trop lent.
+189	Normal
+190	Rapide
+191	Option
+192	Musique
+193	Effets
+194	Force
+195	Capacités
+196	Langue
+197	V.comb.
+199	MENU
+200	[0ff370]ENE : {0}      [FFFFFF]Combat : {1}
+202	Capacité de chef : [45ff63]{0}\n[ffffff]{1}
+203	Capacité du coéquipier : [45ff63]{0}\n[ffffff]{1}
+204	[FF0000]Les capacités des chefs qui ne font pas partie de vos amis ne s'activeront pas.
+205	Entrer
+206	Options
+207	Mes objets
+208	Quitter
+209	Retour
+210	Or acquis
+211	EXP obtenue
+212	vers le prochain rang : {0:#,#}
+213	ZM obtenu(s)
+214	Le coût maximal a augmenté de {0}.\nIl est à présent de {1} !
+215	Le nombre maximal d'amis a augmenté de {0}.\nIl est à présent de {1} !
+216	L'endurance maximale a augmenté de {0}.\nElle est à présent de {1} !
+217	 \nL'énergie est complètement rétablie !
+218	PASSAGE AU RANG SUPÉRIEUR!
+219	1er bonus d'exploration !\n\nVous recevez [00FF00]1[FFFFFF] gemme !
+220	 
+222	Req. Rang :\nCoûts :\nHP :\nATK :\nREC :
+223	HP :\nATK :\nREC :\nDEF :\nCoûts :
+224	Nv. {0}\nCoûts : {1}
+228	Capacité B.S. : {0}
+229	Capacité 1 : {0}
+230	Capacité 2 : {0}
+231	Capacité 3 : {0}
+232	Nv.1
+233	Tour :
+234	Chef
+235	Sous
+236	Coût total :
+237	RCP :
+238	ATQ :
+239	Total des PV :
+240	Capacité de chef : [45ff63]{0}[ffffff]
+241	Paramètre
+242	PV :
+243	ATQ :
+244	RCP :
+245	Coût :
+246	Nv. max :
+247	Nv. suivant Dans :
+248	Capacité : [67a6ff]{0}[ffffff]
+249	Nv. {0}
+250	Tour : {0}
+254	Sélectionner
+255	Consulter les informations
+256	Annuler
+257	Nv. :\nNv.cap. :\nPV :\nATQ :\nRCP :
+258	Supprimer
+259	EXP actuelle :
+260	Jusqu'au nv. suivant :
+261	{0}
+262	Retour
+263	ZM de base
+264	Rang : {0}
+265	EXP actuelle : {0}
+266	Prochain rang dans : {0}
+267	[48ec55]{0:00}:{1:00} rem.[ffffff]
+269	EXP actuelle :\njusqu'au prochain nv. :\n\n\nOr nécessaire :
+270	{0}\n\n{1}\n\n{2}
+271	Niveau maximum\natteint
+272	Matériel
+273	EXP gagnée :
+274	Ajouter beaucoup
+275	Lancer fusion
+276	ZM de base
+282	Matériel Évo
+283	Pces néc. :
+284	Résultat
+285	Nv. :
+286	Nv.cap. :
+287	PV :
+288	ATQ :
+289	RCP :
+290	Évoluer
+291	Ajouter aux favoris
+292	Mon ID
+293	Retirer des favoris
+294	Aucun
+300	Saisir le pseudo
+301	Choisissez votre pseudo.
+302	Continuer avec le ZM sélectionné ?
+400	LUN
+401	MAR
+402	MER
+403	JEU
+404	VEN
+405	SAM
+406	DIM
+501	Changer de pseudo
+502	Veuillez saisir un nouveau pseudo.
+503	Confirmer le pseudo : "{0}". Voulez-vous en changer ?
+511	Copyright
+512	 \nNKOONSTAR Co.,Ltd.\nTous droits réservés.\n
+523	Saisir Ch.
+524	Déplacer Ch.
+525	{0} Ch.
+526	Connexion au serveur de chat...
+527	Attendez {0} secondes
+528	Connexion au canal [ff0000]{0}[ffffff].
+529	Échec de la connexion au canal.
+530	[ffa500]Système[ffffff]
+531	Les données d'une exploration précédente sont disponibles.\n\nVous pouvez continuer l'exploration à partir du point précédent ou préparer une nouvelle exploration.
+532	Cont.
+533	Principal
+534	{0} a obtenu {1}★ {2} de la capsule rare.
+601	Montée du (des) coût(s) de {0}
+602	Réduire {1} tours après {0} tours
+603	En votre possession :
+604	{0}\n\nÀ nouveau disponible après {1} tours.\n\nÊtes-vous sûr de vouloir utiliser cette capacité ?
+605	[45ff63]Changer[ffffff]\n[45ff63]l'ordre[ffffff]
+606	[ffa500]Réinitialiser[ffffff]
+607	[FFA500]Utilisé[FFFFFF]
+608	Sélectionner la langue
+609	Français
+610	Fav.
+611	Acq.
+612	Force
+613	ATQ
+614	PV
+615	RCP
+616	+
+617	Type
+700	Êtes-vous sûr de vouloir jouer à LineZeta en français ?
+701	Êtes-vous sûr de vouloir changer les paramètres de langue ?
+702	Énergie insuffisante
+703	Utiliser 1 gemme\npour récupérer de l'énergie ?
+704	Utiliser
+705	Retour
+706	Capacité maximale atteinte
+707	[dc143c]{0}[ffffff] Le nombre de ZM dépasse la capacité maximale.
+708	Videz votre cargo pour passer à l'exploration
+709	 \nAgrandissez, fusionnez ou vendez vos ZM pour faire de la place dans votre cargo.
+710	Agrandir
+711	Fusion
+712	Vte ZM
+713	Conditions d'utilisation et politique de confidentialité de LineZeta
+714	Conditions d'utilisation et politique de confidentialité
+715	Vous devez accepter toutes les conditions d'utilisation et la politique de confidentialité pour jouer à LineZeta.
+716	Lisez les conditions d'utilisation et la politique de confidentialité\npuis cliquez sur le bouton « Accepter »
+717	Pour utiliser le service de LINEZETA.
+718	Politique de confidentialité
+719	Accepter
+722	Avez-vous lu les conditions d'utilisation et la politique de confidentialité ?
+723	Oui
+724	Non
+725	Ajouter
+726	Points d'aide obtenus [ffbf30]{0}[ffffff]
+727	Explorateur qui vous a aidé
+728	Voulez-vous envoyer une demande d'amitié ?
+729	[FDC62D]Explorateur[FFFFFF]
+730	[9FDCFB]Ami[FFFFFF]
+731	Ami qui vous a aidé
+732	Votre énergie maximale est trop basse.
+733	Videz votre cargo pour utiliser la machine à capsules rares.
+734	Voulez-vous passer les missions de tutoriel ?\n\nSi vous passez les mission de tutoriel, vous passerez à l'utilisation de la machine à capsules rares.
+735	Passer
+736	Démarrer
+737	{0} points
+738	Votre connexion est instable.\nVeuillez réessayer.
+739	Force : {0}   ATQ : {1}\nRéserves de ZD\n
+740	{0}/{1}
+741	 \n\n{0}\n\n[ff0000]{1} Coûts ZD[ffffff]\n\n
+742	 \n\n{0}\n\n{1}\n\n
+743	[00ff00]Prêt[ffffff]
+744	[9FDCFB]10 points[ffffff]
+745	[FDC62D]5 points[ffffff]
+746	{0}\n\n[ff0000]{1} Consommation ZD[ffffff]
+747	Laissez votre ID à la critique de partie\net rassemblez plus d'amis.
+748	ZD :
+800	Transfert des données du jeu
+801	Saisir ID
+802	Veuillez saisir l'ID des données de jeu que vous voulez transférer.
+803	Mot de passe de certification
+804	Veuillez certifier votre ID avec le mot de passe des données de jeu que vous voulez transférer.
+805	Certifier
+806	Transférer les données du jeu
+807	Commencer à transférer les données du jeu.
+808	Veuillez achever la certification de votre ID en saisissant le mot de passe.
+809	 \nVous pouvez autoriser le transfert de données de jeu à transférer des données de jeu sur d'autres appareils.\n\nVoulez-vous l'autoriser ?
+810	Activer
+811	Désactiver
+812	Enregistrement du paramètre
+813	Enregistrement du paramètre terminé.
+814	Erreur de saisie d'ID
+815	Veuillez vérifier votre ID et le saisir à nouveau.
+816	Erreur de saisie de mot de passe
+817	Votre ID et votre mot de passe ne correspondent pas. Veuillez vérifier votre mot de passe et le saisir à nouveau.
+818	Erreur de certification
+819	Vous n'avez pas réussi à certifier votre ID et mot de passe plus de 3 fois. Veuillez contacter le support technique LINEZETA sur le site web de LINEZETA ou réessayer après avoir vérifié votre ID et votre mot de passe.
+820	 \nVous pouvez autoriser le transfert de données de jeu à transférer des données de jeu sur d'autres appareils.\n\nVoulez-vous annuler l'autorisation ?
+821	Changement du paramètre de transfert des données de jeu effectué avec succès.\n\nVous pouvez utiliser votre ID et votre mot e passe pour utiliser la fonction de transfert de données de jeu et votre mot de passe actuel sera modifié dès le transfert de vos données de jeu sur un autre appareil. Veuillez conserver l'ID et le mot de passe ci-dessous dans un endroit sûr
+822	Option de transfert des données de jeu désactivée avec succès.
+823	Échec de la modification du paramètre de transfert des données de jeu.
+824	Accès autorisé
+825	Confirmation terminée.
+826	Accès refusé
+827	Veuillez vérifier votre ID et votre mot de passe.
+828	Transfert des données du jeu désactivé
+829	L'option de transfert des données de jeu est désactivée.
+1000	Rouge
+1001	Bleu
+1002	Vert
+1003	Jaune
+1004	Noir
+1005	Soin
+1006	Vide
+1007	Type offensif
+1008	Type physique
+1009	Type équilibré
+1010	Type soigneur
+1011	Type abysses
+1012	 
+1013	Type Zeta Drive
+1014	Type Zeta
+1015	Matériel d'amélioration
+1016	Évo. Matériel
+1100	{0} minutes restantes
+1101	{0} heures restantes
+1102	{0} jours restants
+1103	[00ff34]1/2 énergie[ffffff]
+1104	[00bfff]2x objets[ffffff]
+1105	[fffb00]2x or[ffffff]
+1106	Votre demande est en cours de traitement.
+1107	Chargement
+1108	Demande  d'amitié
+1109	ID : {0}
+1110	Amis : {0}/{1}
+1111	Voulez-vous envoyer une demande d'amitié ?
+1112	[00bfff]{0}x objets[ffffff]
+1113	[fffb00]{0}x or[ffffff]
+1114	[00bfff]{0}x +capsule[ffffff]
+1115	[ffff00]{0}x amélioration de capacité[ffffff]
+1201	Une nouvelle version est disponible
+1202	Veuillez mettre à jour l'application pour jouer à LINEZETA.
+1203	Mise à jour
+1204	Téléchargement de la nouvelle version du pack de langue.
+2000	Force : {0}   ATQ : {1}\nCapacité\n
+2001	Aucun
+2002	[67a6ff]{0}[ffffff]\n[FF1313]{1} Tour(s) restant(s)[FFFFFF]
+2003	Insf. Coût : {0}
+2004	Rang de capit. req. : {0}
+2005	Req. Rang : {0}
+2006	Problème de connexion
+2007	Connexion au serveur impossible.\nTentez de vous reconnecter \nquand votre connexion sera meilleure.
+2008	Réessayer
+2009	Connexion au serveur.
+2010	Modifier l'escouade
+2011	Coûts insuffisants
+2012	Veuillez modifier votre escouade ou choisir un vaisseau de combat de rang inférieur pour commencer l'exploration.
+2013	Dépassement de {0} coût(s)
+2014	Sélectionner un capitaine
+2015	Rang inférieur du capitaine
+2016	Il vous faut un capitaine de rang supérieur pour utiliser ce vaisseau de combat.\nVeuillez sélectionner un vaisseau de combat de classe inférieure ou un capitaine de rang supérieur.
+2017	Req. Rang : {0}, rang actuel : {1}
+2100	Interrompre l'exploration
+2101	Tout l'or, toutes les capsules et toute l'expérience accumulés pendant cette mission seront perdus.\n\nÊtes-vous sûr de vouloir interrompre l'exploration ?
+2102	Mes objets
+2103	EXP acquise\n\nOr acquis
+2104	Envoyer une demande d'amitié à l'utilisateur {0:0,0} ?
+2105	★ Avertissement ★\n\nNe supprimez pas cette application.\nLa suppression de cette application supprime aussi ses données.\nLa suppression des données de l'application de l'application entraîne aussi sa réinitialisation !\n\nLINEZETA est une application gratuite mais certains éléments peuvent être achetés dans l'application. Soyez au courant des achats effectués par d'autres.
+2106	 \nLa demande d'amitié a été envoyée à l'utilisateur {0:0,0}.
+2107	 \nCe nom d'utilisateur n'est pas attribué.
+2108	 \nÉchec de l'envoi d'une demande d'amitié dû à une erreur inconnue.
+2109	 \n\nL'utilisateur fait déjà partie de votre liste d'amis.
+2110	Supprimer l'ID
+2111	Suppression de votre ID actuel. Vous devrez créer un nouvel ID et un nouveau pseudo au redémarrage de l'application.\n\nVoulez-vous tout de même supprimer votre ID ?
+2112	Voulez-vous vraiment supprimer votre ID actuel ? Il est impossible de récupérer vos données actuelles une fois votre ID actuel supprimé.
+2113	Vous ne pouvez pas vous ajouter vous-même en tant qu'ami.
+2114	Quitter le jeu
+2115	Voulez-vous vraiment quitter LINEZETA ?
+2117	Retour à l'écran titre
+2118	Voulez-vous retourner à l'écran titre ?
+2119	Laisser un commentaire
+2120	Voulez-vous évaluer LINEZETA ?
+3000	Mot de passe
+3001	Votre mot de passe
+3002	Votre mot de passe prouve que vous êtes le propriétaire des données de jeu sur cet appareil. Si vous perdez vos données, le centre de support technique peut exiger que vous donniez votre mot de passe.
+3003	※Ceci est votre mot de passe unique※\nNe partagez JAMAIS ce mot de passe avec qui que ce soit.
+3004	Affichage
+3005	Copie
+3006	Nous contacter
+3007	Échec de l'envoi de demande d'amitié parce que votre liste d'amis est pleine.
+3008	Vous ne pouvez accepter de demande d'amitié parce que votre liste d'amis est pleine.
+3009	Le nv. du ZM de base est bas pour la fusion Evo. Veuillez faire monter votre ZM au niveau maximum.
+3010	Le ZM matériel est manquant. Veuillez vérifier si l'un de vos ZM matériels est dans votre liste de favoris ou dans votre escouade.
+3011	Or insuffisant. Vous n'avez pas assez d'or pour l'Evo. Fusion.
+9000	Sélectionner un serveur
+9001	Magellan
+9002	Seyfert
+9100	Voulez-vous jouer à LINEZETA sur ce serveur ?
+9101	[FF0000]※Remarque : Vous ne pourrez plus changer de serveur après en avoir choisi un.※[FFFFFF]
+9200	http://linezeta.wordpress.com/
+9201	https://www.facebook.com/LINEZETA
+9202	http://linezeta.wordpress.com/
+9203	 
+9204	 
+9205	https://www.facebook.com/LINEZETA
+9500	Installation de nouvelles mises à jour.
+9501	Connexion au serveur.
+9502	Entreposage des ZM dans le hangar
+9503	Prêt pour l'exploration. Préparez-vous au lancement.
+9504	Merci pour votre commentaire.\nVeuillez continuer à suivre LINEZETA de près, nous ferons de notre mieux pour vous assurer une meilleure expérience de jeu.\n2 gemmes ont été ajoutées à votre compte en récompense pour votre participation à notre événement.\nAppuyez sur [OK] ou le bouton [Delete] pour recevoir votre récompense.\n
+9505	 \n2 gemmes ont été ajoutées à votre compte.\n
+9506	Le coupon a expiré.
+9607	Le coupon a été utilisé.
+9508	Coupon invalide. Veuillez revérifier votre coupon.
+9509	Le produit a bien été ajouté à votre compte.
+9995	Maintenance du serveur
+9996	Le serveur est en cours de maintenance\n\n\nDate et heure de début de maintenance : {0}/{1}/{2} {3} : {4}\nDate et heure de fin : {5}.{6}.{7} {8} : {9}\n\n\n※Vous ne pouvez pas jouer à LINEZETA pendant la maintenance du serveur.
+9997	Connexion au serveur d'identification
+9998	Connexion au serveur d'identification impossible.\nVeuillez réessayer quand votre connexion sera meilleure.\n\n\n※Si le problème de connexion persiste, veuillez lire la Notice sur notre page web.
+9999	Site web
+10001	Possédé
+11001	Conditions d'utilisation
+11002	Accepter toutes les conditions d'utilisation.
+11003	Connexion via Kakao
+11004	Connexion en tant qu'invité
+21001	Nouvelles
+50001	Oui
+50002	Non
+50003	OK
+50004	Annuler
+50005	Événement de connexion
+90000	Continuer ?
+90001	Utiliser 1 gemme pour continuer ?
+90002	 \nVous avez {0} gemme(s).
+90010	Voulez-vous vraiment abandonner ?
+90011	Si vous interrompez la mission, tout\nl'or, les capsules et l'EXP récoltés\nlors de cette mission seront perdus.
+90012	Oui
+90013	Non
+90014	Êtes-vous sûr de vouloir abandonner ?
+90015	Continuer ?
+90016	Vous n'avez pas assez de gemmes.\nVoulez-vous en acheter maintenant ?
+99981	Un bonus de connexion de {0} d'or a été ajouté à votre compte.
+99982	Un bonus de connexion de {0} points d'aide a été ajouté à votre compte.
+99983	Un bonus de connexion de {0} gemmes a été ajouté à votre compte.
+99985	Bonus de connexion de nv. {1} {0} ZM a été ajouté à votre compte.
+99991	Un bonus de connexion de {0} or a été envoyé.\nAppuyer sur [OK] pour recevoir le bonus.
+99992	Un bonus de connexion de {0} points d'aide a été envoyé.\nAppuyer sur [OK] pour recevoir le bonus.
+99993	Un bonus de connexion de {0} gemmes a été envoyé.\nAppuyer sur [OK] pour recevoir le bonus.
+99995	Bonus de connexion de nv. {1} Un bonus de connexion de {0} ZM a été envoyé.\nAppuyer sur [OK] pour recevoir le bonus.
+100001	Mission
+110001	Capacité de chef :
+110002	Capacité de chef du coéquipier :
+200001	ZM
+210001	Ponton du vaisseau
+210002	Modifier l'escouade
+210003	Fusion d'amélioration
+210004	Évo. Fusion
+210005	Vendre des ZM
+210006	Hangar
+211001	Modifier l'escouade
+211002	Sélectionner un ZM
+211101	Nv.
+211102	Coût :
+211103	Max
+212001	Sélectionner le ZM de base
+212002	Fusion d'amélioration
+212003	Sélectionner le ZM matériel
+213001	Sélectionner l'Évo. ZM
+213002	Évoluer
+214001	Vendre des ZM
+214002	Vous allez vendre ces ZM.
+214003	Le prix de vente est de {0} or.
+214004	Êtes-vous sûr de vouloir continuer ?
+214005	[FF0000]***ATTENTION***[FFFFFF]
+214006	Des ZM d'une rareté de 3★
+214007	ou plus sont inclus.
+214008	Êtes-vous sûr ?
+220001	Or nécessaire :
+220002	EXP gagnée :
+220003	Prix de vente total :
+220004	Nb. sélectionné :
+220005	En votre possession :
+300001	Magasin
+310001	[00FF00]Magasin de gemmes[FFFFFF]
+310004	Récupérer de l'énergie
+310005	Augmenter la capacité
+310006	Agrandir la liste d'amis
+310010	Saisir le coupon
+311001	$
+311002	Gemmes {0}
+400001	Capsule
+410001	Capsule d'aide
+410002	Capsule rare
+500001	Ami
+510002	Liste d'amis
+510003	Rechercher un ID
+510004	Message / Invitation d'amitié
+510005	Envoyer un message
+511001	Nv.
+511002	Rang :
+511003	Dernière connexion :
+511004	il y a {0} minutes
+511005	il y a {0} heure(s)
+511006	il y a {0} jour(s)
+511007	Dernière connexion
+511008	Dernière connexion il y a {0} minutes
+511009	Dernière connexion il y a {0} heures
+511010	Dernière connexion il y a {0} jours
+511011	Le message a été envoyé.
+513001	Vous n'avez aucun message.
+513101	Ajouter un ami
+513102	[00FF00]Acceptez[FFFFFF]-vous cette demande d'amitié ?
+513103	[FFD700]AMI[FFFFFF]
+513104	[00FF00]ACCEPTER[FFFFFF]
+513105	[B22222]REFUSER[FFFFFF]
+513106	Recevoir
+513107	[B22222]Refuser[FFFFFF] cette demande d'amitié ?
+513108	Demande d'amitié
+513109	Accepter
+513110	Refuser
+513111	Rang :
+514001	À : {0}
+514002	Supprimer
+514003	OK
+514004	De : {0}
+600001	ETC
+610001	Nouvelles
+610002	Nouvelles récentes
+610003	Manuel ZM
+610004	Transfert des données du jeu
+610006	Retour à l'écran titre
+610007	Option
+610008	Aide
+610009	Support
+610010	Changer de pseudo
+610011	Supprimer l'ID
+610012	Copyright
+612001	Infos événements/mises à jour
+612002	Blog
+612003	 
+612004	 
+612005	Facebook
+618001	Règles de base
+618002	Conseils de jeu
+618003	Informations utiles
+618101	Comment aligner des Noyaux\nAligner 1 Noyaux de la même couleur ou plus à la verticale, l'horizontale ou en diagonale !
+618102	Forces\nIl existe 5 forces différentes. Rouge, bleu et vert sont comme pierre, papier et ciseaux ; jaune et noir sont vulnérables l'un contre l'autre.
+618103	Régénération des PV\nRégénérer les PV en alignant des Noyaux de soin !
+618104	Compteur de tours\nUn tour passe chaque fois que vous alignez un Noyau !
+618105	Attaque ennemie\nLes ZM ennemis vous attaqueront après qu'un certain nombre de tours soit passé.
+618106	Escouade\nSélectionnez vos ZM favoris et formez une escouade du tonnerre ! Votre escouade peut compter jusqu'à 5 ZM.
+618201	Modifier l'escouade\nSi vous avez des difficultés pour réussir une mission, il est peut-être temps de modifier votre escouade !
+618202	Fusion d'amélioration\nVos ZM montent-ils de niveau ?\n\nFusionnez vos ZM pour les rendre plus forts !
+618203	Combos\nUtilisez-vous les combos ?\n\nEssayez d'aligner autant de Noyaux que possible pour profiter des bénéfices des combos !
+618204	Attaque de masse\nQuand vous faites face à de nombreux ennemis, alignez 5 Noyaux ou plus pour lancer une attaque de masse !
+618205	Capacités\nQuand l'icône d'un ZM allié se met à clignoter, c'est le moment de'utiliser sa capacité !\n\nCes capacités peuvent être utiles !
+618206	Capacité de chef\nLes ZM qui ont des capacités de chef les utiliseront quand vous les sélectionnez comme chef !
+618207	Puissance d'attaque\nPlus vous alignez de Noyaux à la fois, plus puissante sera votre attaque !
+618208	Puissance défensive\nLes attaques sont moins efficaces quand la DEF d'un ennemi est élevée.\n\nSi tel est le cas, utilisez la capacité « Perforation de bouclier » pour rendre vos ennemis plus vulnérables !
+618301	Viser\nTouchez un ennemi pour concentrer les attaques sur lui ! Touchez-le à nouveau pour annuler les attaques concentrées !
+618302	Limite de temps\nVous disposez d'un temps limité pour aligner les Noyaux.\nUne jauge de temps en base de l'écran indique le temps qu'il reste !
+618303	Coéquipier\nJouez tous les jours pour augmenter vos chances d'être sélectionné comme coéquipier par un autre joueur !
+618304	Connexions successives\nConnectez-vous plusieurs jours de suite pour recevoir un bonus spécial !
+618305	Passage au rang supérieur\nLorsque vous montez dans les rangs, votre endurance maximum, le coût maximum de votre équipe ou votre nombre d'amis maximum augmentent !
+618306	Points d'aide\nLes points d'aide sont offerts une fois par jour. Revenez demain pour recevoir plus de points d'aide !
+618307	Bonus de fusion\nEffectuez la fusion d'amélioration avec des ZM de la même force pour obtenir un bonus d'EXP !
+618308	Fusion d'évolution\nCertains ZM peuvent accéder à l'Evo Fusion quand ils atteignent leur niveau maximum.
+618309	Missions Code rouge\nConnectez-vous tous les jours et allez voir les événements Code rouge LineZeta !
+618310	Durée du coéquipier !\nPendant une courte période après la connexion d'un ami, vous pouvez sélectionner son chef et en faire votre coéquipier. Plus votre rang est proche, plus cette période sera longue !
+618311	Section Coéquipiers\nChoisissez vos coéquipiers avec soin ! Quand vois avez utilisé un ZM coéquipier, vous ne pouvez plus l'utiliser jusqu'à ce que son propriétaire se déconnecte et se reconnecte ensuite !
+618312	Ne pas supprimer appli. !\nLa suppression de cette application en supprime aussi toutes les données. La suppression des données de l'application provoque aussi sa réinitialisation !
+618313	ZM favoris\nSélectionner « Ajouter aux favoris » dans le menu « Hangar » pour ajouter des ZM à vos favoris !
+618314	Mission d'opération\nLes missions d'opération sont débloquées en accomplissant les missions d'épisode correspondantes.
+618315	Mission avec conditions\nLes missions avec conditions apparaissent quand vous accomplissez les missions d'opération correspondantes. Formez une équipe de ZM qui correspond aux conditions de la mission et tentez votre chance !
+618316	Capacité de formation\nCertains Zeta Mobile possèdent leur propre Capacité de formation.\nComplétez les Zeta Mobile de formation et formez une escouade puissante.
+618317	Votre ID\nAu cas où vous perdriez vos données, faites une capture d'écran de l'écran de recherche d'ID, où votre ID est affiché !
+700001	Combat
+710001	Mission de Ligue
+710002	Attaque temporelle
+800001	Liste des capitaines
+810001	Sélectionner
+810002	[00FF00]ENGAGER[FFFFFF]
+810003	Information
+810004	Annuler
+810005	[FFA500]Engagé[FFFFFF]
+810006	[00FF00]Sélectionné[FFFFFF]
+811001	Nom :
+811002	Âge :
+811003	Cap.capit:
+811004	Unité :
+811005	Rang :
+811501	Sergent d'équipe
+811502	Sergent 1re classe
+811503	Adjudant
+811504	Sergent Major
+811505	Adjudant-chef
+811506	2nd lieutenant
+811507	1er lieutenant
+811508	Capitaine
+811509	Major
+811510	Lieutenant-Major
+811511	Colonel
+811512	Brigadier général
+811513	Général de division
+811514	Lieutenant-général
+811515	Général
+820001	Voulez-vous vraiment engager ce capitaine ?
+820002	Prix :
+820003	Acheter
+820004	Retirer tous les ZM subalternes\n\nde l'escouade.
+820005	Retirer
+820006	€ 0.89
+820007	€ 4.49
+820008	€ 7.99
+820009	€ 17.99
+820010	€ 33.99
+820011	€ 44.99
+1000000	0
+1000001	Victo
+1000002	Victo Jr.
+1000003	Victor
+1000004	Victor Zeta
+1000005	Plaga
+1000006	Plaga Jr.
+1000007	Plagas
+1000008	Plagas Zeta
+1000009	Halo
+1000010	Halo Jr.
+1000011	Haloro
+1000012	Haloro Zeta
+1000013	Sparky
+1000014	Sparky Jr.
+1000015	Sparkies
+1000016	Sparkies Zeta
+1000017	Predo
+1000018	Predo Jr.
+1000019	Predos
+1000020	Predos Zeta
+1000021	ZX Rouge Jr.
+1000022	ZX Rouge
+1000023	ZX Volcan
+1000024	ZX Bleu Jr.
+1000025	ZX Bleu
+1000026	ZX Aurore
+1000027	ZX Vert Jr.
+1000028	ZX Vert
+1000029	ZX de pierre
+1000030	ZX Blanc Jr.
+1000031	ZX Blanc
+1000032	ZX sacré
+1000033	ZX Noir Jr.
+1000034	ZX Noir
+1000035	ZX Démon
+1000036	Boom MA-I
+1000037	Boom MA-II
+1000038	Sniper MA-I
+1000039	Sniper MA-II
+1000040	Lanceur MA-I
+1000041	Lanceur MA-II
+1000042	Électrique MA-I
+1000043	Électrique MA-II
+1000044	Ombre MA-I
+1000045	Ombre MA-II
+1000046	Rouge MK-I
+1000047	Rouge MK-II
+1000048	Bleu MK-I
+1000049	Bleu MK-II
+1000050	Vert MK-I
+1000051	Vert MK-II
+1000052	Lever de soleil MK-I
+1000053	Lever de soleil MK-II
+1000054	Sombre MK-I
+1000055	Sombre MK-II
+1000056	Rétro rouge
+1000057	Loup rétro rouge
+1000058	Rétro bleu
+1000059	Loup rétro bleu
+1000060	Rétro
+1000061	Loup rétro
+1000062	Schmidt rouge
+1000063	Ours Schmidt rouge
+1000064	Schmidt bleu
+1000065	Ours Schmidt bleu
+1000066	Schmidt vert
+1000067	Ours Schmidt vert
+1000068	Combattant Fenrir
+1000069	Chevalier Fenrir
+1000070	Combattant Ran
+1000071	Chevalier Ran
+1000072	Combattant Nanna
+1000073	Chevalier Nanna
+1000074	Combattant Balder
+1000075	Chevalier Balder
+1000076	Combattant Nott
+1000077	Chevalier Nott
+1000078	Gardien Fenrir
+1000079	Grand gardien Fenrir
+1000080	Gardien Ran
+1000081	Grand gardien Ran
+1000082	Gardien Nanna
+1000083	Grand gardien Nanna
+1000084	Gardien Balder
+1000085	Grand gardien Balder
+1000086	Gardien Nott
+1000087	Grand gardien Nott
+1000088	Kannery
+1000089	Kannery X-I
+1000090	Robin
+1000091	Robin X-I
+1000092	Herbe
+1000093	Herba
+1000094	Solare
+1000095	Luce
+1000096	De Ryn
+1000097	De Luna
+1000098	Soldat de Mars
+1000099	Général de Mars
+1000100	Soldat de Maiquo
+1000101	Général de Maiquo
+1000102	Soldat de Jupiter
+1000103	Général de Jupiter
+1000104	Soldat de Harnus
+1000105	Général de Harnus
+1000106	Gigantes
+1000107	Évo. Gigantes
+1000108	Soldat de Pluton
+1000109	Général de Pluton
+1000110	Crépuscule
+1000111	Évo. Crépuscule
+1000112	Vulcanu
+1000113	Vulcanus
+1000114	Schutoum
+1000115	Gebieter
+1000116	Vint
+1000117	Shtarker Vint
+1000118	Choc
+1000119	Blitz
+1000120	Unter
+1000121	Grund
+1000122	Velum
+1000123	Omega Velum
+1000124	Étoiles-tempêtes
+1000125	Étoiles-tempêtes Omega
+1000126	Ventus
+1000127	Omega Ventus
+1000128	Vénus
+1000129	Omega Vénus
+1000130	Mors
+1000131	Omega Mors
+1000132	Honooh
+1000133	Omikron Honooh
+1000134	Tatsumaki
+1000135	Omikron Tatsumaki
+1000136	Jisin
+1000137	Omikron Jisin
+1000138	Hikari
+1000139	Omikron Hikari
+1000140	Yami
+1000141	Omikron Yami
+1000142	Laxion Légende Zeta
+1000143	Furis Légende Zeta
+1000144	Broyeur Légende Zeta
+1000145	Chevalier Légende Zeta
+1000146	Latune Légende Zeta
+1000147	Bandit rouge
+1000148	Bandit bleu
+1000149	Bandit vert
+1000150	Bandit du soleil levant
+1000151	Bandit sombre
+1000152	Noyau
+1000153	Noyau Zeta
+1000154	Noyau Zeta mystique
+1000155	Anima rouge
+1000156	Anima bleu
+1000157	Anima vert
+1000158	Anima du soleil levant
+1000159	Anima sombre
+1000160	Anima de l'aurore
+1000161	Personnalité rouge
+1000162	Personnalité bleue
+1000163	Personnalité verte
+1000164	Personnalité du soleil levant
+1000165	Personnalité sombre
+1000166	Personnalité rouge II
+1000167	Personnalité bleue II
+1000168	Personnalité verte II
+1000169	Personnalité du soleil levant II
+1000170	Personnalité sombre II
+1000171	Personnalité rouge III
+1000172	Personnalité bleue III
+1000173	Personnalité verte III
+1000174	Personnalité du soleil levant III
+1000175	Personnalité sombre III
+1000176	Force du métal
+1000177	Grande force du métal
+1000178	Super force du métal
+1000179	Force du soleil levant
+1000180	Grande force du soleil levant
+1000181	Super force du soleil levant
+1000182	Boîte rouge
+1000183	Boîte bleue
+1000184	Boîte verte
+1000185	Boîte jaune
+1000186	Boîte sombre
+1000187	Deus
+1000188	Évo. Deus
+1000189	Dea
+1000190	Évo. Dea
+1000191	Rot Roumi
+1000192	Rot Roumister
+1000193	Mag Roumi
+1000194	Mag Roumister
+1000195	Vert Roumi
+1000196	Vert Roumister
+1000197	Shara Roumi
+1000198	Shara Roumister
+1000199	Zeil Roumi
+1000200	Zeil Roumister
+1000201	Aigle Kannery
+1000202	Croiseur Robin
+1000203	Saint Herba
+1000204	Luce Solare
+1000205	Montshine
+1000206	Zepeto Mars
+1000207	Zepeto Mercure
+1000208	Zepeto Jupitar
+1000209	Zepeto Solaire
+1000210	Zepeto Lunatique
+1000211	ZX Volcan Krater
+1000212	ZX Aurore Ze
+1000213	ZX Stone Berg
+1000214	ZX Blitz sacré
+1000215	ZX Démon du Chaos
+1000216	Zeta Patriote original
+1000217	Zeta Runt Original
+1000218	Zeta Zerico Original
+1000219	Zeta Cluster Original
+1000220	Zeta Hellfire Original
+1000221	Siegfried
+1000222	Évo. Siegfried
+1000223	Vipère
+1000224	Évo. Vipère
+1000225	Valkyrie
+1000226	Évo. Valkyrie
+1000227	Graine Zeta
+1000228	Boxeur doré
+1000229	Flamme Mars
+1000230	Kalt Maiquo
+1000231	Eitbeven Jupiter Zeta
+1000232	Glanz Uranus
+1000233	Chaos Pluton Zeta
+1000234	Personnalité mystique
+1000235	Méga KOON
+1000236	Spaher Trix
+1000237	Spaher Trix du Destin
+1000238	Eid Frost
+1000239	Eid Frost du Destin
+1000240	Succor Schild
+1000241	Succor Schild du Destin
+1000242	Mirage gigantesque
+1000243	Mirage gigantesque du Destin
+1000244	Vice Stil
+1000245	Vice Stil du Destin
+1000246	Double Anima rouge
+1000247	Double Anima bleu
+1000248	Double Anima vert
+1000249	Double Anima du soleil levant
+1000250	Double Anima sombre
+1000251	Double Anima de l'aurore
+1000252	Force rouge
+1000253	Grande force rouge
+1000254	Super force rouge
+1000255	Force bleue
+1000256	Grande force bleue
+1000257	Super force bleue
+1000258	Force verte
+1000259	Grande force verte
+1000260	Super force verte
+1000261	Ultra force sombre
+1000262	Difficulté Flamme
+1000263	Difficulté Courageux
+1000264	Difficulté Vint
+1000265	Difficulté Miz
+1000266	Difficulté Racine
+1000267	Difficulté Vipère
+1000268	Difficulté Fulmen
+1000269	Difficulté Léon
+1000270	Difficulté Myst
+1000271	Difficulté Mort
+1000272	Thrud
+1000273	C.O.V Thrud
+1000274	Randgriz
+1000275	C.O.V Randgriz
+1000276	Alvitr
+1000277	C.O.V Alvitr
+1000278	Hlocc
+1000279	C.O.V Hlocc
+1000280	Brouillard
+1000281	C.O.V. Brouillard
+1000282	KOON
+1000283	Destruction Zeta Python
+1000284	Destruction Zeta sous-marine
+1000285	Destruction Zeta Faucon
+1000286	Destruction Zeta Starstrick
+1000287	Destruction Zeta Yakhont
+1000288	Boom
+1000289	Attaque
+1000290	Boom de super attaque
+1000291	Glace
+1000292	Tempête de glace
+1000293	Super tempête de glace
+1000294	Faucon
+1000295	Pierre de faucon
+1000296	Super pierre de faucon
+1000297	Étoile
+1000298	Lumière d'étoile
+1000299	Ange de lumière d'étoile
+1000300	Obscurité
+1000301	Ombre
+1000302	Farceur de l'ombre
+1000303	Satellite rouge
+1000304	Satellite rouge II
+1000305	Satellite bleu
+1000306	Satellite bleu II
+1000307	Satellite vert
+1000308	Satellite vert II
+1000309	Ultra force d'or
+1000310	Schmied à armure bleue
+1000311	Schmied à armure verte
+1000312	Schmied à armure rouge
+1000313	Schmied en métal vert
+1000314	Schmied en métal bleu
+1000315	Schmied en métal bleu
+1000316	Méga gardien Fenrir
+1000317	Méga gardien Ran
+1000318	Méga gardien Nanna
+1000319	Méga gardien Balder
+1000320	Méga gardien Nott
+1000321	Bandit de l'aurore
+1000322	Kalt Vulcanus
+1000323	Eitbeven Vulcanus
+1000324	Glanz Vulcanus
+1000325	Chaos Vulcanus
+1000326	Flamme Gebieter
+1000327	Eitbeven Gebieter
+1000328	Glanz Gebieter
+1000329	Chaos Gebieter
+1000330	Flamme Shtarker
+1000331	Kalt Shtarker Vint
+1000332	Glanz Shtarker Vint
+1000333	Chaos Shtarker Vint
+1000334	Flamme Blitz
+1000335	Kalt Blitz
+1000336	Eitbeven Blitz
+1000337	Chaos Blitz
+1000338	Flamme Grund
+1000339	Kalt Grund
+1000340	Eitbeven Grund
+1000341	Glanz Grund
+1000342	Faust
+1000343	Bras de Faust
+1000344	Rai
+1000345	Rai Viridien
+1000346	Répulseur
+1000347	Répulseur lumineux
+1000348	Lanceur de lumière
+1000349	Lanceur de lumière supérieur
+1000350	Lanceur d'ombre
+1000351	Lanceur d'ombre supérieur
+1000352	Ignis
+1000353	SC Ignis
+1000354	Aqua
+1000355	SC Aqua
+1000356	Tera
+1000357	SC Tera
+1000358	Stella
+1000359	SC Stella
+1000360	Chaos
+1000361	SC Chaos
+1000362	Baltoz
+1000363	Xi Baltoz
+1000364	Kyma
+1000365	Xi Kyma
+1000366	Reiter
+1000367	Klein Reiter
+1000368	Victoria
+1000369	Xi Victoria
+1000370	Iceberg
+1000371	Xi Iceberg
+1000372	Highland
+1000373	Xi Highland
+1000374	Tonnerre
+1000375	Tonnerre Xi
+1000376	Loki
+1000377	Xi Loki
+1000378	Bête enflammée
+1000379	Bête enflammée Rex
+1000380	Bête de tempête
+1000381	Bête de tempête Martin
+1000382	Bête de prairie
+1000383	Bête de prairie Tara
+1000384	Bête Blitz
+1000385	Bête Blitz Luna
+1000386	Bête obscure
+1000387	Bête obscure Schla
+1000388	Omega Light Velum
+1000389	Omega Dark Velum
+1000390	Omega Étoiles-tempêtes Kelum
+1000391	Omega Étoiles-tempêtes Abysses
+1000392	Omega Fulmen St. Ventus
+1000393	Omega Démon St. Ventus
+1000394	Omega Vénus du cosmos
+1000395	Omega Vénus du chaos
+1000396	Omega Mors Arch
+1000397	Omega Mors Abysses
+1000398	Magnus Gladius
+1000399	Antiquss Magnus Gladius
+1000400	Glacies Lamina
+1000401	Antiquss Glacies Lamina
+1000402	Dolor Ululo
+1000403	Antiquss Dolor Ululo
+1000404	Lux Arcus
+1000405	Antiquss Lux Arcus
+1000406	Tonitrus Malleus
+1000407	Antiquss Tonitrus Malleus
+1000408	Laxion LZ ultime
+1000409	Furis LZ ultime
+1000410	Broyeur LZ ultime
+1000411	Chevalier LZ ultime
+1000412	Latune LZ ultime
+1000413	Joyau noir
+1000414	Samuraï
+1000415	Ryu
+1000416	Tanuki
+1000417	Saru
+1000418	Akuma
+1000419	S.G. Samuraï
+1000420	S.G. Ryu
+1000421	S.G. Tanuki
+1000422	S.G. Saru
+1000423	S.G. Akuma
+1000424	Little Satan
+1000425	Little Rhino
+1000426	Little Python
+1000427	Little Bee
+1000428	Little Bison
+1000429	Super force du lever du soleil de la reine
+1000430	Super force sombre de la reine
+1000431	Rebelle Fenrir V77
+1000432	Rebelle d'élite Fenrir V77
+1000433	Rebelle Ran C68
+1000434	Rebelle d'élite Ran C68
+1000435	Rebelle Nanna H01
+1000436	Rebelle d'élite Nanna H01
+1000437	Rebelle Balder E29
+1000438	Rebelle d'élite Balder E29
+1000439	Rebelle Nott X16
+1000440	Rebelle d'élite Nott X16
+1000441	Graine Zeta de coup de soleil
+1000442	Graine Zeta du dragon marin
+1000443	Graine Zeta de granit
+1000444	Graine Zeta des cinq lignes
+1000445	Graine Zeta de bâtons
+1000446	Ronin
+1000447	Akumyou Ronin
+1000448	Aile bleue
+1000449	Aile bleue angélique
+1000450	Chasseur de têtes
+1000451	Chasseur de chevaliers
+1000452	Cerf-volant
+1000453	Propulseur de cerf-volant
+1000454	Coup
+1000455	Amorti
+1000456	Kuma
+1000457	Kuma lourd
+1000458	Waffe
+1000459	Farbe Rot Waffe
+1000460	Plural
+1000461	Farbe Blau Plural
+1000462	Modal
+1000463	Farbe Grun Modal
+1000464	Landkrieg
+1000465	Farbe Gelb Landkrieg
+1000466	Schuhwerk
+1000467	Farbe Violett Schuhwerk
+1000468	A
+1000469	A
+1000470	A
+1000471	A
+1000472	A
+1000473	A
+1000474	A
+1000475	Rot Roumi Meister
+1000476	Mag Roumi Meister
+1000477	Vert Roumi Meister
+1000478	Shara Roumi Meister
+1000479	Zeil Roumi Meister
+1000480	Victor Grand Zeta
+1000481	Plagas Depth Zeta
+1000482	Haloro Gaia Zeta
+1000483	Sparkies Sol Zeta
+1000484	Predos Lunar Zeta
+1000485	A
+1000486	A
+1000487	A
+1000488	A
+1000489	A
+1000490	Vulcain
+1000491	Vulcain Lambda
+1000492	Iceberk
+1000493	Iceberk Lambda
+1000494	Berg
+1000495	Berg Lambda
+1000496	Scheinen
+1000497	Lambda Scheinen
+1000498	Tot
+1000499	Lambda Tot
+1000500	A
+1000501	A
+1000502	Hainzel
+1000503	Abyss Hainzel
+1000504	Schueler
+1000505	Abyss Schueler
+1000506	Lindauer
+1000507	Abyss Lindauer
+1000508	Maestlin
+1000509	Abyss Maestlin
+1000510	Maurolyco
+1000511	Abyss Maurolyco
+1000512	Phase II Gigantes
+1000513	Phase II Siegfried
+1000514	Phase II Vipère
+1000515	Phase II Valkyrie
+1000516	Phase II Crépuscule
+1000517	Capsule cadeau (rouge)
+1000518	Capsule cadeau (bleue)
+1000519	Capsule cadeau (verte)
+1000520	Rico Zeta Feu
+1000521	Rico Zeta Aqua
+1000522	Rico Zeta Paix
+1000523	Force rouge Zeta
+1000524	Force bleue Zeta
+1000525	Force verte Zeta
+1000526	Satan
+1000527	Noble Satan
+1000528	Rhino
+1000529	Noble Rhino
+1000530	Python
+1000531	Noble Python
+1000532	Abeille
+1000533	Noble Abeille
+1000534	Bison
+1000535	Noble Bison
+1000536	A
+1000537	A
+1000538	A
+1000539	A
+1000540	A
+1000541	A
+1000542	A
+1000543	A
+1000544	A
+1000545	A
+1000546	A
+1000547	A
+1000548	A
+1000549	A
+1000550	A
+1000551	A
+1000552	A
+1000553	A
+1000554	A
+1000555	Epel
+1000556	Epel ardent
+1000557	Eridia
+1000558	Eridia cyclone
+1000559	Lartris
+1000560	Lartris dryade
+1000561	Prious
+1000562	Prious éclair
+1000563	Ksebett
+1000564	Ksebett maudit
+1000565	Thraces
+1000566	Cavalier Thraces
+1000567	Murmilo
+1000568	Cavalier Murmilo
+1000569	Retiari
+1000570	Cavalier Retiari
+1000571	Equite
+1000572	Cavalier Equite
+1000573	Secutor
+1000574	Cavalier Secutor
+1000595	A
+1000596	Dea EX
+1000597	Évolution Dea EX
+1000598	Dea FX
+1000599	Évolution Dea FX
+1000600	Satellite du lever du soleil I
+1000601	Satellite du lever du soleil II
+1000602	Satellite sombre I
+1000603	Satellite sombre II
+1000604	A
+1000605	A
+1000606	A
+1000607	A
+1000608	A
+1000609	A
+1000610	A
+1000611	A
+1000612	A
+1000613	A
+1000614	A
+1000615	A
+1000616	A
+1000617	Ultra force rouge
+1000618	Ultra force bleue
+1000619	Ultra force verte
+1000620	A
+1000621	A
+1000622	A
+1000623	A
+1000624	A
+1000625	A
+1000626	A
+1000627	A
+1000628	A
+1000629	A
+1000630	A
+1000631	A
+1000632	A
+1000633	A
+1000634	A
+1000635	A
+1000636	A
+1000637	A
+1000638	A
+1000639	A
+1000640	Rouge - origine de Z
+1000641	Bleu - origine de Z
+1000642	Vert - origine de Z
+1000643	Jaune - origine de Z
+1000644	Noir - origine de Z
+1000645	Mystique - origine de Z
+1000646	A
+1000647	A
+1000648	A
+1000649	A
+1000650	A
+1000651	A
+1000652	A
+1000653	A
+1000654	A
+1000655	A
+1000656	A
+1000657	A
+1000658	A
+1000659	ZMroid
+1000660	Super ZMroid
+1000661	A
+1000662	A
+1000663	A
+1000664	A
+1000665	A
+1000666	A
+1000667	A
+1000668	A
+1000669	Executor
+1000670	Nell Executor
+1000671	Ariel
+1000672	FW Ariel
+1000673	A
+1000674	A
+1000675	A
+1000676	A
+1000677	A
+1000678	A
+1000679	A
+1000680	A
+1000681	A
+1000682	A
+1000683	A
+1010000	Hermès
+1010001	Sérés
+1010002	Arès
+1010003	Vénus
+1010004	Hadès
+1010005	Neptune des abysses
+1010006	Minerve sombre
+1100000	Aucun
+1100001	Résistance renforcée
+1100002	Hyper booster vert
+1100003	Booster Sync vert
+1100004	Booster de flamme sombre
+1100005	Booster de lumière noire
+1100006	Booster de glace noire
+1100007	Droïde hybride bleu
+1100008	Amélioration du plasma bleu
+1100009	Plasma de flamme jaune
+1100010	Attaques en chaîne
+1100011	Champ offensif
+1100012	Booster offensif
+1100013	Droïde rouge
+1100014	Champ des abysses
+1100015	Échappatoire d'urgence
+1100016	Hyper booster vert
+1100017	Quintuple combo
+1100018	Bouclier Alpha
+1100019	Armure Alpha
+1100020	Armure verte
+1100021	Bouclier vert
+1100022	Hyper Support
+1100023	Toujours vert
+1100024	Tactiques de collaboration
+1100025	Équilibrer un champ
+1100026	Champ de retardement
+1100027	Dragon noir
+1100028	Réflecteur noir
+1100029	Booster de réparation
+1100030	Soutien Alpha vert
+1100031	Champ démoniaque
+1100032	Convertisseur offensif
+1100033	Réflecteur de lumière
+1100034	Droïde Alpha de réparation
+1100035	Soutien de réparation
+1100036	Bouclier renforcé
+1100037	Booster à cadre d'or
+1100038	Hyper booster d'équilibre
+1100039	Soutien d'équilibre A
+1100040	Droïde défensif terminé
+1100041	Prototype de droïde offensif
+1100042	Bouclier de glace enflammée
+1100043	Amélioration du cadre bleu
+1100044	Armure renforcée bleue
+1100045	Bouclier bleu
+1100046	Mode défensif bleu
+1100047	Hyper soutien bleu
+1100048	Plasma bleu
+1100049	Paradis frissonnant
+1100050	Convertisseur de cadre
+1100051	Cadre vert renforcé
+1100052	Armure verte renforcée
+1100053	Mode défensif vert
+1100054	Prototype de droïde de réparation
+1100055	Droïde de réparation
+1100056	Neuf Tres
+1100057	Hyper booster D
+1100058	Hyper booster doré
+1100059	Armure renforcée
+1100060	Mode enragé
+1100061	Esquive d'ombre
+1100062	Amélioration de cadre rouge
+1100063	Armure enflammée verte
+1100064	Bouclier enflammé vert
+1100065	Booster Omega rouge
+1100066	Droïde de réparation d'équilibre
+1100067	Cadre rouge renforcé
+1100068	Double Quatro
+1100069	Serment de flamme
+1100070	Serment de flamme
+1100071	Armure rouge
+1100072	Bouclier rouge
+1100073	Droïde renforcé rouge
+1100074	Hyper soutien rouge
+1100075	Soutien rouge
+1100076	Étoile enflammée verte
+1100077	Étoile à la lumière rouge
+1100078	Étoile enflammée noire
+1100079	Étoile glaçante rouge
+1100080	Droïde d'usine
+1100081	Réflecteur de flamme
+1100082	Booster de dragon bleu
+1100083	Roi fou
+1100084	Bouclier de lumière vert
+1100085	Étoile scintillante verte
+1100086	Étoile scintillante brûlante
+1100087	Étoile scintillante sombre
+1100088	Étoile scintillante froide
+1100089	Annuleur de lumière
+1100090	Armure renforcée jaune
+1100091	Bouclier renforcé jaune
+1100092	Bouclier renforcé jaune
+1100093	Armure jaune
+1100094	Bouclier jaune
+1100095	Mode défensif Flash
+1100096	Hyper soutien Flash
+1100097	Droïde Flash
+1100098	Déca-combo
+1100099	Méga bouclier noir
+1100100	Armure de glace brûlante
+1100101	Droïde d'armure frissonnant
+1100102	Droïde d'équilibre
+1100103	Droïde Alpha jaune
+1100104	Droïde Alpha des abysses
+1100105	Armure émeraude
+1100106	Armure saphir
+1100107	Armure de lumière noire
+1100108	Mode siège vert
+1100109	Mode siège bleu
+1100110	Mode siège rouge
+1100111	Plasma de glace noir
+1100112	Hyper booster vert
+1100113	Prototype de bouclier
+1100114	Bouclier complètement chargé
+1100115	Bouclier d'amélioration d'équilibre
+1100116	Réflecteur vert
+1100117	Mode offensif brûlant
+1100118	Champ Delta à demi chargé
+1100119	Épée divine
+1100120	Droïde de réparation Alpha
+1100121	Double taillade
+1100122	Durée d'immobilisation
+1100123	Berett dragon
+1100124	Champ Alpha abyssal
+1100125	Armure renforcée abyssal
+1100126	Mode défensif abyssal
+1100127	Mode offensif
+1100128	Armure de métal bleu
+1100129	Hyper soutien abyssal
+1100130	Hyper droïde abyssal
+1100131	Booster abyssal
+1100132	Hyper booster noir
+1100133	Dragon hybride
+1100134	Droïde hybride noir
+1100135	Booster A noir
+1100136	Droïde dragon vert
+1100137	Bouclier noir froid
+1100138	Armure renforcée noire
+1100139	Bouclier renforcé noir
+1100140	Bouclier renforcé noir
+1100141	Armure noire
+1100142	Bouclier noir
+1100143	Mode défensif noir
+1100144	Droïde noir
+1100145	Soutien A noir
+1100146	Armure de feu froid
+1100147	Hyper droïde bleu
+1100148	Armure bleue
+1100149	Hyper booster bleu
+1100150	Double attaque
+1100151	Double coup
+1100152	Soutien d'équilibre
+1100153	Peau de dragon
+1100154	Canine de dragon
+1100155	Dragon céleste
+1100156	Demi-dragon
+1100157	Demi canine de dragon
+1100158	Demi Berett de dragon
+1100159	Boost de dragon Alpha
+1100160	Émeraude brûlante
+1100161	Bouclier renforcé
+1100162	Hyper booster noir
+1100163	Armure de plante noire
+1100164	Bouclier d'équilibre
+1100165	Hyper soutien vert
+1100166	Position d'équilibre
+1100167	Droïde Omega d'équilibre
+1100168	Cri infernal
+1100169	Survie
+1100170	Bouclier renforcé
+1100171	Convertisseur Abril
+1100172	Hyper convertisseur
+1100173	Baroud d'honneur
+1100174	Étoile enflammée verte
+1100175	Étoile étincelante verte
+1100176	Étoile sombre verte
+1100177	Étoile de glace verte
+1100178	Réparation d'urgence
+1100179	Réparation
+1100180	Droïde de réparation
+1100181	Soutien dragon Alpha
+1100182	Plasma noir
+1100183	Rapide
+1100184	Boost rapide
+1100185	Formation défensive
+1100186	Bouclier renforcé
+1100187	Hyper booster jaune
+1100188	Quintuple plasma
+1100189	Rayon du dragon d'or
+1100190	Droïde noir abyssal
+1100191	Étoile de glace verte
+1100192	Étoile de glace enflammée
+1100193	Étoile de lumière bleue
+1100194	Étoile de glace noire
+1100195	Attaque complètement chargée
+1100196	Droïde offensif
+1100197	Super soutien offensif
+1100198	Hyper booster rouge
+1100199	Droïde Omega rouge
+1100200	Booster enflammé
+1100201	Droïde dragon rouge
+1100202	Quadruple combo
+1100203	Réflecteur bleu
+1100204	Cadre renforcé
+1100205	Armure à cadre en or
+1100206	Booster hybride bleu
+1100207	Booster A vert
+1100208	Énergie dorée
+1100209	Réflecteur vert
+1100210	Plasma céleste
+1100211	Particule de pourrissement
+1100212	Pulsation Blau
+1100213	Grande force
+1100214	Lanceur jaune
+1100215	Lanceur noir
+1100216	Bouclier et tireur
+1200000	Aucun
+1200001	PV x 2,5 pour les robots de type physique.
+1200002	2x ATQ et RCP pour les robots de force verte.
+1200003	2x ATQ pour les robots de force verte et noire.
+1200004	2x ATQ pour les robots de force rouge et noire.
+1200005	2x ATQ pour les robots de force jaune et noire.
+1200006	2x ATQ pour les robots de force bleue et noire.
+1200007	1,5x PV, ATQ et RCP pour les robots de force bleue.
+1200008	À l'alignement de 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 2.5x.
+1200009	2x ATQ pour les robots de force jaune et rouge.
+1200010	x2 pour toutes les attaques à partir de 8 combos ou au-delà.
+1200011	2,5x ATQ pour les robots de type offensif.
+1200012	2x ATQ pour les robots de force offensive.
+1200013	2x PV et ATQ pour les robots de force rouge.
+1200014	2,5x ATQ pour les robots de force abysses.
+1200015	Peut survivre quand les PV tombent à 0.
+1200016	2x ATQ et RCP pour les robots de force verte.
+1200017	x1,5 pour toutes les attaques à partir de 5 combos ou au-delà.
+1200018	Les robots ennemis de force verte et bleue lui infligent moins de dégâts.
+1200019	Dégâts infligés par les robots ennemis de force verte et bleue divisés par deux.
+1200020	Dégâts infligés par les robots ennemis de force verte divisés par deux.
+1200021	Dégâts infligés par les robots ennemis de force verte amoindris.
+1200022	1,5x ATQ et RCP pour les robots de force verte.
+1200023	À l'alignement de 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 2x.
+1200024	x2,5 pour toutes les attaques lorsque la jauge ZD est pleine.
+1200025	2,5x ATQ pour les robots de type équilibré.
+1200026	Petite augmentation de la limite de temps pour l'alignement du Noyau
+1200027	2x ATQ pour les robots de force noire et de type Zeta.
+1200028	Contre occasionnellement avec la force noire.
+1200029	2x PV pour les robots de type soigneur.
+1200030	1,5x PV, ATQ et RCP pour les robots de force verte.
+1200031	Réduction conséquente des dommages infligés par les robots ennemis de force noire
+1200032	2,5x ATQ pour les robots de type physique.
+1200033	Contre occasionnellement avec la force jaune.
+1200034	1,5x PV, ATQ et RCP pour les robots de type soigneur.
+1200035	1,5x ATQ et RCP pour les robots de type soigneur.
+1200036	Réduit tous les dégâts subis.
+1200037	2x ATQ et RCP pour les robots de force jaune et de type physique.
+1200038	2x PV et ATQ pour les robots de type équilibré.
+1200039	1,5x ATQ pour les robots de type équilibré.
+1200040	2x PV et ATQ pour les robots de type offensif.
+1200041	1,5x ATQ pour les robots de type offensif.
+1200042	Dégâts infligés par les robots ennemis de force bleue et rouge amoindris.
+1200043	PV x 2,5 pour les robots de force bleue.
+1200044	2x HP pour les robots de force bleue.
+1200045	Dégâts infligés par les robots ennemis de force bleue amoindris.
+1200046	2x PV et RCP pour les robots de force bleue.
+1200047	1,5x ATQ et RCP pour les robots de force bleue.
+1200048	À l'alignement de 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 2x.
+1200049	2,5x ATQ pour tous les robots de type Zeta Drive et de force bleue
+1200050	2x ATQ pour les robots de type physique.
+1200051	PV x 2,5 pour les robots de force verte.
+1200052	2x PV pour les robots de force verte.
+1200053	2x PV et RCP pour les robots de force verte.
+1200054	2x ATQ pour les robots de type soigneur.
+1200055	2,5x ATQ pour les robots de type soigneur.
+1200056	x3 pour toutes les attaques à partir de 9 combos ou au-delà.
+1200057	2x PV et ATQ pour les robots de type Zeta.
+1200058	2x ATQ et RCP pour les robots de force jaune.
+1200059	PV x 2,5 pour les robots de force de soin.
+1200060	3x ATQ pour tous les robots lorsque les PV sont inférieurs à 30%.
+1200061	Réduit tous les dégâts subis de 20 %.
+1200062	2x PV pour les robots de force jaune et rouge.
+1200063	Dégâts infligés par les robots ennemis de force rouge et verte divisés par deux.
+1200064	Dégâts infligés par les robots ennemis de force rouge et verte amoindris.
+1200065	2x ATQ et RCP pour les robots de force rouge.
+1200066	2,5x RCP pour les robots de type équilibré.
+1200067	PV x 2,5 pour les robots de force rouge.
+1200068	En alignant 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à un maximum de 3,5x.
+1200069	2x PV pour les robots de force rouge.
+1200070	2x PV pour les robots de force rouge.
+1200071	Dégâts infligés par les robots ennemis de force rouge divisés par deux.
+1200072	Dégâts infligés par les robots ennemis de force rouge amoindris.
+1200073	2x PV et RCP pour les robots de force rouge.
+1200074	1,5x ATQ et RCP pour les robots de force rouge.
+1200075	À l'alignement de 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 2x.
+1200076	2x ATQ pour les robots de force verte et rouge.
+1200077	2x ATQ pour les robots de force jaune et rouge.
+1200078	2x ATQ pour les robots de force rouge et noire.
+1200079	2x ATQ pour les robots de force bleue et rouge.
+1200080	2x ATQ et RCP pour les robots de force verte et de type soigneur.
+1200081	Rarement contrer avec une force rouge importante.
+1200082	2x ATQ pour les robots de force bleue et de type Zeta.
+1200083	3x ATQ pour tous les robots lorsque les PV sont inférieurs à 30%.
+1200084	Dégâts infligés par les robots ennemis de force jaune et verte amoindris.
+1200085	2x ATQ pour les robots de force verte et jaune.
+1200086	2x ATQ pour les robots de force jaune et rouge.
+1200087	2x ATQ pour les robots de force jaune et noire.
+1200088	2x ATQ pour les robots de force bleue et jaune.
+1200089	Réduction conséquente des dommages infligés par les robots ennemis de force jaune.
+1200090	PV x 2,5 pour les robots de force jaune.
+1200091	2x PV pour les robots de force jaune.
+1200092	2x PV pour les robots de force jaune.
+1200093	Dégâts infligés par les robots ennemis de force jaune divisés par deux.
+1200094	Dégâts infligés par les robots ennemis de force jaune amoindris.
+1200095	2x ATQ et RCP pour les robots de force jaune.
+1200096	1,5x ATQ et RCP pour les robots de force jaune.
+1200097	À l'alignement de 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 2x.
+1200098	x4 pour toutes les attaques à partir de 10 combos ou au-delà.
+1200099	Réduction conséquente des dommages infligés par les robots ennemis de force noire.
+1200100	Dégâts infligés par les robots ennemis de force rouge et noire divisés par deux.
+1200101	2x PV et ATQ pour les robots de force bleue.
+1200102	2x ATQ pour les robots de type équilibré.
+1200103	1,5x PV, ATQ et RCP pour les robots de force jaune.
+1200104	2x ATQ et RCP pour les robots de type abysses.
+1200105	Dégâts infligés par les robots ennemis de force jaune et verte divisés par deux.
+1200106	Dégâts infligés par les robots ennemis de force jaune et bleue divisés par deux.
+1200107	Dégâts infligés par les robots ennemis de force jaune et noire divisés par deux.
+1200108	2x PV et RCP pour les robots de force verte.
+1200109	2x PV et RCP pour les robots de force bleue.
+1200110	2x PV et RCP pour les robots de force rouge.
+1200111	2x ATQ pour les robots de force noire et bleue.
+1200112	2x PV et ATQ pour les robots de force verte.
+1200113	Réduit légèrement tous les dégâts subis.
+1200114	Réduit fortement tous les dégâts subis lorsque les PV sont à 100%.
+1200115	PV x 2,5 pour les robots de type équilibré.
+1200116	Rarement contrer avec une force verte importante.
+1200117	2x ATQ et RCP pour les robots de force rouge et de type offensif.
+1200118	x2,5 pour toutes les attaques lorsque la jauge ZD est remplie à plus de 50%.
+1200119	2x ATQ pour tous les robots de type Zeta Drive.
+1200120	Régénère un grand nombre de PV lorsque les Noyaux sont alignés.
+1200121	Infliger des dégâts supplémentaires après l'alignement des Noyaux.
+1200122	Très forte augmentation de la limite de temps pour l'alignement du Noyau.
+1200123	2x ATQ pour les robots de type Zeta.
+1200124	3,5x ATQ pour les robots de type abysses.
+1200125	2x RCP pour les robots de type abysses.
+1200126	2x PV et RCP pour les robots de type abysses.
+1200127	2x ATQ pour les robots de type offensif.
+1200128	Dégâts infligés par les robots ennemis de force noire et bleue divisés par deux.
+1200129	1,5x ATQ et RCP pour les robots de type abysses.
+1200130	1,5x PV, ATQ et RCP pour les robots de type abysses.
+1200131	2x ATQ pour les robots de type abysses.
+1200132	2x ATQ et RCP pour les robots de type noir.
+1200133	2x ATQ et RCP pour les robots de type Zeta.
+1200134	1,5x PV, ATQ et RCP pour les robots de force noire.
+1200135	À l'alignement de 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 2.5x.
+1200136	2x ATQ pour les robots de force verte et de type Zeta.
+1200137	Dégâts infligés par les robots ennemis de force noire et bleue amoindris.
+1200138	PV x 2,5 pour les robots de force noire.
+1200139	2x PV pour les robots de force noire.
+1200140	2x PV pour les robots de force noire.
+1200141	Dégâts infligés par les robots ennemis de force noire divisés par deux.
+1200142	Dégâts infligés par les robots ennemis de force noire amoindris.
+1200143	2x PV pour les robots de force noire.
+1200144	1,5x ATQ et RCP pour les robots de force noire.
+1200145	À l'alignement de 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 2x.
+1200146	Dégâts infligés par les robots ennemis de force rouge et bleue divisés par deux.
+1200147	2x ATQ et RCP pour les robots de force bleue.
+1200148	Dégâts infligés par les robots ennemis de force bleue divisés par deux.
+1200149	2x ATQ et RCP pour les robots de force bleue.
+1200150	Infliger des dégâts supplémentaires après l'alignement des Noyaux.
+1200151	Infliger des dégâts supplémentaires après l'alignement des Noyaux.
+1200152	1,5x ATQ pour les robots de type équilibré.
+1200153	2x PV pour tous les robots de type Zeta.
+1200154	2,5x ATQ pour les robots de type Zeta.
+1200155	2x PV pour tous les robots de type Zeta et Zeta Drive.
+1200156	1,5x PV pour tous les robots de type Zeta et Zeta Drive.
+1200157	1,5x ATQ pour tous les robots de type Zeta et Zeta Drive.
+1200158	2x ATQ pour tous les robots de type Zeta et Zeta Drive.
+1200159	2,5x ATQ pour les robots de type Zeta.
+1200160	2x PV pour les robots de force verte et bleue.
+1200161	Réduit tous les dégâts subis de 20 %.
+1200162	2x ATQ et RCP pour les robots de force noire.
+1200163	Dégâts infligés par les robots ennemis de force noire divisés par deux.
+1200164	1,5x PV pour les robots de type équilibré.
+1200165	1,5x ATQ et RCP pour les robots de force verte.
+1200166	1,5x ATQ et RCP pour les robots de type équilibré.
+1200167	1,5x PV, ATQ et RCP pour les robots de type équilibré.
+1200168	x10 pour toutes les attaques dès 13 combos et au-delà.
+1200169	x5 pour toutes les attaques quand les PV sont inférieurs à 20%.
+1200170	Réduit tous les dégâts subis.
+1200171	1,5x PV, ATQ et RCP pour les robots de type physique.
+1200172	1,5x ATQ et RCP pour les robots de type physique.
+1200173	Peut survivre quand les PV tombent à 0.
+1200174	2x ATQ pour les robots de force rouge et verte.
+1200175	2x ATQ pour les robots de force jaune et verte.
+1200176	2x ATQ pour les robots de force noire et verte.
+1200177	2x ATQ pour les robots de force bleue et verte.
+1200178	Régénère légèrement les PV quand les Noyaux sont alignés.
+1200179	Régénère les PV quand les noyaux sont alignés.
+1200180	Régénère très fortement les PV quand les Noyaux sont alignés.
+1200181	1,5x ATQ pour les robots de type Zeta.
+1200182	2,5x ATQ pour les robots de force noire.
+1200183	Étend légèrement le délai pour l'alignement des Noyaux.
+1200184	Étend le délai pour l'alignement des Noyaux.
+1200185	1,5x PV et RCP pour les robots de type soigneur.
+1200186	Réduit tous les dégâts subis.
+1200187	2x ATQ et RCP pour les robots de force jaune.
+1200188	À l'alignement de 6 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 6x maximum.
+1200189	2x ATQ pour les robots de force jaune et de type Zeta.
+1200190	2x ATQ et RCP pour les robots de force noire et de type abysses.
+1200191	2x ATQ pour les robots de force bleue et verte.
+1200192	2x ATQ pour les robots de force rouge et bleue.
+1200193	2x ATQ pour les robots de force jaune et bleue.
+1200194	2x ATQ pour les robots de force noire et bleue.
+1200195	x3 pour toutes les attaques quand les PV sont au maximum.
+1200196	1,5x PV, ATQ et RCP pour les robots de type offensif.
+1200197	1,5x ATK et RCV pour les robots de type offensif.
+1200198	2x ATQ et RCP pour les robots de force rouge.
+1200199	1,5x PV, ATQ et RCP pour les robots de force rouge.
+1200200	À l'alignement de 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 2.5x.
+1200201	2x ATQ pour les robots de force rouge et de type physique.
+1200202	x2 pour toutes les attaques dès 4 combos et au-delà.
+1200203	Rarement contrer avec une grande force bleue.
+1200204	2x PV pour les robots de type physique.
+1200205	Dégâts infligés par les robots ennemis de force rouge et jaune divisés par deux.
+1200206	2x ATQ et RCP pour les robots de force bleue et de type équilibré.
+1200207	À l'alignement de 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 2.5x.
+1200208	À l'alignement de 4 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 2.5x.
+1200209	Contre occasionnellement avec une force verte.
+1200210	2,5x ATK pour les robots de type Zeta Drive.
+1200211	2x HP et ATK pour les ZM de type offensif.
+1200212	1,5x HP, ATK et RCV pour les ZM de force bleue.
+1200213	2x ATQ et RCP pour les ZM de type offensif.
+1200214	2x HP et RCV pour les ZM de type physique.
+1200215	1,5x PV, ATK et RCV pour les ZM de type équilibré.
+1200216	2x RCV et ATK pour les ZM de type physique.
+1300000	Aucun
+1300001	Pénétrer le bouclier
+1300002	Rayon plasma vert
+1300003	Berett plasma vert
+1300004	Bouclier bas Zéro
+1300005	Annuleur rouge
+1300006	Attaque de zone
+1300007	Position offensive - vert
+1300008	Position offensive - bleu
+1300009	Position offensive - rouge
+1300010	Position offensive - jaune
+1300011	Position offensive - noir
+1300012	Dépassement de conviction
+1300013	Gravité
+1300014	Canon gravitationnel
+1300015	Parties sauvages
+1300016	Réparation d'urgence
+1300017	Réflecteur vert
+1300018	Insertion de virus
+1300019	Rayon plasma jaune
+1300020	Grand changement de réacteur - rouge
+1300021	Boule noire
+1300022	Berett noir
+1300023	Attaque noire
+1300024	Annuleur noir
+1300025	Annuleur bleu
+1300026	Rayon de plasma rapide
+1300027	Position offensive double - vert
+1300028	Position offensive double - bleu
+1300029	Position offensive double - rouge
+1300030	Position offensive double - jaune
+1300031	Position offensive double - noir
+1300032	Double changement de noyau - vert & bleu
+1300033	Double changement de noyau - bleu et rouge
+1300034	Double changement de noyau - rouge et vert
+1300035	Double changement de noyau - jaune et noir
+1300036	Double changement de noyau - noir et jaune
+1300037	Position défensive double - vert
+1300038	Position défensive double - bleu
+1300039	Position défensive double - rouge
+1300040	Position défensive double - jaune
+1300041	Position défensive double - noir
+1300043	Nuage viral
+1300044	Danse de droïde
+1300045	Amélioration de noyau - vert
+1300046	Amélioration de noyau - bleu
+1300047	Amélioration de noyau - rouge
+1300048	Amélioration de noyau - jaune
+1300049	Amélioration de noyau - noir
+1300050	Rafraîchissement du noyau
+1300051	Changement de noyau - vert
+1300052	Changement de noyau - bleu
+1300053	Changement de réacteur - rouge
+1300054	Changement de noyau - jaune
+1300055	Changement de noyau - noir
+1300056	Béret vert
+1300057	Attaque verte
+1300058	Rayon plasma rouge
+1300059	Attaque plasma rouge
+1300060	Attaque plasma noire
+1300061	Armure Alpha
+1300062	Quintuple Gungnir
+1300063	Champ viral
+1300064	Méga torche
+1300065	Sept immobilisations
+1300066	Bouclier Omega
+1300067	Position défensive - vert
+1300068	Position défensive - bleu
+1300069	Position défensive - rouge
+1300070	Position défensive - jaune
+1300071	Position défensive - noir
+1300072	Rayon destructeur
+1300073	Amélioration de force - jaune
+1300074	Réflecteur jaune
+1300075	Prototype de champ de stase
+1300076	Attaque enragée
+1300077	Réflecteur rouge
+1300078	Canon à déflagration
+1300079	Rayon incinérateur
+1300080	Plasma bleu
+1300081	Berett plasma bleu
+1300082	Canon plasma bleu
+1300083	Rayon plasma bleu
+1300084	Berett plasma glaçant
+1300085	Bombe à fragmentation
+1300086	Sidewinder
+1300087	Étoile montante
+1300088	Barrière noire
+1300089	Septir
+1300090	Bladablik
+1300091	Jugement Valdur
+1300092	Épée et bouclier de glace
+1300094	Force bleue renforcée
+1300095	Bris de bouclier
+1300096	Joli coup
+1300097	Rayon diffus
+1300098	Berett de zone
+1300099	Lent
+1300100	Remonter le temps
+1300101	Modificateur de noyau émeraude
+1300102	Changement total de noyau - soin
+1300103	Berett gamma vert
+1300104	Berett gamma rouge
+1300105	Champ de stase terminé
+1300106	Berett gamma bleu
+1300107	Berett gamma noir
+1300108	Berett gamma jaune
+1300109	Rayon Blada
+1300110	Berett Blada
+1300111	Attaque Blada
+1300112	Perforer l'armure
+1300113	Rayon congelant
+1300114	Berett de glace
+1300115	Rayon plasma congelant
+1300116	Modificateur de Noyau noir - bleu
+1300117	Barrière jaune
+1300118	Réflecteur sombre
+1300119	Force noire renforcée
+1300120	Canon de force verte
+1300121	Berett de force verte
+1300122	Réflecteur bleu
+1300123	Modificateur de Noyau rouge - noir
+1300124	Bombe d'énergie
+1300125	Bouclier hyper renforcé
+1300126	Explosion ultime
+1300127	Réparation complète
+1300128	Ultra gravité
+1300129	Attaque sombre
+1300130	Apprenti Noyau
+1300131	Fin du monde
+1300132	Champ E.M.P.
+1300133	Choc E.M.P.
+1300134	Rayon à aspiration
+1300135	Berett à aspiration
+1300136	Modificateur de réacteur bleu - vert
+1300137	Supernova maléfique
+1300138	Berett maudit
+1300139	Force verte renforcée
+1300140	Rayon plasma aléatoire
+1300141	Sixième sens
+1300142	Droïde de soutien vert
+1300143	Bouclier de protection
+1300144	Maître de noyau
+1300145	Attaque Choco
+1300146	Rafistolage d'urgence
+1300147	Réparation
+1300148	Double rayon du chaos
+1300149	Rayon du chaos
+1300150	Berett du chaos
+1300151	Double rayon noir
+1300152	Rayon bleu à particules
+1300153	Berett bleu à particule
+1300154	Double droïde de réparation Penta
+1300155	Droïde de réparation
+1300156	Octa fixe
+1300157	8 enfermé
+1300158	Canon plasma vert à particules
+1300159	Pyro-rayon
+1300160	Quintuple pyro-rayon
+1300161	Vet DeFon
+1300162	Annuleur de force verte
+1300163	Destructeur
+1300164	Modificateur de noyau vert - jaune
+1300165	Destructeur rouge Alpha
+1300166	Destructeur rouge Gamma
+1300167	Rayon plasma
+1300168	Berett plasma
+1300169	Canon plasma
+1300170	Grenade flash
+1300171	Berett flash
+1300172	Rayon plasma flash
+1300173	Canon vert à particules
+1300174	Plasma enflammé
+1300175	Destructeur enflammé
+1300176	Berett enflammé
+1300177	Attaque flash
+1300178	Super rayon sombre
+1300179	Super Berett sombre
+1300180	Flash supernova
+1300181	Berett flash supernova
+1300182	Force rouge renforcée
+1300183	Générateur de flamme supernova
+1300184	Double rafistolage d'urgence
+1300185	Modificateur de réacteur jaune - rouge
+1300186	Annihilation
+1300187	Virus hydre
+1300188	Rayon calorifique
+1300189	Berett calorifique
+1300190	Quintuple réparation
+1300191	Vet Dupont
+1300192	Arrêt
+1300193	Néant
+1300194	Flash rouge
+1300195	Double changement bleu
+1300196	Durable
+1300197	Charge de force jaune
+1300198	Position supérieure
+1300199	Fouille corporelle
+1300200	Annihilation bleue
+1310000	Canon Yamato
+1310001	Ultra bouclier
+1310002	Vet Font
+1310003	Canon Hermès
+1310004	Négliger le transfert
+1310005	Méga canon Hermès
+1310006	Bouclier Seres
+1310007	Canon principal
+1310008	Transfert d'énergie
+1310009	Attaque Arès
+1310010	Fusion Arès
+1310011	Plasma Arès
+1310012	Bouclier Vénus
+1310013	Barrière Vénus
+1310014	Méga transfert d'énergie
+1310015	Plasma noir
+1310016	Fusion noire
+1310017	Méga Hadès
+1310018	Gel abyssal
+1310019	Barrière abyssale
+1310020	Bouclier Neptune
+1400000	 
+1400001	Réduit la défense de tous les ennemis.
+1400002	Inflige de lourds dommages de forces verte.
+1400003	Inflige des dommages de force verte correspondant à 20x l'ATQ du ZM.
+1400004	Pendant 1 tour, la défense de tous les ennemis tombe à 0.
+1400005	Les dégâts de force rouge sont annulés pendant une courte période.
+1400006	Toutes les attaques infligent des dégâts de masse pendant 3 tours.
+1400007	Change les Noyaux de soin en Noyaux verts.
+1400008	Change les Noyaux de soin en Noyaux bleus.
+1400009	Change les Noyaux de soin en Noyaux rouges.
+1400010	Change les Noyaux de soin en Noyaux jaunes.
+1400011	Change les Noyaux de soin en Noyaux noirs.
+1400012	Infliger des dommages correspondant à 20x l'ATQ à une cible unique.
+1400013	Retire 15% des PV actuels de l'ennemi.
+1400014	Inflige des dégâts de force noire extrêmement lourds.
+1400015	Convertit une partie des dégâts infligés en PV.
+1400016	Récupérer un nombre de PV équivalent à 3x la RCP du ZM.
+1400017	Pendant 5 tours, contre les dégâts avec une force verte.
+1400018	Injecte le super virus à tous les ennemis.
+1400019	Inflige des dégâts de force jaune correspondant à 30x l'ATQ du ZM.
+1400020	Change tous les Noyaux en Noyaux rouges.
+1400021	Inflige de légers dégâts de force noire.
+1400022	Inflige des dommages de force noire correspondant à 3x l'ATQ du ZM.
+1400023	Inflige 30000 dégâts de force noire aux ennemis de force jaune.
+1400024	Les dégâts de force noire sont annulés pendant une courte période.
+1400025	Les dégâts de force bleue sont annulés quelques instants.
+1400026	Inflige des dégâts de force verte correspondant à 30x l'ATQ du ZM.
+1400027	Change les Noyaux rouges et de soin en Noyaux verts.
+1400028	Change les Noyaux verts et de soin en Noyaux bleus.
+1400029	Change les Noyaux bleus et de soin en Noyaux rouges.
+1400030	Change les Noyaux noirs et de soin en Noyaux jaunes.
+1400031	Change les Noyaux jaunes et de soin en Noyaux jaunes.
+1400032	Change les Noyaux bleus en vert et les Noyaux de soin en bleu.
+1400033	Change les Noyaux bleus en rouge et les Noyaux de soin en rouge.
+1400034	Change les Noyaux verts en rouge et les Noyaux de soin en vert.
+1400035	Change les Noyaux noirs en jaune et les Noyaux de soin en noir.
+1400036	Change les Noyaux jaunes en noir et les Noyaux de soin en jaune.
+1400037	Change les Noyaux bleus et jaunes en Noyaux de soin.
+1400038	Change les Noyaux rouges et noirs en Noyaux de soin.
+1400039	Change les Noyaux verts et jaunes en Noyaux de soin.
+1400040	Change les Noyaux verts et noirs en Noyaux de soin.
+1400041	Change les Noyaux rouges et jaunes en Noyaux de soin.
+1400043	Injecte le virus à tous les ennemis.
+1400044	Réactualise l'entièreté du tableau.
+1400045	Améliore l'ATQ des Noyaux de force verte.
+1400046	Améliore l'ATQ des Noyaux de force bleue.
+1400047	Améliore l'ATQ des Noyaux de force rouge.
+1400048	Améliore l'ATQ des Noyaux de force jaune.
+1400049	Améliore l'ATQ des Noyaux de force noire.
+1400050	Réactualise l'entièreté du tableau.
+1400051	Change les Noyaux rouges en Noyaux verts.
+1400052	Change les Noyaux verts en Noyaux bleus.
+1400053	Change les Noyaux bleus en Noyaux rouges.
+1400054	Change les Noyaux noirs en Noyaux jaunes.
+1400055	Change les Noyaux jaunes en Noyaux noirs.
+1400056	Inflige des dégâts de force verte correspondant à 5x l'ATQ du ZM.
+1400057	Inflige de très lourds dégâts de force verte aux ennemis de force bleue.
+1400058	Inflige de lourds dégâts de force rouge.
+1400059	Inflige des dommages de force rouge correspondant à 20x l'ATQ du ZM.
+1400060	Inflige des dommages de force noire correspondant à 30x l'ATQ du ZM.
+1400061	Réduit les dommages subis pendant une courte période.
+1400062	Inflige des dégâts noirs correspondant à 50x l'ATQ à un ennemi.
+1400063	Injecte le super virus à tous les ennemis.
+1400064	Inflige 10000 dégâts fixes, ignore la défense.
+1400065	Durée d'immobilisation de 7 secondes pour l'alignement des Noyaux.
+1400066	Subit deux fois moins de dégâts pendant une courte période.
+1400067	Change les Noyaux bleus en Noyaux de soin.
+1400068	Change les Noyaux rouges en Noyaux de soin.
+1400069	Change les Noyaux verts en Noyaux de soin.
+1400070	Change les Noyaux noirs en Noyaux de soin.
+1400071	Change les Noyaux jaunes en Noyaux de soin.
+1400072	Infliger des dégâts correspondant à 50x l'ATQ du ZM à un ennemi.
+1400073	,5x ATQ pour les ZM de force jaune pendant 1 tour.
+1400074	Pendant 5 tours, contre les dégâts avec une force jaune.
+1400075	Retire 15% des PV actuels de l'ennemi.
+1400076	Inflige de lourds dégâts de force rouge basés sur le nombre de PV.
+1400077	Pendant 5 tours, contre les dégâts avec une force rouge.
+1400078	Inflige de très lourds dégâts de force rouge.
+1400079	Inflige de lourds dégâts de force rouge.
+1400080	Inflige d'énormes dégâts de force bleue.
+1400081	Inflige des dommages de force bleue correspondant à 20x l'ATQ du ZM.
+1400082	Inflige de très lourds dégâts de force bleue.
+1400083	Inflige de lourds dégâts de force bleue.
+1400084	Inflige des dégâts de force bleue correspondant à 30x l'ATQ du ZM.
+1400085	Inflige de lourds dégâts de force rouge basés sur le nombre de PV.
+1400086	Inflige des dégâts de force rouge correspondant à 30x l'ATQ du ZM.
+1400087	Inflige des dégâts considérables mais les PV tombent à 1.
+1400088	Les dégâts de force noire sont annulés pendant une courte période.
+1400089	Change les Noyaux jaunes en vert et les Noyaux noirs en Noyaux de soin.
+1400090	Change les Noyaux jaunes en rouge et les Noyaux noirs en Noyaux de soin.
+1400091	Pendant 3 tours, contre les dégâts avec une force jaune.
+1400092	Change les Noyaux jaunes en bleu et les Noyaux noirs en Noyaux de soin.
+1400094	1,5x ATQ pour les ZM de force bleue pendant 1 tour.
+1400095	Réduit la défense de tous les ennemis.
+1400096	Inflige des dégâts de force jaune correspondant à 30x l'ATQ du ZM.
+1400097	Inflige de lourds dégâts de force bleue.
+1400098	Inflige des dégâts de force bleue correspondant à 5x l'ATQ du ZM.
+1400099	Ralentit le rythme d'ATQ de l'ennemi.
+1400100	Arrête le temps pendant 6 secondes pour aligner les Noyaux.
+1400101	Change les Noyaux jaunes en vert et les Noyaux de soin en noir.
+1400102	Change tous les noyaux en Noyaux de soin.
+1400103	Inflige des dégâts de force verte correspondant à 40x l'ATQ du ZM.
+1400104	Inflige des dégâts de force rouge correspondant à 40x l'ATQ du ZM.
+1400105	Retire 35% des PV actuels de l'ennemi.
+1400106	Inflige des dégâts de force bleue correspondant à 40x l'ATQ du ZM.
+1400107	Inflige des dégâts de force noire correspondant à 40x l'ATQ du ZM.
+1400108	Inflige des dégâts de force jaune correspondant à 40x l'ATQ du ZM.
+1400109	Inflige des dégâts conséquents de force jaune.
+1400110	Inflige des dégâts de force jaune correspondant à 5x l'ATQ du ZM.
+1400111	Inflige des dégâts très lourds de force jaune aux ennemis de force noire.
+1400112	Réduit très fortement la défense de tous les ennemis.
+1400113	Inflige des dégâts conséquents de force bleue.
+1400114	Inflige des dégâts de force bleue correspondant à 5x l'ATQ du ZM.
+1400115	Force bleue de 30x l'ATQ du ZM à un ennemi.
+1400116	Change les Noyaux noirs en Noyaux bleus.
+1400117	Les dégâts jaunes sont annulés pendant une courte période.
+1400118	Pendant 5 tours, contre tous les dégâts avec une force noire.
+1400119	1,5x ATQ pour les ZM de force noire pendant 1 tour.
+1400120	Inflige des dégâts conséquents de force verte.
+1400121	Inflige des dégâts de force verte correspondant à 5x l'ATQ du ZM.
+1400122	Pendant 5 tours, contre tous les dégâts avec une force bleue.
+1400123	Change les Noyaux rouges en Noyaux noirs.
+1400124	Inflige des dégâts de 15x l'ATQ du ZM à un ennemi.
+1400125	Réduit fortement les dommages subis pendant une courte période.
+1400126	Inflige des dégâts de force rouge correspondant à 30x l'ATQ du ZM.
+1400127	Régénère tous les PV.
+1400128	Retire 30% des PV actuels de l'ennemi.
+1400129	Inflige de lourds dégâts de force noir basé sur le nombre de PV.
+1400130	Change l'emplacement du Noyau pendant 5 secondes.
+1400131	300x ATK en échange d'une réduction des PV à 1.
+1400132	Ralentit fortement le rythme d'ATQ de l'ennemi.
+1400133	Ralentit le rythme d'ATQ de l'ennemi.
+1400134	Inflige de faibles dégâts de force verte.
+1400135	Inflige des dégâts de force verte correspondant à 3x l'ATQ du ZM.
+1400136	Change les Noyaux bleus en Noyaux verts.
+1400137	Inflige d'énormes dégâts à un ennemi de force jaune.
+1400138	Inflige des dégâts de force noire correspondant à 5x l'ATQ du ZM.
+1400139	1,5x ATQ pour les ZM de force verte pendant 1 tour.
+1400140	Inflige des dommages aléatoires entre 1 et 50x l'ATQ du ZM.
+1400141	Pendant 1 tour, la DÉF de tous les ennemis tombe à 0.
+1400142	1,5x ATQ pour les ZM de force verte pendant 1 tour.
+1400143	Subit deux fois moins de dégâts pendant une courte période.
+1400144	Change l'emplacement du Noyau pendant 8 secondes.
+1400145	Inflige des dégâts de force jaune correspondant à 40x l'ATQ du ZM.
+1400146	Régénère 300 PV.
+1400147	Régénère 2500 PV.
+1400148	Inflige de lourds dégâts de force noire.
+1400149	Inflige des dégâts conséquents de force noire.
+1400150	Inflige des dégâts de force noire correspondant à 5x l'ATQ du ZM.
+1400151	Inflige de lourds dégâts de force noire.
+1400152	Inflige de légers dégâts de force bleue à tous les ennemis.
+1400153	Inflige des dégâts de force bleue correspondant à 3x l'ATQ du ZM.
+1400154	Régénère un nombre de PV égal à 10x la RCP du ZM.
+1400155	Régénère 2000 PV.
+1400156	Inflige 8000 dégâts fixes à tous les ennemis.
+1400157	Inflige 8000 dégâts fixes à tous les ennemis.
+1400158	Inflige d'énormes dégâts de force verte.
+1400159	Inflige des dégâts conséquents de force rouge.
+1400160	Inflige des dégâts de force rouge correspondant à 5x l'ATQ du ZM.
+1400161	Inflige 900 dégâts fixes à tous les ennemis.
+1400162	Les dégâts de force verte sont annulés pendant une courte période.
+1400163	Inflige des dégâts de 10x l'ATQ du ZM à un ennemi.
+1400164	Change les Noyaux verts en Noyaux jaunes.
+1400165	Inflige des dégâts considérables de force bleue aux ennemis de force verte.
+1400166	Inflige des dégâts très lourds de force bleue aux ennemis de force rouge.
+1400167	Inflige de lourds dégâts de force jaune.
+1400168	Inflige des dégâts de force jaune correspondant à 5x l'ATQ du ZM.
+1400169	Inflige de très lourds dégâts de force jaune.
+1400170	Inflige de faibles dégâts de force jaune.
+1400171	Inflige des dégâts de force jaune correspondant à 3x l'ATQ du ZM.
+1400172	Force verte de 30x l'ATQ du ZM à un ennemi.
+1400173	Inflige de lourds dégâts de force verte.
+1400174	Force rouge de 30x l'ATQ du ZM à un ennemi.
+1400175	ATQ super puissante de force rouge sur les ennemis de force verte.
+1400176	Inflige des dégâts de force rouge correspondant à 5x l'ATQ du ZM.
+1400177	Très lourds dégâts de force rouge aux ennemis de force verte.
+1400178	Inflige de lourds dégâts de force noire.
+1400179	Inflige des dégâts de force noire correspondant à 20x l'ATK du ZM.
+1400180	Inflige de lourds dégâts de force jaune.
+1400181	Inflige des dégâts de force jaune correspondant à 20x l'ATQ du ZM.
+1400182	1,5x pour les ZM de force rouge pendant 1 tour.
+1400183	Inflige des dégâts de force rouge correspondant à 30x l'ATQ du ZM.
+1400184	Régénère 500 PV.
+1400185	Change les Noyaux jaunes en Noyaux rouges.
+1400186	Force bleue de 2x l'ATQ du ZM de force bleue sur tous les ennemis.
+1400187	Inocule le virus hydre à tous les ennemis.
+1400188	Inflige de faibles dégâts de force rouge.
+1400189	Inflige des dégâts de force rouge correspondant à 3x l'ATQ du ZM.
+1400190	Régénère un nombre de PV égal à 5x la RCP du ZM.
+1400191	Inflige 900 dégâts fixes à tous les ennemis.
+1400192	Change les Noyaux jaunes en noir.
+1400193	Change les Noyaux jaunes en noir.
+1400194	1,5x pour les ZM de force rouge pendant 1 tour.
+1400195	Change les Noyaux verts et de soin en Noyaux bleus.
+1400196	Fait monter la défense à 3000 pendant 3 tours.
+1400197	2x aux ZM de type physique pendant 1 tour.
+1400198	Pendant 3 tours, contre tous les dégâts avec une force noire.
+1400199	Inflige des dégâts de force noire correspondant à 5x le total des PV de l'escouade.
+1400200	Force bleue de 2,5x l'ATQ du ZM de force bleue sur tous les ennemis.
+1410000	Retire 20% des PV actuels de l'ennemi.
+1410001	Réduit fortement les dommages infligés par le ZM ennemi.
+1410002	2,5x ATQ si 5 forces ou plus sont utilisées.
+1410003	Inflige des dégâts de force bleue de 10x l'ATQ du vaisseau.
+1410004	Régénère 25% des PV.
+1410005	Inflige des dégâts de force bleue de 25x l'ATQ du vaisseau.
+1410006	Régénère 30% des PV.
+1410007	Réduit la défense de tous les ennemis.
+1410008	Réduit les comptes de tours de capacité de tous les ZM de 1.
+1410009	Retire 10% des PV actuels de l'ennemi.
+1410010	1.5x ATK to Zeta Drive type ZMs for 1 turn.
+1410011	Inflige 4000 dégâts fixes à tous les ennemis.
+1410012	Régénère 35% des PV.
+1410013	Réduit les dommages infligés par le ZM ennemi.
+1410014	Réduit les comptes de tours de capacité de tous les ZM de 2.
+1410015	Dégâts infligés par ZM ennemi divisés par deux.
+1410016	Réactualise tout le tableau.
+1410017	Pendant 1 tour, 2x ATQ à partir de 10 combos.
+1410018	Ralentit le rythme d'ATQ de l'ennemi.
+1410019	Dégâts infligés par ZM ennemi divisés par deux pendant une période.
+1410020	Régénère 40% des PV.
+1500000	0
+1500010	Lunaire
+1500011	Entrée lunaire
+1500012	Entrepôt de stockage lunaire
+1500013	Camp de base lunaire
+1500020	Mars
+1500021	Mars CC
+1500022	Deimos
+1500023	Phobos
+1500030	Neptune
+1500031	Triton
+1500032	Protéus
+1500033	Néréide
+1500040	Jupiter
+1500041	Métis
+1500042	Io
+1500043	Europe
+1500050	Saturne
+1500051	Mimas
+1500052	Encéladus
+1500053	Téthys
+1500060	Uranus
+1500061	Miranda
+1500062	Ariel
+1500063	Umbriel
+1500070	Pluton
+1500071	Charon
+1500072	Nix
+1500073	Hydre
+1500080	Draco
+1500081	Thuban
+1500082	Eltanin
+1500083	Abell 2218
+1500084	Nébuleuse de l'Oeil de chat
+1500085	Rastaban
+1500090	Canis Minor
+1500091	Procyon A
+1500092	Procyon B
+1500093	Elgomaisa
+1500094	Algomeysa
+1500095	Antécanis
+1500100	Centaure
+1500101	Centauri α
+1500102	Centauri α A
+1500103	Centauri α B
+1500104	Centauri α Bb
+1500105	Proxima Centauri
+1500110	Orion
+1500111	Rigel
+1500112	Mintaka
+1500113	Meissa
+1500114	Bellatrix
+1500115	Bételgeuse
+1500120	Céphéus
+1500121	Alderamin
+1500122	Alfirk
+1500123	Er Rai
+1500124	Gamet
+1500125	Kirdah
+1500130	Cygnus
+1500131	Deneb
+1500132	Albireo
+1500133	Bessel
+1500134	Sadr
+1500135	Gienah
+1500140	Apus
+1500141	Apus Yota
+1500142	Apus Kapa I
+1500143	Apus Kapa II
+1500144	Apus Seta
+1500145	Apus  NO
+1500150	Delphinus
+1500151	Sualocin
+1500152	Rotanev
+1500153	Palermo
+1500154	Deneb Dulfim
+1500155	Mira
+1500160	Caméléon
+1500161	Mamajek 1
+1500162	Caméléon
+1500163	Caméléon
+1500164	Caméléon
+1500165	Caméléon
+1500170	Vierge
+1500171	Virginis
+1500172	Porrima
+1500173	Auva
+1500174	Vindemiatrix
+1500175	Heze
+1500180	Corvus
+1500181	Alkes
+1500182	Gienah
+1500183	Algorab
+1500184	Corvus TT
+1500185	Corvus R
+1500190	Puppis
+1500191	Puppis K1
+1500192	Puppis K2
+1500193	Messier 46
+1500194	Messier 47
+1500195	Naus
+1500200	Fornax
+1500201	Fornax Beta
+1500202	Fornax AI
+1500203	Fornax Loh
+1500204	Fornax Sigma
+1500205	Fornax Tau
+1500210	Scorpius
+1500211	Antarès
+1500212	Graffias
+1500213	Sargas
+1500214	Jabbah
+1500215	Lesath
+1500220	Lupus
+1500221	Lupi
+1500222	Ke Kouan
+1500223	GQ
+1500224	TR-3
+1500225	TR-3b
+1500230	Opiuchus
+1500231	Rasalhage
+1500232	Chele
+1500233	Muliphen
+1500234	Yed Prior
+1500235	Marfik
+1500240	Phénix
+1500241	Ankaa
+1500242	Phénix 120
+1500243	Phénix Mu
+1500244	Phénix Loh
+1500245	Phénix Zeta
+1500250	Aquarius
+1500251	Sadalmelik
+1500252	Sadalsuud
+1500253	Sadachbia
+1500254	Skat
+1500255	Albali
+1500260	Léo
+1500261	Regulus
+1500262	Denebola
+1500263	Algieba
+1500264	Zosma
+1500265	Rasalas
+1500270	Petite ourse
+1500271	Polaris
+1500272	Kochab
+1500273	Calvera
+1500274	Pherkad
+1500275	Petite ourse RR
+1500280	Cassiopée
+1500281	Cassiopée
+1500282	Ruchbar
+1500283	Schedar
+1500284	Caph
+1500285	Marfak
+1500290	Pégase
+1500291	Scheat
+1500292	Enif
+1500293	Algenib
+1500294	Matar
+1500295	Markab
+1500300	Aquila
+1500301	Altaïr
+1500302	Parallaxe
+1500303	Alshain
+1500304	Tarazed
+1500305	QS
+1500310	Grande ourse
+1500311	Phecda
+1500312	Nekkar
+1500313	Megrez
+1500314	Alcor
+1500315	Mizar
+1500320	Amas de l'Hydre
+1500321	Alphard
+1500322	Gamma de l'Hydre
+1500323	Mu de l'Hydre
+1500324	Epsilon de l'Hydre
+1500325	Lambda de l'Hydre
+1500330	Eridanus
+1500331	Achemar
+1500332	Cursa
+1500333	Zaurac
+1500334	Keid
+1500335	Azha
+1500340	Herculis
+1500341	Ras Algethi
+1500342	Kornephoros
+1500343	Sarin
+1500344	Maasym
+1500345	Cujam
+1500350	Cancer
+1500351	Acubens
+1500352	Al Tarf
+1500353	Manger
+1500354	Praesepe
+1500355	Ruche
+1500360	Persée
+1500361	Mirfak
+1500362	Algol
+1500363	Atik
+1500364	Menkib
+1500365	Ati
+1501010	Percuteur
+1501011	Briseur d'armure (novice)
+1501012	Briseur d'armure (int)
+1501013	Briseur d'armure (expert)
+1501070	Ami extra-terrestre
+1501071	Salut ! KOON !
+1501120	Advent Dea!
+1501121	Nouvelle lune
+1501130	Enragé
+1501131	Double héros
+1501160	Andromède I
+1501161	M-31 (Novice)
+1501162	M-31 (Int)
+1501163	M-31 (Expert)
+1501170	Andromède II
+1501171	M-32 (Novice)
+1501172	M-32 (Int)
+1501173	M-32 (Expert)
+1501180	Andromède III
+1501181	M-110 (Novice)
+1501182	M-110 (Int)
+1501183	M-110 (Expert)
+1501190	Andromède IV
+1501191	NGC 147 (Novice)
+1501192	NGC 147 (Int)
+1501193	NGC 147 (Expert)
+1501250	Galaxie Bandit [Mardi]
+1501251	Antéras rouge (expert)
+1501252	Antéras bleu (expert)
+1501253	Antéras vert (expert)
+1501254	Aurora Anteras (maître)
+1501260	Galaxie Persona [Mercredi]
+1501261	Regulus (Int)
+1501262	Mystic Regulus (Expert)
+1501270	Galaxie Noyau [Jeudi]
+1501271	Brahe
+1501280	Galaxie Anima [Vendredi]
+1501281	Sirius (Int)
+1501282	Double Sirius (Expert)
+1501290	Ruée vers l'or! [Week-end]
+1501291	Vide (novice)
+1501292	Vide (int)
+1501293	Vide (expert)
+1501294	Vide (maître)
+1501350	[Alerte] Force du métal Advent!
+1501351	Dans le trou de ver Nott !
+1501360	[Alerte] Force du soleil levant Advent!
+1501361	Dans le trou de ver Balder !
+1501370	[Alerte] Force rouge Advent!
+1501371	Dans le trou de ver Fenrir !
+1501380	[Alerte] Force bleue Advent!
+1501381	Dans le trou de ver Ran !
+1501390	[Alerte] Force verte Advent!
+1501391	Dans le trou de ver Nanna!
+1501410	Force ultra-sombre Advent!
+1501411	Dans le trou noir !
+1501420	Arme ultime de Fenrir
+1501421	Arme de feu infernal (int)
+1501422	Arme de feu infernal (expert)
+1501423	Arme de feu infernal (maître)
+1501430	Arme ultime de Ran
+1501431	Arme absolue (int)
+1501432	Arme absolue (expert)
+1501433	Arme absolue (maître)
+1501440	Arme ultime de Nanna
+1501441	Indestructible (int)
+1501442	Indestructible (expert)
+1501443	Indestructible (maître)
+1501450	Arme ultime de Balder
+1501451	Invitation glorieuse (int)
+1501452	Invitation glorieuse (expert)
+1501453	Invitation glorieuse (maître)
+1501460	Arme ultime de Nott
+1501461	Dans le piège infernal (int)
+1501462	Dans le piège infernal (expert)
+1501463	Dans le piège infernal (maître)
+1501470	Boucle de Bernard
+1501471	Dans l'obscurité (novice)
+1501472	Dans l'obscurité (expert)
+1501473	Dans l'obscurité (novice)
+1501490	Andromède V
+1501491	M99 (Novice)
+1501492	M99 (Int)
+1501493	M99 (Expert)
+1502010	Opération Félix
+1502011	Amalthéa
+1502012	Himalia
+1502013	Thèbes
+1502014	Elara
+1502015	Pasiphae
+1502020	Opération Lion de mer
+1502021	Carme
+1502022	Métis
+1502023	Sinope
+1502024	Lysithée
+1502025	Anake
+1502030	Opération Kathrin
+1502031	Themisto
+1502032	Léda
+1502033	Carpo
+1502034	Euporie
+1502035	Thelxinoe
+1502040	Opération Greif
+1502041	Euanthe
+1502042	Helike
+1502043	Orthosie
+1502044	Iocaste
+1502045	Praxidike
+1502050	Opération Bernhard
+1502051	Ananke
+1502052	Thyone
+1502053	Hermippe
+1502054	Mneme
+1502055	Harpalyke
+1502060	Opération aérienne
+1502061	Herse
+1502062	Aitne
+1502063	Kale
+1502064	Taygete
+1502065	Chaldene
+1509010	Début de l'exploration I
+1509011	Règles de base
+1509020	Début de l'exploration II
+1509021	Ennemi et capsule
+1509030	Début de l'exploration III
+1509031	Attaque de masse
+1509040	Début de l'exploration IV
+1509041	Forces
+1509050	Début de l'exploration V
+1509051	Utilisation des capacités
+1600000	1610000 : 타이틀 1620000: 타이틀 버튼 1630000: 공지 텍스트
+1610000	Épisode
+1610001	Code rouge
+1610002	Opération
+1610003	 
+1610004	ZM
+1610005	Magasin
+1610006	Capsule
+1610007	Ami
+1610008	ETC
+1610009	 
+1610010	Commencer la mission
+1610011	Modifier l'escouade
+1610012	Fusion d'amélioration
+1610013	Évo. Fusion
+1610014	Vendre des ZM
+1610015	Hangar
+1610016	Sélectionner des ZM
+1610017	Magasin de gemmes
+1610018	 
+1610019	Aide
+1610020	Aider_enfant
+1610021	Combat
+1610022	Liste d'amis
+1610023	Commencer le combat
+1610024	Sélectionner un ami
+1610025	Commencer le combat
+1610026	Sélectionner un auxiliaire
+1610027	Sélectionner un auxiliaire
+1610028	Arène de combat
+1610029	Recherche d'ID
+1610030	Courrier / invitation d'ami
+1610031	Envoyer un message
+1610032	Liste des capitaines
+1610033	Mission accomplie
+1610034	Ponton du vaisseau de combat
+1610035	Capsule rare
+1610036	Utiliser une gemme
+1610037	Capsule d'aide
+1610038	Boîte ZM
+1610039	Agrandir le hangar
+1610040	Agrandir la liste d'amis
+1610041	Récupérer de l'énergie
+1610042	Nouvelles récentes
+1610043	Support
+1610044	Transfert des données du jeu
+1610046	Saisir le coupon
+1620000	Code rouge
+1620001	Opération
+1620002	Épisode
+1620003	 
+1620004	 
+1620005	 
+1620006	 
+1620007	 
+1620008	 
+1620009	 
+1620010	 
+1620011	Reset
+1620012	Change
+1620013	Change
+1620014	Change
+1620015	Change
+1620016	Change
+1620017	 
+1620018	 
+1620019	 
+1620020	 
+1620021	 
+1620022	Change
+1620023	 
+1620024	Change
+1620025	 
+1620026	Change
+1620027	Change
+1620028	 
+1620029	 
+1620030	 
+1620031	Change
+1620032	 
+1620033	 
+1620034	 
+1620035	 
+1620036	 
+1620037	 
+1620038	 
+1620039	 
+1620040	 
+1620041	 
+1630000	Veuillez sélectionner la mission à effectuer.
+1630001	Effectuer la mission Code rouge, y compris [FF0000]le donjon à temps limité.[FFFFFF]
+1630002	Effectuer la mission Opération pour les joueurs de rang moyen à élevé.
+1630003	Sélectionnez une mission à effectuer.
+1630004	Modifier votre escouade, fusionner ou vendre des ZM.
+1630005	Achetez des gemmes, récupérez de l'énergie et augmentez la capacité de votre hangar.
+1630006	Sélectionnez la machine à capsules que vous voulez utiliser.
+1630007	Recherchez des amis ou gérez votre liste d'amis.
+1630008	Vérifiez les options du jeu, lisez le manuel ZM et consultez les [FF0000]dernières nouvelles.[FFFFFF]
+1630009	 
+1630010	C'est votre dernière chance de vérifier la configuration de votre escouade avant le début de la mission. Si tout est en ordre, appuyez sur « Enter » pour commencer ! [FF0000]Vous pouvez changer d'équipe en faisant glisser l'écran vers la gauche et la droite.[FFFFFF]
+1630011	Toucher un ZM pour le remplacer par un autre. Toucher un ZM et maintenir enfoncé pour afficher ses caractéristiques.
+1630012	Sélectionnez le ZM que vous voulez améliorer. Toucher un ZM et maintenir enfoncé pour afficher ses caractéristiques.
+1630013	Les ZM peuvent évoluer pour devenir plus puissants. Toucher un ZM et maintenir enfoncé pour afficher ses caractéristiques.
+1630014	Gagnez de l'Or en vendant jusque 10 ZM à la fois. Toucher un ZM et maintenir enfoncé pour afficher ses caractéristiques.
+1630015	Afficher les ZM en votre possession. Les ZM peuvent être verrouillés en les ajoutant à vos favoris.
+1630016	Veuillez sélectionner les ZM.
+1630017	Vous pouvez acheter des gemmes. Si vous êtes mineur, demandez l'autorisation à un parent ou un tuteur avant l'achat de gemmes.
+1630018	 
+1630019	 
+1630020	 
+1630021	Profitez du [FF0000]JCJ[FFFFFF] avec vos amis et d'autres joueurs !
+1630022	Ajouter des amis à vos favoris ou les retirer de votre liste d'amis.
+1630023	C'est votre dernière chance de vérifier la configuration de votre escouade avant le combat. Si tout est en ordre, appuyez sur « Enter » pour commencer ! [FF0000]Vous pouvez changer d'équipe en faisant glisser l'écran vers la gauche et la droite.[FFFFFF]
+1630024	Veuillez sélectionner un adversaire.
+1630025	C'est votre dernière chance de vérifier la configuration de votre escouade avant le combat. Si tout est en ordre, appuyez sur « Enter » pour commencer ! [FF0000]Vous pouvez changer d'équipe en faisant glisser l'écran vers la gauche et la droite.[FFFFFF]
+1630026	Sélectionner un coéquipier.
+1630027	Sélectionner un coéquipier pour vous accompagner au JcJ.
+1630028	A
+1630029	Recherchez quelqu'un à l'aide de son ID puis envoyez-lui une invitation d'amitié.
+1630030	Acceptez une invitation d'amitié pour devenir ami avec ce joueur. Il sera alors ajouté à votre liste d'amis.
+1630031	Vous pouvez envoyer des messages à vos amis.
+1630032	Vous pouvez consulter les informations, sélectionner et engager un capitaine avec des gemmes.
+1630033	 
+1630034	Vous pouvez consulter les informations et sélectionner le vaisseau de combat.
+1630035	 
+1630036	 
+1630037	 
+1630038	Vous pouvez consulter les informations des ZM acquis et rencontrés.
+1630039	 
+1630040	 
+1630041	 
+1630042	Vous pouvez consulter le site, le blog et la page Facebook officiels.
+1630043	Cliquez sur ce lien pour accéder à la page de support technique et voir votre mot de passe.
+1630044	Vous autorisez le transfert de données de jeu à copier votre compte sur d'autres appareils.
+1630045	Voici les ZM édition limitée. Ne manquez pas l'occasion de vous les procurer !
+1630046	Saisir un code de coupon valide pour recevoir le prix.
+1700000	1710000: 함장 이름 // 1720000: 스킬 이름  //  1730000: 소속
+1710001	Mai Lynn
+1710002	Irène Becca
+1710003	Ellis Flinz
+1710004	Jennifer Taylor
+1710005	Alvin Kenes
+1720001	[00ffff]Commandement I[ffffff]
+1720002	[00ffff]Commandement II[ffffff]
+1720003	[00ffff]Commandement III[ffffff]
+1720004	[00ffff]Commandement IV[ffffff]
+1720005	[00ffff]Commandement V[ffffff]
+1730001	NEA
+1730002	LIS
+1730003	LUCA
+1730004	LUCA
+1730005	NEA
+1800000	Suivez la flèche pour modifier votre escouade.
+1810001	Bienvenue dans LineZeta.
+1810004	Des ZM ennemis sont apparus.\nAlignez les Noyaux pour vaincre les ennemis.
+1810005	Voici l'or que vous avez gagné pendant votre exploration.
+1810006	Voici le bouton MENU.\nTouchez ce bouton pour mettre le jeu en pause et afficher le menu !
+1810007	Le chronomètre s'active quand vous\ncommencez à aligner les Noyaux.\n\nAlignez autant de noyaux que possible\navant la fin du chronomètre.
+1810008	Suivez la flèche pour aligner les Noyaux.
+1810011	Incroyable !\n\nVous ne recevez qu'UN numéro de page en plus pour les séries de combos.
+1810013	Avancez pour terminer l'exploration.
+1810016	Vous avez terminé l'épisode d'exploration.\n\nVous recevrez une gemme chaque fois que vous finirez d'explorer une mission.
+1820001	Passez au prochain épisode.\n\nVeuillez sélectionner une mission.
+1820004	Vous pouvez demander aux autres explorateurs de vous prêter un ZM qui vous servira de coéquipier !
+1820009	Le nombre sous le ZM ennemi indique le nombre de tours restants avant qu'il ne lance une attaque.
+1820010	Suivez la flèche pour aligner les Noyaux.
+1820014	Avez-vous remarqué que le nombre a baissé ?\n\nLes ZM ennemis passent à l'attaque quand leur tour atteint 0.
+1820015	Suivez la flèche pour aligner les Noyaux.
+1820020	L'ennemi vous a infligé des dégâts.\n\nVous pouvez effectuer des réparations en alignant les Noyaux de réparation.\nSuivez la flèche pour aligner les Noyaux de réparation.
+1820024	Les PV ont été complètement régénérés.\n\nSI vos PV atteignent 0, votre exploration échouera. Gardez toujours un oeil sur votre barre de PV.\n\nAvancez pour terminer l'exploration.
+1820027	Les PV ont été complètement régénérés.\n\nSI vos PV atteignent 0, votre exploration échouera. Gardez toujours un oeil sur votre barre de PV.\n\nAvancez pour terminer l'exploration.
+1830001	Suivez la flèche pour modifier votre escouade.
+1830007	De nouveaux ZM ont été ajoutés à votre escouade.\nSuivez la flèche pour sélectionner un vaisseau de combat.
+1830012	Pour le moment, vous ne pouvez sélectionner que Hermès, mais vous pourrez choisir des vaisseaux de combats plus puissants au fur et à mesure que votre rang augmentera.
+1830020	Alignez cinq Noyaux ou plus pour activer l'attaque de masse.\n\nSuivez la flèche pour aligner les Noyaux.
+1830024	Ceci est une attaque de masse !\n\nDe plus, si vous alignez 5 Noyaux ou plus, ils se changeront en Noyaux spéciaux et fourniront du ZD, du carburant pour vaisseau de combat.\nSouvenez-vous qu'un certain nombre de Noyaux spéciaux est nécessaire pour utiliser la capacité du vaisseau de combat !
+1830025	Activer l'attaque de masse rend le combat plus facile lorsque vous faites face à plusieurs ennemis.\n\nAvancez pour terminer l'exploration.
+1840001	Continuez pour la fusion des améliorations !\n\nSuivez la flèche.
+1840004	Vous pouvez renforcer votre ZM en utilisant la fusion d'améliorations !\n\nÀ présent, fusionnons votre chef ZM.\n\nSélectionnez votre chef ZM.
+1840007	Vous avez besoin de ZM matériels pour renforcer votre ZM de base.\n\nSuivez la flèche pour sélectionner un ZM matériel.
+1840009	Choisissez le ZM que vous venez d'obtenir.
+1840012	Une fois le(s) ZM matériel(s) sélectionné(s), appuyez sur le bouton « Démarrer la fusion »!
+1840015	En gagnant de l'EXP, vos ZM pourront monter de niveau !\n\nDes ZM plus forts vous permettront d'explorer des épisodes plus difficiles !
+1840016	Veuillez suivre la flèche pour passer au prochain épisode.
+1840024	Chaque force a ses points forts et ses points faibles.\n[ff0000]Le rouge[ffffff] est plus fort contre [4169e1]le bleu[ffffff] , [4169e1]le bleu[ffffff] est plus fort contre [00ff00]le vert[ffffff], [00ff00]le vert[ffffff] est plus fort contre [ff0000]le rouge[ffffff].\n[ffff00]Le jaune[ffffff] et [ba55d3]le noir[ffffff] sont plus forts l'un contre l'autre.
+1840025	Avancez pour terminer l'exploration.
+1850007	Voyons comment utiliser les capacités !\n\nCertains ZM possèdent des capacités puissantes !
+1850008	Si vous alignez les Noyaux pendant un certain nombre de tours, l'icône d'un ZM se mettra\nà clignoter.\nC'est le signe qu'il est temps d'utiliser sa capacité !\n\nTouchez votre chef ZM pour utiliser sa capacité !
+1850012	Voilà comment utiliser la capacité de votre ZM !\nChaque ZM dispose de nombreuses capacités différentes.\nTâchez de toutes les utiliser !\n\nAvancez pour terminer l'exploration.
+1860001	Les gemmes ont de multiples usages dans LineZeta.
+1860002	Pour commencer, essayez d'acheter une Capsule rare avec les gemmes que vous avez obtenues.
+1860007	Félicitations !\n\nVous avez reçu un ZM RARE !\nAjoutez le ZM obtenu à votre escouade.
+1860008	Ce tutoriel de base de LineZeta est terminé.\nPour toute autre question,\nconsultez les menus [ETC] > [Aide].\n\nCommençons le périple pour trouver la planète pleine de Z !
+1900000	0
+1900001	Dysfonctionnement du Noyau
+1900002	Dysfonctionnement du Noyau
+1900003	Dysfonctionnement du Noyau
+1900004	Dysfonctionnement du Noyau
+1900005	Dysfonctionnement du Noyau
+1900006	Dysfonctionnement du Noyau
+1900007	EMP rouge
+1900008	EMP bleu
+1900009	EMP vert
+1900010	EMP jaune
+1900011	EMP noir
+1900012	Double attaque
+1900013	Double fusil
+1900014	Pulsation noire
+1900015	Charge d'énergie
+1900016	Réparation
+1900017	Réparation complète
+1900018	Drainage de Noyau rouge
+1900019	Drainage de Noyau bleu
+1900020	Drainage de Noyau vert
+1900021	Drainage de Noyau jaune
+1900022	Drainage de Noyau noir
+1900023	Drainage de Noyau de réparation
+1900024	Double EMP
+1900025	Attaque EMP
+1900026	Écran noir
+1900027	Champ neutre
+3003000	0
+3003100	Armure Madchen
+3003101	ZM édition limitée avec armure Madchen garantis !
+281	[ffd700]Représenter le ZM[ffffff]
+618	Rareté
+619	Force sub.
+620	Type sub.
+3012	Aimer sur Facebook
+3013	Voulez-vous accéder à la page Facebook de LINEZETA ? 'Aimez' la page Facebook de LINEZETA pour recevoir 1 gemme.
+3014	Suivre sur Twitter
+3015	Voulez-vous accéder à la page Twitter de LINEZETA ? 'Suivez' la page Twitter de LINEZETA pour recevoir 1 gemme.
+9206	https://www.facebook.com/LINEZETA
+9207	https://Twitter.com/LINEZETA_World
+9507	 \n1 gemme a été ajoutée à votre compte.\n
+9700	★★Premier achat au magasin T★★\nMerci de jouer à LINEZETA.\nContinuez à suivre LINEZETA de près, nous ferons de notre mieux pour vous assurer une meilleure expérience de jeu.\nComme cadeau pour votre premier achat au magasin T, un ZM KOON a été envoyé sur votre compte.\nAppuyez sur [OK] ou sur le bouton [Delete] pour recevoir votre récompense.\n
+9701	 \nLe ZM a bien été ajouté à votre compte.\n
+310007	Aimer sur Facebook
+310008	Suivre sur Twitter
+1501140	Advent Deus!
+1501141	Guerre de l'éclipse
+1501500	Force ultra-rouge Advent!
+1501501	Dans le trou rouge !
+1501510	Force ultra-bleue Advent!
+1501511	Dans le trou bleu !
+1501520	Force ultra-verte Advent!
+1501521	Dans le trou vert !
+1501530	Force ultra-dorée Advent!
+1501531	Dans le trou blanc !
+1501540	Planète non identifiée
+1501541	Exploration de boxeur (int)
+1501542	Exploration de boxeur (expert)
+1501543	Exploration de boxeur (maître)
+1900028	Annuleur
+1900029	Champ de double drainage
+1900030	Double plasma
+1900031	Fusil à pulsation chargé
+198	Manuel ZM
+30000	Récompense attribuée
+30001	Récompense entièrement attribuée à un compte.
+30002	Récompense obtenue.
+30003	Impossible de recevoir la récompense du serveur.
+30004	Veuillez réaliser le succès d'abord.
+30005	Récompenses déjà reçues.
+30006	Succès pas encore accompli.
+30007	Pas d'informations de succès.
+30008	Veuillez remplir les conditions du succès d'abord.
+30009	Succès réalisé.
+30010	Obt. réc.
+30011	[00bfFf]En cours[ffffff]
+30012	[00ff00]Terminé[ffffff]
+30013	[ffff00]Recevoir les récompenses[ffffff]
+610005	Succès
+1610047	Succès
+1630047	Vous pouvez vérifier la progression et la récompense des succès et obtenir des récompense pour les succès obtenus.
+4000000	업적 제목
+4000001	Atteignez le rang 7 !
+4000002	Atteignez le rang 9 !
+4000003	Atteignez le rang 10 !
+4000004	Atteignez le rang 15 !
+4000005	Atteignez le rang 20 !
+4000006	Atteignez le rang 25 !
+4000007	Atteignez le rang 30 !
+4000008	Atteignez le rang 40 !
+4000009	Atteignez le rang 50 !
+4000010	Atteignez le rang 75 !
+4000011	Atteignez le rang 100 !
+4000012	Atteignez le rang 150 !
+4000013	Atteignez le rang 200 !
+4000014	1ère expansion hangar !
+4000015	2ème expansion hangar !
+4000016	50 places dans le hangar !
+4000017	100 places dans le hangar !
+4000018	150 places dans le hangar !
+4000019	200 places dans le hangar !
+4000020	250 places dans le hangar !
+4000021	300 places dans le hangar !
+4000022	Conquérez la Lune
+4000023	Conquérez la planète Pluton
+4000024	Conquérez la planète Cygnus
+4000025	Conquérez la planète Puppis
+4000026	Conquérez la planète Opiuchus
+4100000	업적 설명 텍스트
+4100001	Atteignez le rang utilisateur 7
+4100002	Atteignez le rang utilisateur 9
+4100003	Atteignez le rang utilisateur 10
+4100004	Atteignez le rang utilisateur 15
+4100005	Atteignez le rang utilisateur 20
+4100006	Atteignez le rang utilisateur 25
+4100007	Atteignez le rang utilisateur 30
+4100008	Atteignez le rang utilisateur 40
+4100009	Atteignez le rang utilisateur 50
+4100010	Atteignez le rang utilisateur 75
+4100011	Atteignez le rang utilisateur 100
+4100012	Atteignez le rang utilisateur 150
+4100013	Atteignez le rang utilisateur 200
+4100014	Augmentez le nombre de places du hangar jusqu'à 25
+4100015	Augmentez le nombre de places du hangar jusqu'à 30
+4100016	Augmentez le nombre de places du hangar jusqu'à 50
+4100017	Augmentez le nombre de places du hangar jusqu'à 100
+4100018	Augmentez le nombre de places du hangar jusqu'à 150
+4100019	Augmentez le nombre de places du hangar jusqu'à 200
+4100020	Augmentez le nombre de places du hangar jusqu'à 250
+4100021	Augmentez le nombre de places du hangar jusqu'à 300
+4100022	Accomplissez toutes les missions de la Lune
+4100023	Accomplissez toutes les missions de la planète Pluton
+4100024	Accomplissez toutes les missions de la planète Cygnus
+4100025	Accomplissez toutes les missions de la planète Puppis
+4100026	Accomplissez toutes les missions de la planète Opiuchus
+303	Erreur réseau
+304	Une erreur est survenue lors de la communication avec le serveur du jeu.\nVeuillez redémarrer LINEZETA après avoir complètement fermé l'application.
+621	Rang
+622	Dernière connexion
+1501150	Advent Hercule !
+1501151	Machine de guerre (enfer)
+1501152	Machine de guerre (extrême)
+1900032	Charge rapide
+1900033	Pluie de coups
+1900034	Quatre canons
+1900035	Armure blanche
+1900036	Champ de stase
+1900037	Double canon
+1900038	Deuxième pièces
+1900039	Forte pulsation
+4000027	Conquérez la planète Pégase
+4000028	Conquérez la planète Aquila
+4000029	Conquérez la planète Persée
+4000030	Nouvelle lune
+4000031	Double tueur
+4000032	Procurez-vous l'arme de feu infernal
+4000033	Procurez-vous l'arme absolue
+4000034	Indestructible
+4000035	Invitation du paradis
+4000036	Échappez-vous du piège
+4000037	Guerre de l'éclipse
+4000038	Trou noir !
+4000039	Trou rouge !
+4000040	Trou bleu !
+4000041	Trou vert !
+4000042	Trou blanc !
+4000043	Dieu de la guerre
+4000044	OVNI
+4000045	Chercheur d'or I
+4000046	Chercheur d'or II
+4000047	Chercheur d'or III
+4000048	Chercheur d'or IV
+4000049	Capsule d'aide I
+4000050	Capsule d'aide II
+4000051	Capsule d'aide III
+4000052	Capsule d'aide IV
+4000053	Capsule d'aide V
+4000054	Capsule d'aide VI
+4000055	Capsule rare I
+4000056	Capsule rare II
+4000057	Capsule rare III
+4000058	Capsule rare IV
+4000059	Capsule rare V
+4000060	Capsule rare VI
+4000061	Capsule rare VII
+4000062	Capsule rare VIII
+4000063	Capsule rare IX
+4000064	Capsule rare X
+4000065	Capsule rare XI
+4000066	Restez connecté pendant 2 jours
+4000067	Restez connecté pendant 15 jours
+4000068	Restez connecté pendant 30 jours
+4000069	Restez connecté pendant 45 jours
+4000070	Restez connecté pendant 60 jours
+4000071	Restez connecté pendant 100 jours
+4000072	Restez connecté pendant 150 jours
+4000073	Restez connecté pendant 200 jours
+4000074	Restez connecté pendant 300 jours
+4100027	Accomplissez toutes les missions de la planète Pégase
+4100028	Accomplissez toutes les missions de la planète Aquila
+4100029	Accomplissez toutes les missions de la planète Persée
+4100030	Terminez Dea Advent ! Mission
+4100031	Terminez la mission enragée
+4100032	Terminez la mission de l'arme ultime de Fenrir (maître)
+4100033	Terminez la mission de l'arme ultime de Ran (maître)
+4100034	Terminez la mission de l'arme ultime de Nanna (maître)
+4100035	Terminez la mission de l'arme ultime de Balder (maître)
+4100036	Terminez la mission de l'arme ultime de Nott (maître)
+4100037	Terminez Deus Advent ! Mission
+4100038	Terminez Trou noir ! Mission
+4100039	Terminez Trou rouge ! Mission
+4100040	Terminez Trou bleu ! Mission
+4100041	Terminez Trou vert ! Mission
+4100042	Terminez Trou blanc ! Mission
+4100043	Terminez Hercule Advent ! (Extrême) Mission
+4100044	Mission Planète claire non-identifiée (maître)
+4100045	Or 500 000
+4100046	Or 1 000 000
+4100047	Or 5 000 000
+4100048	Or 10 000 000
+4100049	Utilisez une capsule d'aide 1 fois
+4100050	Utilisez une capsule d'aide 5 fois
+4100051	Utilisez une capsule d'aide 50 fois
+4100052	Utilisez une capsule d'aide 100 fois
+4100053	Utilisez une capsule d'aide 500 fois
+4100054	Utilisez une capsule d'aide 1000 fois
+4100055	Utilisez une capsule rare 2 fois
+4100056	Utilisez une capsule rare 5 fois
+4100057	Utilisez une capsule rare 10 fois
+4100058	Utilisez une capsule rare 20 fois
+4100059	Utilisez une capsule rare 35 fois
+4100060	Utilisez une capsule rare 50 fois
+4100061	Utilisez une capsule rare 75 fois
+4100062	Utilisez une capsule rare 100 fois
+4100063	Utilisez une capsule rare 200 fois
+4100064	Utilisez une capsule rare 500 fois
+4100065	Utilisez une capsule rare 1 000 fois
+4100066	Restez connecté pendant 2 jours
+4100067	Restez connecté pendant 15 jours
+4100068	Restez connecté pendant 30 jours
+4100069	Restez connecté pendant 45 jours
+4100070	Restez connecté pendant 60 jours
+4100071	Restez connecté pendant 100 jours
+4100072	Restez connecté pendant 150 jours
+4100073	Restez connecté pendant 200 jours
+4100074	Restez connecté pendant 300 jours
+11005	 
+11006	 
+131	Capsule Shooting-Star
+132	Acquisition de ★6 ou ★7 Empress ZM garantie!
+133	1 Jouer : 1 Ticket Shooting-Star
+134	Tickets Shooting-Star possédés : {0}
+135	{0} Les capsules peuvent être achetées.
+136	Tickets Shooting-Star insuffisants.
+305	 
+830	UID : {0}
+831	Mot de passe : {0}
+9300	Bonus d'événement
+9301	Le bonus d'événement a été envoyé sur votre compte.
+410003	[ff00ff]Capsule Shooting-Star[ffffff]
+510001	Inviter des amis
+1610048	Capsule Shooting-Star
+1630048	Machine à capsules spéciale pour obtenir des ZM spéciaux consommant un ticket Shooting-Star.
+1109000	Rouge - amélioration de capacité
+1109001	Bleu - amélioration de capacité
+1109002	Vert - amélioration de capacité
+1109003	Jaune - amélioration de capacité
+1109004	Noir - amélioration de capacité
+1109005	Z - amélioration de capacité
+1209000	Améliore la capacité du ZM de force rouge avec une certaine probabilité
+1209001	Améliore la capacité du ZM de force bleue avec une certaine probabilité
+1209002	Améliore la capacité du ZM de force verte avec une certaine probabilité
+1209003	Améliore la capacité du ZM de force jaune avec une certaine probabilité
+1209004	Améliore la capacité du ZM de force noire avec une certaine probabilité
+1209005	Améliore la capacité de tous les ZM de force avec une certaine probabilité
+1300201	Explosion Gatling
+1300202	Ailes de déesse
+1300203	Fusion émeraude
+1300204	Super plasma
+1300205	Brouillard viral
+1400201	Inflige des dégâts de force rouge correspondant à 40x l'ATQ du ZM.
+1400202	Rétablit la moitié de la totalité des PV.
+1400203	Change les Noyaux bleus en vert et les Noyaux noirs en Noyaux de soin.
+1400204	2x ATQ pour les ZM de force jaune pendant 1 tour.
+1400205	Inocule le brouillard viral à tous les ennemis.
+10000001	ATQ
+10000002	PV
+10000003	REG
+10000004	DÉF
+10000100	+ {1:0.0}x à {0} pour chaque membre de l'escouade
+10000101	{0} Panoplies
+12010000	Spécial C.O.V.
+12010001	Spécial C.O.V.
+12010002	Spécial C.O.V.
+12010003	Spécial C.O.V.
+12010004	Spécial C.O.V.
+13010000	x2 à toutes les attaques.\nLa capacité spéciale sera déverrouillée si C.O.V. fait partie de l'escouade.
+13010001	x2 à toutes les attaques.\nLa capacité spéciale sera déverrouillée si C.O.V. fait partie de l'escouade.
+13010002	x2 à toutes les attaques.\nLa capacité spéciale sera déverrouillée si C.O.V. fait partie de l'escouade.
+13010003	x2 à toutes les attaques.\nLa capacité spéciale sera déverrouillée si C.O.V. fait partie de l'escouade.
+13010004	x2 à toutes les attaques.\nLa capacité spéciale sera déverrouillée si C.O.V. fait partie de l'escouade.
+30014	{0} ! Succès réalisé !
+1017	Amélioration de capacité
+9510	 
+306	 
+307	※Avertissement※\nSI votre pseudo contient des mots prohibés, ils seront remplacés par des ***.\n\nVoulez-vous continuer avec votre pseudo actuel ?
+10000102	, + {1:0.0}x à {0}
+10000103	Opt. de panoplie
+1501550	Guerrier abandonné
+1501551	Guerrier abandonné (extrême)
+1501560	Six ailes
+1501561	Six ailes (extrême)
+1501570	Chasseur de champ de bataille
+1501571	Chasseur de champ de bataille (extrême)
+1501580	Beau coup
+1501581	Beau coup (extrême)
+1501590	Ange de la mort
+1501591	Ange de la mort (extrême)
+1501600	Front
+1501601	Front (extrême)
+1900040	Triple tir
+1900041	Drainage de Noyau de réparation
+1900042	Arme initiale
+600	[ffd700]Vérifier\nRécompense[ffffff]
+3016	Vidéo LINEZETA
+3017	Voulez-vous bouger et regarder la vidéo LINEZETA ?\nRegardez la vidéo de LINEZETA et cliquez sur 'AIMER' pour recevoir 1 gemme.
+9208	http://www.youtube.com/watch?v=nuu-94pfjJs&feature=youtu.be
+310009	Vidéo LINEZETA
+1100217	Épée abandonnée
+1100218	Ailes de champ de bataille
+1100219	Percuteur TK
+1100220	Bras à double impulsion
+1100221	Furie Trinité
+1100222	Maître d'arme à feu
+1200217	Utilsez 4 ZD pour 3.5x ATQ lorsque la jauge ZD est pleine.
+1200218	Les dégâts commencent à augmenter jusqu'à 3x lorsque la jauge ZD se charge.
+1200219	4x pour ATQ lorsqu'on utilise 4 Forces ou plus.
+1200220	À l'alignement de 5 Noyaux ou plus, les dégâts commencent à augmenter jusqu'à 5x.
+1200221	3x pour ATQ lorsqu'on utilise 3 forces ou plus.
+1200222	Après avoir acquis ZD, les dégâts commencent à augmenter jusqu'à 4.5X.
+1300206	Dernier homme debout
+1300207	Précurseur de Noyau
+1300208	Origine de Z vert
+1300209	Double Action
+1300210	Changement de noyau d'origine - Noir
+1300211	Écrasement d'un Noyau
+1400206	1,5x pour les ZM de type offensif pendant 1 tour.
+1400207	Changez l'emplacement du Noyau pendant 3 secondes.
+1400208	1,5x ATQ pour les ZM de force verte pendant 1 tour.
+1400209	Inflige des dégâts de force jaune correspondant à 40x l'ATQ du ZM.
+1400210	Changez les Noyaux de soin en Noyaux noirs.
+1400211	Réactualise tout le tableau.
+1610049	Combat
+1610050	Mission de Ligue
+1610051	Classement de la ligue
+1620051	Reward
+1630049	Profitez du [FF0000]JCJ[FFFFFF] avec vos amis et d'autres joueurs !
+1630050	Vous pouvez entrer des Missions de Ligue pour acquérir des points de ligue. Des missions plus élevées donnent davantage de points de ligue une fois la mission accomplie.
+1630051	Vous pouvez consulter votre classement de ligue et les points de ligue du meilleur classement.
+900	Déverrouillage de combat
+901	Félicitations vous avez atteint le rang 20 ! Rejoignez une ligue et affrontez d'autres joueurs sur la page de Combat.
+902	[ffa500]{0} LP[ffffff]
+903	Récompenses
+904	Prix
+905	Votre score final de ligue est {1} et vous avez fini une ligue avec le rang de {2}.
+906	Erreur sur les informations
+907	Une erreur imprévue s'est produite lors de la réception d'informations. Veuillez réessayer.
+908	Préparation d'une nouvelle
+909	Currently, preparing to Next Challenge. Users cannot enter between 17:00 to 18:00.
+910	Erreur sur les récompenses
+911	Une erreur imprévue s'est produite lors de la réception d'informations sur les récompenses. Veuillez réessayer.
+912	Récompense terminée
+913	Vous avez déjà reçu des récompenses.
+914	Classement
+915	Points de la Ligue
+1508010	Mission de Ligue
+1508011	Mission I
+1508012	Mission II
+1508013	Mission III
+1508014	Mission IV
+1508015	Mission V
+141	ID de l'ami invité
+142	Nbre de recommandations
+143	{0}
+144	[da3f3a]Recommandation terminée[ffffff]
+145	ID d'un ami recommandé avec succés.
+146	Veuillez vérifier l'ID de votre ami.
+1610052	Inviter des amis
+1630052	Veuillez recommander LINEZETA à vos amis. De belles récompenses sont accordées en jouant à LINEZETA avec vos amis.
+310	{0} Récompenses pour recommandations
+311	{0} Recommandation obtenue
+1610053	Service VIP
+1630053	Choisissez le service que vous souhaitez acheter.
+350	Avantages du LINEZETA Frontier
+351	+5% Exp. acquis
+352	+5% Gold acquis
+353	Service VVIP
+354	+15% Exp. acquis
+355	+10% Gold acquis
+356	+5% Plus de chances pour Nv. de capacité supérieur
+357	+10% EXP acquis grâce à hausse de puissance
+358	Appliqué
+359	Service inutilisable
+360	{0} jours restants
+361	{0} Jours restants pour votre Service.\nSouhaitez-vous prolonger le Service ?
+362	Service VVIP ({0} Jours)
+363	Service VIP ({0} Jours)
+364	[ffd700]Infos[ffffff]\n[ffd700]Service[ffffff]
+365	{0} Gemmes
+366	Temps VVIP restant :
+367	Temps VIP restant :
+1901000	Merci de jouer à LINEZETA Frontier.
+1901001	Profitez des avantages du LINEZETA Frontier.
+1901002	Nous vous souhaitons de vous amuser à jouer sur LINEZETA.
+1901003	Appréciez l'expérience unique du jeu LINEZETA.
+1901004	Continuez à soutenir LINEZETA.
+1507010	Frontline I
+1507011	Premier Frontline
+1507020	Frontline II
+1507021	Deuxième Frontline
+1507030	Frontline III
+1507031	Troisième Frontline
+1507040	Frontline IV
+1507041	Quatrième Frontline
+1507050	Frontline V
+1507051	Cinquième Frontline
+916	Classement {0}
+917	Rang {0} ~ Rang {1}
+918	Sous le rang {0}
+919	Surclassé !
+920	Déclassé !
+921	Vous n'avez pas satisfait aux exigences du Menu Combat.\nVeuillez atteindre le rang 20 pour participer à l'un des menus Combat.
+922	Une nouvelle langue a été ajoutée.\nVoulez-vous changer votre langue actuelle ?
+923	 \n[ffd700]★Règles★[ffffff]\nVous pouvez obtenir des LP (Points de ligue) en participant à des Missions de ligue et en les terminant.\nLe classement de la ligue est décidé selon les LP accumulés chaque lundi.\n\n[ffd700]★Récompenses de la Ligue★[ffffff]\nLa Ligue se termine le lundi à 17h.\nTous les participants peuvent recevoir leur récompense le lundi après 18h.\n\n[ffd700]★Comment obtenir des LP★[ffffff]\nTous les participants gagnent 1 LP en entrant dans les Missions de la ligue. Si un participant achève la Mission de ligue, davantage de LP lui sont accordés.\nUne Mission de ligue plus difficile donne davantage de LP à l'achèvement de la mission.
+84	Ne pas afficher de fenêtres contextuelles pendant une journée
+85	Fermer
+1500370	Libra
+1500371	Elgenubi
+1500372	Eschamali
+1500373	Mululizi
+1500374	Elakribi
+1500375	Brachium
+1620053	Vip_Info
+310002	[ffd700]Service VIP[ffffff]
+368	{0} heures
+369	{0} minutes restantes
+370	et {0}autres
+312	{0} a atteint le rang {1}.\n{2} est offert comme rémunération.
+313	Vous avez déjà recommandé sur cet appareil.
+314	RPG de casse-tête mécanique ! Prenez le contrôle de l'Univers !\nN'oubliez pas de recommander {0}!
+315	Invitation\nde KAKAO
+1100223	Arme de braise
+1100224	Barrage de rouille
+1100225	Propulsion photonique
+1100226	Attaque de réfraction
+1100227	Frappe de l'ombre
+1100228	Pari
+1100229	Formation TT
+1200223	x3,5 à ATK en cas d'attaque avec noyaux rouges, verts et jaunes.
+1200224	x3,5 à ATK en cas d'attaque avec noyaux bleus, verts et noirs.
+1200225	x3,5 à ATK en cas d'attaque avec noyaux verts, jaunes et noirs.
+1200226	En cas d'attaque avec noyaux bleus ou jaunes, ATK augmente jusqu'à x4,5 max
+1200227	En cas d'attaque avec noyaux rouges ou noirs, ATK augmente jusqu'à x4,5 max
+1200228	x2,5 à ATK pour un combo impair, x4,5 à ATK pour un combo pair
+1200229	Si 2 noyaux sont alignés, ATK augmente jusqu'à x5 max
+1300212	Changement de noyau - braise
+1300213	Changement de noyau - rouille
+1300214	Changement de noyau - photon
+1300215	Changement de noyau - réfraction
+1300216	Changement de noyau - ombre
+1300217	Roulette de la mort
+1300218	Temps mort!
+1400212	Changer tous les noyaux en rouge, vert, jaune.
+1400213	Changer tous les noyaux en bleu, vert, noir.
+1400214	Changer tous les noyaux en vert, jaune, noir.
+1400215	Changer tous les noyaux en bleu et jaune.
+1400216	Changer tous les noyaux en rouge et noir.
+1400217	Changer tous les noyaux en deux noyaux différents aléatoires.
+1400218	Change l'emplacement du Noyau pendant 10 secondes.
+618004	 
+618401	 
+618402	 
+618403	 
+618404	 
+618405	 
+316	★LINEZETA★
+317	LINEZETA Frontier est prêt à être publié sur ce marché. 
+1900043	Pression d'énergie
+1900044	Double coup
+1900045	Coup à double impulsion
+1900046	Coup à double onde
+1900047	Coup jumeau
+1900048	Coup sombre
+1900049	Coup cyanique
+1900050	Bruit rouge foncé
+1900051	Bruit bleu foncé
+1900052	Bruit jaune foncé
+1900053	EMP amélioré
+1900054	EMP jumeau
+1900055	EMP de masse
+1900056	Petit EMP rouge
+1900057	Petit EMP bleu
+1900058	Petit EMP vert
+1900059	Petit EMP jaune
+1900060	Petit EMP noir
+1900061	Filet d'EMP jaune
+1900062	Filet d'EMP noir
+1900063	Déflagration d'EMP jaune
+1900064	Déflagration d'EMP foncée
+1900065	Déflagration d'EMP rouge
+1900066	Réparation d'urgence
+1900067	Déflagration jaune
+1900068	Déflagration rouge
+1900069	Explosion rouge
+1900070	Explosion jaune
+1900071	Puissance cosmique
+318	Classement {0} Récompenses
+1501610	Torche abyssale
+1501611	Torche abyssale (int)
+1501612	Torche abyssale (expert)
+1501613	Torche abyssale (maître)
+1501614	Torche abyssale (enfer)
+1501620	Zéro abyssal
+1501621	Zéro abyssal (int)
+1501622	Zéro abyssal (expert)
+1501623	Zéro abyssal (maître)
+1501624	Zéro abyssal (enfer)
+1501630	Vide abyssal
+1501631	Vide abyssal (int)
+1501632	Vide abyssal (expert)
+1501633	Vide abyssal (maître)
+1501634	Vide abyssal (enfer)
+1501640	Noyau abyssal
+1501641	Noyau abyssal (int)
+1501642	Noyau abyssal (expert)
+1501643	Noyau abyssal (maître)
+1501644	Noyau abyssal (enfer)
+1501650	Trou noir abyssal
+1501651	Trou noir abyssal (int)
+1501652	Trou noir abyssal (expert)
+1501653	Trou noir abyssal (maître)
+1501654	Trou noir abyssal (enfer)
+4000075	Conquérez la planète Saturne
+4000076	Conquérez la planète Uranus
+4100075	Accomplissez toutes les missions de la planète Saturne
+4100076	Accomplissez toutes les missions de la planète Uranus
+410004	Capsule Zeta
+1610054	Capsule Zeta
+1630054	Capsule nécessitant un ticket Zeta pour acquérir des ZM rares
+90	Capsule Zeta
+91	ZM d'une rareté de 3★ ou + garanti !
+92	1 partie : 1 ticket Zeta
+93	Nombre de tickets Zeta en votre possession : {0}
+94	Nombre de tickets Zeta insuffisant.
+95	Bonus de premier achat
+96	 \nUn bonus est offert lors du premier achat.\nIl s'agit d'une occasion unique pour toutes les gemmes, prenez donc le temps de faire le bon choix.
+97	[ffd700] + {0}[ffffff]
+9511	Ce coupon a déjà été utilisé.\nVeuillez attendre la prochaine offre de coupon.
+319	 
+1300219	Trident sanglant
+1300220	Regard de glace
+1300221	Patience infinie
+1300222	Ruse sournoise
+1300223	Coups de feu illimités
+1400219	Changer les noyaux bleus et verts en noyaux rouges.
+1400220	Réactualiser tout le tableau.
+1400221	Changer les noyaux rouges et bleus en noyaux de soin.
+1400222	Changer l'emplacement du noyau pendant 7 secondes.
+1400223	Changer tous les noyaux en jaune et noir.
+320	{0} jours
+1501660	Force Super reine Advent!
+1501661	Recherche Force Super reine!
+23010000	Spécial S.G.
+23010001	Spécial S.G.
+23010002	Spécial S.G.
+23010003	Spécial S.G.
+23010004	Spécial S.G.
+24010000	En alignant 4 noyaux ou plus, les dégâts commencent à augmenter jusqu'à un maximum de 4x.\nCette capacité spéciale sera déverrouillée si S.G. fait partie de l'escouade.
+24010001	En alignant 4 noyaux ou plus, les dégâts commencent à augmenter jusqu'à un maximum de 4x.\nCette capacité spéciale sera déverrouillée si S.G. fait partie de l'escouade.
+24010002	En alignant 4 noyaux ou plus, les dégâts commencent à augmenter jusqu'à un maximum de 4x.\nCette capacité spéciale sera déverrouillée si S.G. fait partie de l'escouade.
+24010003	En alignant 4 noyaux ou plus, les dégâts commencent à augmenter jusqu'à un maximum de 4x.\nCette capacité spéciale sera déverrouillée si S.G. fait partie de l'escouade.
+24010004	En alignant 4 noyaux ou plus, les dégâts commencent à augmenter jusqu'à un maximum de 4x.\nCette capacité spéciale sera déverrouillée si S.G. fait partie de l'escouade.
+9512	Une erreur inattendue est survenue lors de la connexion au serveur de coupons. Veuillez les réessayer.
+9513	Vous avez déjà reçu des récompenses pour cette offre.
+10000104	, augmente la capacité de chef de x{0}.
+10000105	, augmente la capacité de chef de x{0}.
+99986	Le Service VIP {0} jours a été ajouté à votre compte comme bonus de connexion.
+99987	Le Service VVIP {0} jours a été ajouté à votre compte comme bonus de connexion.
+99988	Des bonus de connexion de ticket(s) Shooting-Star ont été ajoutés à votre compte.
+99989	Des bonus de connexion de ticket(s) ZETA ont été ajoutés à votre compte.
+99996	Le Service VIP {0} jours a été ajouté à votre compte comme bonus de connexion.\nTouchez [OK] pour recevoir vos bonus.
+99997	Le Service VVIP {0} jours a été ajouté à votre compte comme bonus de connexion.\nTouchez [OK] pour recevoir vos bonus.
+99998	Des bonus de connexion de ticket(s) Shooting-Star ont été ajoutés à votre compte.\nTouchez [OK] pour recevoir vos bonus.
+99999	Des bonus de connexion de ticket(s) ZETA ont été ajoutés à votre compte.\nTouchez [OK] pour recevoir vos bonus.
+321	Capacité B.S.
+322	Alignez 4 noyaux ou plus pour remplir la jauge ZD, puis utilisez B.S. Capacité en utilisant la jauge ZD
+1100230	Rafale
+1100231	Armure ventrale
+1100232	Bouclier de défi
+1100233	Chargeur solaire
+1100234	Chaîne en triangle
+1200230	x3,5 ATQ vers type abysse lorsque HP supérieur à 70%.
+1200231	x3,5 ATQ vers type physique lorsque HP supérieur à 70%.
+1200232	Réduire tous les dégâts subis lorsque les PV sont supérieurs à 80 %.
+1200233	Lorsque vous effectuez des séries de combos avec des noyaux de soin, ATQ commence à augmenter jusqu'à un maximum de x3.5.
+1200234	Si 3 noyaux sont alignés pour des séries de combos, ATQ commence à augmenter jusqu'à un maximum de x3.5.
+1300224	Envoi de quark
+1300225	Feu défensif final
+1300226	Terrain E.M.P.
+1300227	Armure de sacrifice
+1300228	Bouclier d'énergie
+1400224	2x ATQ aux ZM de type abysse pendant 1 tour.
+1400225	Inflige de lourds dégâts de force bleue basés sur le nombre de PV.
+1400226	Ralentit encore plus le rythme d'ATQ de l'ennemi.
+1400227	Inflige de lourds dégâts mais les PV tombent à 1.
+1400228	Subit deux fois moins de dégâts pendant une courte période.
+1900072	Confinement
+1900073	Missile guidé
+1900074	Réparation automatique
+1900075	Bombe lumineuse
+1900076	Champ de mines
+1900077	Missiles multiples
+1900078	Missile à gravité
+1501670	Rébellion Fenrir
+1501671	Marque rouge (enfer)
+1501672	Marque rouge (extrême)
+1501680	Rébellion Ran
+1501681	Marque bleue (enfer)
+1501682	Marque bleue (extrême)
+1501690	Rébellion Nanna
+1501691	Marque verte (enfer)
+1501692	Marque verte (extrême)
+1501700	Rébellion Balder
+1501701	Marque jaune (enfer)
+1501702	Marque jaune (extrême)
+1501710	Rébellion Nott
+1501711	Marque noire (enfer)
+1501712	Marque noire (extrême)
+310003	Magasin du capitaine
+9209	http://nkoonstar.com/en/cscenter06.php
+711001	Mission de Ligue
+711002	Classement de la ligue
+711003	Règle de la ligue
+712001	Attaque temporelle
+712002	Rang Attaque temporelle
+712003	Règle Attaque temporelle
+712201	Mission limitée au rang 50
+712202	Mission limitée au rang 100
+712203	Mission illimitée
+1610055	Mission de Ligue
+1610056	Attaque temporelle
+1610057	Mission Attaque temporelle
+1610058	Rang Attaque temporelle
+1610059	Rang Attaque temporelle
+1620059	Reward
+1630055	Vous pouvez consulter la Mission de Lighe, son rang et sa règle.
+1630056	Vous pouvez entrer dans la Mission Attaque temporelle et consulter son rang et sa règle.
+1630057	Dévoilez votre force en réussissant les missions Attaque temporelle.
+1630058	Vous pouvez consulter le rang de chaque catégorie des missions Attaque temporelle.
+1630059	Vous pouvez consulter le rang de la mission Attaque temporelle actuelle et vos records.
+2500010	Attaque temporelle
+2500020	Attaque temporelle
+2500030	Attaque temporelle
+2500040	Attaque temporelle
+2500050	Attaque temporelle
+2500060	Attaque temporelle
+2500070	Attaque temporelle
+2500011	Limitée au rang 50
+2500021	Limitée au rang 50
+2500031	Limitée au rang 50
+2500041	Limitée au rang 50
+2500051	Limitée au rang 50
+2500061	Limitée au rang 50
+2500071	Limitée au rang 50
+2500012	Limitée au rang 100
+2500022	Limitée au rang 100
+2500032	Limitée au rang 100
+2500042	Limitée au rang 100
+2500052	Limitée au rang 100
+2500062	Limitée au rang 100
+2500072	Limitée au rang 100
+2500013	Illimitée
+2500023	Illimitée
+2500033	Illimitée
+2500043	Illimitée
+2500053	Illimitée
+2500063	Illimitée
+2500073	Illimitée
+924	Records
+925	{0:00}:{1:00}.{2:00}
+926	Limitée au rang 50\n\nVotre rang dépasse la limite de rang pour entrer dans la mission Attaque temporelle actuelle. Veuillez entre dans une mission de plus haut niveau.
+927	 \n[ffd700]★Règles★[ffffff]\nLe rang des missions Attaque temporelle est défini sur base du temps de réussite de chaque joueur.\nTous les participants DOIVENT réussir chaque mission avant l'expirationj du temps, à savoir dans les 30 minutes.\n\n[ffd700]★Récompenses Attaque temporelle★[ffffff]\nAttaque temporelle se termine à 17 heures tous les mardi.\nTous les participants peuvent recevoir leur récompense le mardi après 18 heures.\n\n[ffd700]★Limite d'entrée★[ffffff]\nChaque misson Attaque temporelle dispose de sa propre limite d'entrée. Les missions limitées au rang 50 sont destinées à tous les utilisateurs dont le rang est inférieur à 51, et les missions limitées au rang 100 à tous les utilisateurs dont le rang est inférieur à 101.\nTout le monde peut entrer dans une mission Attaque temporelle illimitée.
+928	Limitée au rang 100\n\nVotre rang dépasse la limite de rang pour entrer dans la mission Attaque temporelle actuelle. Veuillez entre dans une mission de plus haut niveau.
+1900079	Délai - Jaune
+1900080	Délai - Noir
+1900081	Qui?
+1900082	Qui?
+1900083	Annulation Force
+1900084	Dernier impact
+1900085	Perturbation du temps
+1900086	Perturbation du temps
+1900087	Réparation complète
+1900088	Perturbation du temps
+1900089	Deux fois
+1900090	Drainage de Noyau de réparation
+1900091	Méga EMP vert
+1900092	Bouclier EMP
+1900093	Réparation complète
+1900094	Début Force
+1900095	Début Force
+1900096	Début Force
+1900097	Drain Noyau rouge
+1900098	Drain Noyau bleu
+1900099	Drain Noyau vert
+1900100	Drain Noyau jaune
+1900101	Drain Noyau noir
+1100235	Berserker Rage 
+1100236	Dread Blade
+1100237	Quick Draw
+1100238	Holy Seeker
+1100239	Oath Keeper
+1200235	x4 ATQ à type Zeta Drive lorsque HP supérieur à 50%.
+1200236	Si 2 noyaux sont alignés, ATQ augmente jusqu'à x4,5.
+1200237	x2,5 à ATQ pour un combo pair, x4 à ATQ pour un combo impair.
+1200238	x3,5 ATQ et x1,5 HP à ZM type équilibré.
+1200239	x4 ATQ à ZM Force noire lorsque HP supérieur à 50%.
+1300229	Smash colossal
+1300230	Lame vicieuse
+1300231	Balles mystiques
+1300232	Pluie de flèches
+1300233	Coup fatal
+1400229	Change toute ligne horizontale sélectionnée en Noyau rouge.
+1400230	Change toute ligne verticale sélectionnée en Noyau bleu.
+1400231	Change 4 noyaux aléatoires en noyayx joker.
+1400232	Change 4 noyaux sélectionnés en noyau jaune.
+1400233	Réduit les comptes de tours de capacité de tous les ZM de 3.
+1900102	Deuxième pièces
+1900103	Début Force
+1900104	Perturbation du temps
+1900105	Réparation complète
+1900106	Réparation
+1900107	EMP rouge
+1900108	EMP vert
+1900109	Perturbation du temps
+1900110	Drain Noyau vert
+1900111	EMP vert
+1900112	Réparation
+1900113	Début Force
+1900114	Drain Noyau rouge
+1900115	Drain Noyau bleu
+1900116	Drain Noyau vert
+1900117	Drain Noyau jaune
+1900118	Drain Noyau noir
+1900119	EMP rouge
+1900120	EMP bleu
+1900121	EMP vert
+1900122	EMP jaune
+1900123	EMP noir
+1900124	Début Force
+1900125	Perturbation du temps
+1900126	Double attaque
+1900127	Méga Double attaque
+1900128	Pulsation magnétique
+1900129	Drain Noyau rouge
+1900130	Drain Noyau bleu
+1900131	Drain Noyau vert
+1900132	Drain Noyau jaune
+1900133	Drain Noyau noir
+929	Actuellement le début d'une nouvelle mission Attaque temporelle se prépare. Les utilisateurs ne peuvent pas accéder aux menus Attaque temporelle tous les mardi entre 17h et 18h.
+1505010	Lunaire
+1505011	Entrée lunaire
+1505012	Entrepôt de stockage lunaire
+1505013	Camp de base lunaire
+1505020	Mars
+1505021	Mars CC
+1505022	Deimos
+1505023	Phobos
+1505030	Neptune
+1505031	Triton
+1505032	Protéus
+1505033	Néréide
+1505040	Jupiter
+1505041	Métis
+1505042	Io
+1505043	Europe
+1505050	Saturne
+1505051	Mimas
+1505052	Encéladus
+1505053	Téthys
+1505060	Uranus
+1505061	Miranda
+1505062	Ariel
+1505063	Umbriel
+1505070	Pluton
+1505071	Charon
+1505072	Nix
+1505073	Hydre
+1505080	Draco
+1505081	Thuban
+1505082	Eltanin
+1505083	Abell 2218
+1505084	Nébuleuse de l'Oeil de chat
+1505085	Rastaban
+1505090	Canis Minor
+1505091	Procyon A
+1505092	Procyon B
+1505093	Elgomaisa
+1505094	Algomeysa
+1505095	Antécanis
+1505100	Centaure
+1505101	Centauri α
+1505102	Centauri α A
+1505103	Centauri α B
+1505104	Centauri α Bb
+1505105	Proxima Centauri
+1505110	Orion
+1505111	Rigel
+1505112	Mintaka
+1505113	Meissa
+1505114	Bellatrix
+1505115	Bételgeuse
+1505120	Céphéus
+1505121	Alderamin
+1505122	Alfirk
+1505123	Er Rai
+1505124	Gamet
+1505125	Kirdah
+1505130	Cygnus
+1505131	Deneb
+1505132	Albireo
+1505133	Bessel
+1505134	Sadr
+1505135	Gienah
+1505140	Apus
+1505141	Apus Yota
+1505142	Apus Kapa I
+1505143	Apus Kapa II
+1505144	Apus Seta
+1505145	Apus  NO
+1505150	Delphinus
+1505151	Sualocin
+1505152	Rotanev
+1505153	Palermo
+1505154	Deneb Dulfim
+1505155	Mira
+1505160	Caméléon
+1505161	Mamajek 1
+1505162	Caméléon
+1505163	Caméléon
+1505164	Caméléon
+1505165	Caméléon
+1505170	Vierge
+1505171	Virginis
+1505172	Porrima
+1505173	Auva
+1505174	Vindemiatrix
+1505175	Heze
+1505180	Corvus
+1505181	Alkes
+1505182	Gienah
+1505183	Algorab
+1505184	Corvus TT
+1505185	Corvus R
+1505190	Puppis
+1505191	Puppis K1
+1505192	Puppis K2
+1505193	Messier 46
+1505194	Messier 47
+1505195	Naus
+1505200	Fornax
+1505201	Fornax Beta
+1505202	Fornax AI
+1505203	Fornax Loh
+1505204	Fornax Sigma
+1505205	Fornax Tau
+1505210	Scorpius
+1505211	Antarès
+1505212	Graffias
+1505213	Sargas
+1505214	Jabbah
+1505215	Lesath
+1505220	Lupus
+1505221	Lupi
+1505222	Ke Kouan
+1505223	GQ
+1505224	TR-3
+1505225	TR-3b
+1505230	Opiuchus
+1505231	Rasalhage
+1505232	Chele
+1505233	Muliphen
+1505234	Yed Prior
+1505235	Marfik
+1505240	Phénix
+1505241	Ankaa
+1505242	Phénix 120
+1505243	Phénix Mu
+1505244	Phénix Loh
+1505245	Phénix Zeta
+1505250	Aquarius
+1505251	Sadalmelik
+1505252	Sadalsuud
+1505253	Sadachbia
+1505254	Skat
+1505255	Albali
+1505260	Léo
+1505261	Regulus
+1505262	Denebola
+1505263	Algieba
+1505264	Zosma
+1505265	Rasalas
+1505270	Petite ourse
+1505271	Polaris
+1505272	Kochab
+1505273	Calvera
+1505274	Pherkad
+1505275	Petite ourse RR
+1505280	Cassiopée
+1505281	Cassiopée
+1505282	Ruchbar
+1505283	Schedar
+1505284	Caph
+1505285	Marfak
+1505290	Pégase
+1505291	Scheat
+1505292	Enif
+1505293	Algenib
+1505294	Matar
+1505295	Markab
+1505300	Aquila
+1505301	Altaïr
+1505302	Parallaxe
+1505303	Alshain
+1505304	Tarazed
+1505305	QS
+1505310	Grande ourse
+1505311	Phecda
+1505312	Nekkar
+1505313	Megrez
+1505314	Alcor
+1505315	Mizar
+1505320	Amas de l'Hydre
+1505321	Alphard
+1505322	Gamma de l'Hydre
+1505323	Mu de l'Hydre
+1505324	Epsilon de l'Hydre
+1505325	Lambda de l'Hydre
+1505330	Eridanus
+1505331	Achemar
+1505332	Cursa
+1505333	Zaurac
+1505334	Keid
+1505335	Azha
+1505340	Herculis
+1505341	Ras Algethi
+1505342	Kornephoros
+1505343	Sarin
+1505344	Maasym
+1505345	Cujam
+1505350	Cancer
+1505351	Acubens
+1505352	Al Tarf
+1505353	Manger
+1505354	Praesepe
+1505355	Ruche
+1505360	Persée
+1505361	Mirfak
+1505362	Algol
+1505363	Atik
+1505364	Menkib
+1505365	Ati
+1505370	Libra
+1505371	Elgenubi
+1505372	Eschamali
+1505373	Mululizi
+1505374	Elakribi
+1505375	Brachium
+1506010	Lunaire
+1506011	Entrée lunaire
+1506012	Entrepôt de stockage lunaire
+1506013	Camp de base lunaire
+1506020	Mars
+1506021	Mars CC
+1506022	Deimos
+1506023	Phobos
+1506030	Neptune
+1506031	Triton
+1506032	Protéus
+1506033	Néréide
+1506040	Jupiter
+1506041	Métis
+1506042	Io
+1506043	Europe
+1506050	Saturne
+1506051	Mimas
+1506052	Encéladus
+1506053	Téthys
+1506060	Uranus
+1506061	Miranda
+1506062	Ariel
+1506063	Umbriel
+1506070	Pluton
+1506071	Charon
+1506072	Nix
+1506073	Hydre
+1506080	Draco
+1506081	Thuban
+1506082	Eltanin
+1506083	Abell 2218
+1506084	Nébuleuse de l'Oeil de chat
+1506085	Rastaban
+1506090	Canis Minor
+1506091	Procyon A
+1506092	Procyon B
+1506093	Elgomaisa
+1506094	Algomeysa
+1506095	Antécanis
+1506100	Centaure
+1506101	Centauri α
+1506102	Centauri α A
+1506103	Centauri α B
+1506104	Centauri α Bb
+1506105	Proxima Centauri
+1506110	Orion
+1506111	Rigel
+1506112	Mintaka
+1506113	Meissa
+1506114	Bellatrix
+1506115	Bételgeuse
+1506120	Céphéus
+1506121	Alderamin
+1506122	Alfirk
+1506123	Er Rai
+1506124	Gamet
+1506125	Kirdah
+1506130	Cygnus
+1506131	Deneb
+1506132	Albireo
+1506133	Bessel
+1506134	Sadr
+1506135	Gienah
+1506140	Apus
+1506141	Apus Yota
+1506142	Apus Kapa I
+1506143	Apus Kapa II
+1506144	Apus Seta
+1506145	Apus  NO
+1506150	Delphinus
+1506151	Sualocin
+1506152	Rotanev
+1506153	Palermo
+1506154	Deneb Dulfim
+1506155	Mira
+1506160	Caméléon
+1506161	Mamajek 1
+1506162	Caméléon
+1506163	Caméléon
+1506164	Caméléon
+1506165	Caméléon
+1506170	Vierge
+1506171	Virginis
+1506172	Porrima
+1506173	Auva
+1506174	Vindemiatrix
+1506175	Heze
+1506180	Corvus
+1506181	Alkes
+1506182	Gienah
+1506183	Algorab
+1506184	Corvus TT
+1506185	Corvus R
+1506190	Puppis
+1506191	Puppis K1
+1506192	Puppis K2
+1506193	Messier 46
+1506194	Messier 47
+1506195	Naus
+1506200	Fornax
+1506201	Fornax Beta
+1506202	Fornax AI
+1506203	Fornax Loh
+1506204	Fornax Sigma
+1506205	Fornax Tau
+1506210	Scorpius
+1506211	Antarès
+1506212	Graffias
+1506213	Sargas
+1506214	Jabbah
+1506215	Lesath
+1506220	Lupus
+1506221	Lupi
+1506222	Ke Kouan
+1506223	GQ
+1506224	TR-3
+1506225	TR-3b
+1506230	Opiuchus
+1506231	Rasalhage
+1506232	Chele
+1506233	Muliphen
+1506234	Yed Prior
+1506235	Marfik
+1506240	Phénix
+1506241	Ankaa
+1506242	Phénix 120
+1506243	Phénix Mu
+1506244	Phénix Loh
+1506245	Phénix Zeta
+1506250	Aquarius
+1506251	Sadalmelik
+1506252	Sadalsuud
+1506253	Sadachbia
+1506254	Skat
+1506255	Albali
+1506260	Léo
+1506261	Regulus
+1506262	Denebola
+1506263	Algieba
+1506264	Zosma
+1506265	Rasalas
+1506270	Petite ourse
+1506271	Polaris
+1506272	Kochab
+1506273	Calvera
+1506274	Pherkad
+1506275	Petite ourse RR
+1506280	Cassiopée
+1506281	Cassiopée
+1506282	Ruchbar
+1506283	Schedar
+1506284	Caph
+1506285	Marfak
+1506290	Pégase
+1506291	Scheat
+1506292	Enif
+1506293	Algenib
+1506294	Matar
+1506295	Markab
+1506300	Aquila
+1506301	Altaïr
+1506302	Parallaxe
+1506303	Alshain
+1506304	Tarazed
+1506305	QS
+1506310	Grande ourse
+1506311	Phecda
+1506312	Nekkar
+1506313	Megrez
+1506314	Alcor
+1506315	Mizar
+1506320	Amas de l'Hydre
+1506321	Alphard
+1506322	Gamma de l'Hydre
+1506323	Mu de l'Hydre
+1506324	Epsilon de l'Hydre
+1506325	Lambda de l'Hydre
+1506330	Eridanus
+1506331	Achemar
+1506332	Cursa
+1506333	Zaurac
+1506334	Keid
+1506335	Azha
+1506340	Herculis
+1506341	Ras Algethi
+1506342	Kornephoros
+1506343	Sarin
+1506344	Maasym
+1506345	Cujam
+1506350	Cancer
+1506351	Acubens
+1506352	Al Tarf
+1506353	Manger
+1506354	Praesepe
+1506355	Ruche
+1506360	Persée
+1506361	Mirfak
+1506362	Algol
+1506363	Atik
+1506364	Menkib
+1506365	Ati
+1506370	Libra
+1506371	Elgenubi
+1506372	Eschamali
+1506373	Mululizi
+1506374	Elakribi
+1506375	Brachium
+1610061	Épisode Héroïque
+1610062	Épisode Légendaire
+1630061	Conquérez des épisodes à difficulté Héroïque pour acquérir des pièces Zeta Héroïque.
+1630062	Conquérez des épisodes à difficulté Légendaire pour acquérir des pièces Zeta Légendaire.
+1018	Pièces Zeta
+1005000	Blindage Force I
+1005001	Blindage Force II
+1005002	Blindage Force III
+1005003	Attaque Drone I
+1005004	Attaque Drone II
+1005005	Attaque Drone III
+1005006	Réparation Drone I
+1005007	Réparation Drone II
+1005008	Réparation Drone III
+1005009	Blindage supérieur Force I
+1005010	Blindage supérieur Force II
+1005011	Blindage supérieur Force III
+1005012	Attaque supérieure Drone I
+1005013	Attaque supérieure Drone II
+1005014	Attaque supérieure Drone III
+1005015	Réparation supérieure Drone I
+1005016	Réparation supérieure Drone II
+1005017	Réparation supérieure Drone III
+1105000	Amélioration HP
+1105001	Amélioration ATQ
+1105002	Amélioration REG
+1105003	Amélioration HP
+1105004	Amélioration ATQ
+1105005	Amélioration REG
+1205000	L'utilisation de pièces Zeta comme ZM matériel au cours du processus d'amélioration ajoutera aléatoirement des statistiques de pièces Zeta au ZM de base.
+1205001	L'utilisation de pièces Zeta comme ZM matériel au cours du processus d'amélioration ajoutera aléatoirement des statistiques de pièces Zeta au ZM de base.
+1205002	L'utilisation de pièces Zeta comme ZM matériel au cours du processus d'amélioration ajoutera aléatoirement des statistiques de pièces Zeta au ZM de base.
+1205003	L'utilisation de pièces Zeta comme ZM matériel au cours du processus d'amélioration ajoutera aléatoirement des statistiques de pièces Zeta au ZM de base.
+1205004	L'utilisation de pièces Zeta comme ZM matériel au cours du processus d'amélioration ajoutera aléatoirement des statistiques de pièces Zeta au ZM de base.
+1205005	L'utilisation de pièces Zeta comme ZM matériel au cours du processus d'amélioration ajoutera aléatoirement des statistiques de pièces Zeta au ZM de base.
+1100240	Satanisme
+1100241	Peau Rhino
+1100242	Venin serpent
+1100243	Ruche abeille
+1100244	Ruée bison
+1200240	x4,5 pour ATQ lorsqu'on utilise 4 Forces ou plus.
+1200241	x2,5 HP et RCV pour les ZM de type physique.
+1200242	x3,5 ATQ et x1,5 HP à ZM type abysses.
+1200243	x5 pour toutes les attaques à partir de 10 combos ou au-delà.
+1200244	x3,5 ATQ et x1,5 HP à ZM type offensif.
+1300234	Esprit tordu
+1300235	Corne Titanic
+1300236	Vortex Poison
+1300237	Capteur électrique
+1300238	Instinct troupeau
+1400234	Retire 20% des PV actuels de l'ennemi.
+1400235	Pendant 5 tours, contre tous les dégâts avec une force bleue.
+1400236	Réactualiser tout le tableau.
+1400237	Change les Noyaux rouges, verts et noirs en Noyaux jaunes.
+1400238	Ralentit le rythme d'ATQ de l'ennemi.
+1501720	Refuge Fenrir
+1501721	Sanctuaire rouge (Maître)
+1501722	Sanctuaire rouge (Enfer)
+1501730	Refuge Ran
+1501731	Sanctuaire bleu (Maître)
+1501732	Sanctuaire bleu (Enfer)
+1501740	Refuge Nanna
+1501741	Sanctuaire vert (Maître)
+1501742	Sanctuaire vert (Enfer)
+1501750	Refuge Balder
+1501751	Sanctuaire jaune (Maître)
+1501752	Sanctuaire jaune (Enfer)
+1501760	Refuge Nott
+1501761	Sanctuaire noir (Maître)
+1501762	Sanctuaire noir (Enfer)
+1900140	Drain Noyau rouge
+1900141	Drain Noyau bleu
+1900142	Drain Noyau vert
+1900143	Drain Noyau jaune
+1900144	Drain Noyau noir
+1900145	Double attaque
+1900146	EMP rouge
+1900147	EMP bleu
+1900148	EMP vert
+1900149	EMP jaune
+1900150	EMP noir
+1900151	Confinement
+1900152	Triple tir
+1900153	Champ neutre
+1900154	Confinement
+1900155	Coup à double impulsion
+1900156	Double coup
+1900157	Charge d'énergie
+1900158	Écran noir
+1900159	Réparation
+1900160	Champ de mines
+1900161	Déflagration d'EMP foncée
+2500080	Attaque temporelle
+2500090	Attaque temporelle
+2500100	Attaque temporelle
+2500110	Attaque temporelle
+2500120	Attaque temporelle
+2500130	Attaque temporelle
+2500081	Limitée au rang 50
+2500091	Limitée au rang 50
+2500101	Limitée au rang 50
+2500111	Limitée au rang 50
+2500121	Limitée au rang 50
+2500131	Limitée au rang 50
+2500082	Limitée au rang 100
+2500092	Limitée au rang 100
+2500102	Limitée au rang 100
+2500112	Limitée au rang 100
+2500122	Limitée au rang 100
+2500132	Limitée au rang 100
+2500083	Illimitée
+2500093	Illimitée
+2500103	Illimitée
+2500113	Illimitée
+2500123	Illimitée
+2500133	Illimitée
+1900162	Confinement
+1900163	Double attaque
+1900164	Réparation complète
+1900165	Double coup
+1900166	Début Force
+1900167	Double attaque
+1900168	Charge d'énergie
+1900169	Drainage de Noyau de réparation
+1900170	Confinement
+1900171	Début Force
+1900172	Double attaque
+1900173	Réparation complète
+1900174	Confinement
+1900175	Champ neutre
+1300	Moins de {0}
+1301	Plus de {0}
+1302	Limite de noyaux : {0}
+1303	 (Inclure force sub.) : {0}
+1304	Force nécessaire{0}
+1305	Force interdite{0}
+1306	Type nécessaire{0}
+1307	Type interdit{0}
+1308	Limite de rareté : {0}
+1309	Limite de coût : {0}
+1310	Limite de classement : {0}
+1311	Limite de niveau de ZM : {0}
+1312	Type de ZM modifiant l'ATQ : {0}
+1313	Force de ZM modifiant l'ATQ : {0}
+1314	ZM en doublon interdit
+1315	ZM ami interdit
+1316	Limite de dégâts / portée spécifique
+1317	Zone virale
+1318	Capacité de chef interdite
+1319	Renvoi des dégâts
+1320	Acquisition de ZD modifiée
+1321	Durée d'alignement de noyau modifiée
+1322	Noyau du Vide
+1323	Commencer sans ZM ami
+1501770	Espace +
+1501771	Espace +
+1324	10+1 parties : 50 gemmes !
+1325	1 partie
+1326	10+1 parties
+1327	Vous avez choisi 10 parties +1 bonus.
+1328	50 gemmes seront consommées.
+1329	Voulez-vous continuer ?
+1330	10+1 parties : 2000 points d'aide
+1331	2000 points d'aide seront consommés.
+1332	Bonus de connexion débutant
+1333	Connexions consécutives {0}
+1334	Aujourd'hui
+1335	Demain
+1336	Bonus d'aujourd'hui : {0} {1}
+1337	Bonus de demain : {0} {1}
+1338	Revenez demain.
+1339	Dernier jour
+1340	Bonus de dernier jour : {0} {1}
+1341	Nous espérons que LINEZETA vous plaît.
+1342	Pensez à vous connecter tous les jours !
+1343	Un bonus de connexion débutant de {0} pièce(s) d'or a été envoyé.\nTouchez [OK] pour le recevoir.
+1344	Un bonus de connexion débutant de {0} point(s) d'aide a été envoyé.\nTouchez [OK] pour le recevoir.
+1345	Un bonus de connexion débutant de {0} gemme(s) a été envoyé.\nTouchez [OK] pour le recevoir.
+1346	Un bonus de connexion débutant de ZM nv. {1} {0} a été envoyé.\nTouchez [OK] pour le recevoir.
+1347	Un bonus de connexion débutant de ticket(s) Shooting-Star a été ajouté à votre compte.\nTouchez [OK] pour le recevoir.
+1348	Un bonus de connexion débutant de ticket(s) ZETA a été ajouté à votre compte.\nTouchez [OK] pour le recevoir.
+1349	Le Service VIP {0} jours a été ajouté à votre compte comme bonus de connexion.\nTouchez [OK] pour recevoir votre bonus.
+1350	Le Service VVIP {0} jours a été ajouté à votre compte comme bonus de connexion.\nTouchez [OK] pour recevoir votre bonus.
+1351	Un bonus de connexion débutant de {0} pièce(s) d'or a été ajouté à votre compte.
+1352	Un bonus de connexion débutant de {0} point(s) d'aide a été ajouté à votre compte.
+1353	Un bonus de connexion débutant de {0} gemmes(s) a été ajouté à votre compte.
+1354	Un bonus de connexion débutant de ZM nv. {1} {0} a été ajouté à votre compte.
+1355	Un bonus de connexion débutant de ticket(s) Shooting-Star a été ajouté à votre compte.
+1356	Un bonus de connexion débutant de ticket(s) ZETA a été ajouté à votre compte.
+1357	Le Service VIP {0} jours a été ajouté à votre compte comme bonus de connexion.
+1358	Le Service VVIP {0} jours a été ajouté à votre compte comme bonus de connexion.
+1359	[ffd700]Or[ffffff]
+1360	[ffd700]Points d'aide[ffffff]
+1361	[ffd700]Gemmes[ffffff]
+1362	[ffd700]ZM[ffffff]
+1363	[ffd700]Service VIP[ffffff]
+1364	[ffd700]Service VVIP[ffffff]
+1365	[ffd700]Ticket Shooting-Star[ffffff]
+1366	[ffd700]ticket Zeta[ffffff]
+1900134	Double attaque I
+1900135	Double attaque II
+1900136	Double attaque III
+1900137	Double attaque IV
+1900138	Double attaque V
+1900139	Réparation complète
+308	 
+1740001	Montée du (des) coût(s) de {0}
+1740002	Réd. enn. req. de {0}
+1740003	Aug. acq. or de {0} %
+1740004	Aug. acq. EXP de {0} %
+1740005	Réduire {1} tours après {0} tours
+1740006	Acquérir ZD en alignant {0} noyaux
+1740007	Réd. ZD req. de {0} %
+1740008	Augmenter les chances de trouver un noyau amélioré de {0} %
+201	{0}[ff0000]({1})[ffffff]
+1501780	Ruines antiques
+1501781	Mystery Spot (maître)
+1501782	Mystery Spot (enfer)
+1501790	Military Academy
+1501791	Rang 1~45
+1501792	Rang 46~75
+1501793	Rang 76~105
+1501800	Parallel World
+1501801	Warp Portal (int)
+1501802	Warp Portal (expert)
+1501803	Warp Portal (maître)
+1501804	Warp Portal (enfer)
+1501805	Warp Portal (Eextrême)
+1100245	Fureur ardente
+1100246	Impulsion
+1100247	Aura acide
+1100248	Champ électronique
+1100249	Virus maudit
+1100250	Prisme Oméga
+1200245	x2 ATQ et PV pour ZM type abysses.
+1200246	Après 5 combos, les dégâts commencent à augmenter jusqu'à 3,5x.
+1200247	x2 ATQ et PV pour ZM type Zeta.
+1200248	Après 2 combos avec noyau jaune, les dégâts commencent à augmenter jusqu'à 6x.
+1200249	x2 ATQ et RCP pour ZM type soigneur.
+1200250	En utilisant 3 forces ou plus, les dégâts commencent à augmenter jusqu'à 4x.
+1300239	Explosion de magma
+1300240	Hydro Burster double
+1300241	Changement élémentaire
+1300242	Rayon gamma
+1300243	Champ de bataille critique
+1300244	Bulle d'énergie
+1400239	Change 6 noyaux aléatoires en noyaux rouges.
+1400240	Inflige x10 ATQ de dégâts et en convertit la moitié en PV.
+1400241	Sacrifie la moitié de vos PV actuels pour améliorer l'ATQ de x1,5.
+1400242	2x ATQ pour ZM de type équilibré pendant 1 tour.
+1400243	+25 ZD pour le vaisseau de combat.
+1400244	Les statuts négatifs de l'escouade sont dissipés.
+1007000	Noyau - Gladius
+1007001	Noyau - Lamina
+1007002	Noyau - Ululo
+1007003	Noyau - Arcus
+1007004	Noyau - Malleus
+1900208	Méga Double attaque
+1900176	Double attaque
+1900209	Drain Noyau rouge
+1900177	Charge d'énergie
+1900210	Annuleur
+1900178	Confinement
+1900211	Coup à double impulsion
+1900179	Support
+1900212	Confinement
+1900180	EMP rouge
+3003200	Armure élémentaire
+1900181	EMP bleu
+3003201	ZM édition limitée avec armure élémentaire garantis !
+1900182	EMP vert
+1900183	EMP jaune
+1900184	EMP noir
+1900185	Double coup
+1900186	Double taillade
+1900187	Dernier impact
+1900188	Champ neutre
+1900189	Méga Double attaque
+1900190	Confinement
+1900191	Drainage de Noyau de réparation
+1900192	Bombe lumineuse
+1900193	Tir rapide
+1900194	Réparation
+1900195	Double attaque
+1900196	Charge d'énergie
+1900197	Champ neutre
+1900198	Support
+1900199	Drainage de Noyau de réparation
+1900200	Double taillade
+1900201	Charge d'énergie
+1900202	Réorganiser
+1900203	Confinement
+1900204	Champ neutre
+1900205	Écran noir
+1900206	Quatre canons
+1900207	Annuleur
+40000	0
+40001	0
+40002	0
+40003	0
+40004	0
+40005	0
+40006	0
+40007	0
+40008	0
+40009	0
+40010	0
+40011	0
+40012	0
+40013	0
+40014	0
+40015	0
+40016	0
+40017	0
+40018	0
+40019	0
+40020	0
+40021	0
+40022	0
+40023	0
+40024	0
+40025	0
+40026	0
+40027	0
+40028	0
+40029	0
+40030	0
+40031	0
+40032	0
+40033	0
+40034	0
+40035	0
+40036	0
+40037	0
+40038	0
+40039	0
+40040	0
+40041	0
+40042	0
+40043	0
+40044	0
+40045	0
+40046	0
+40047	0
+40048	0
+40049	0
+40050	0
+40051	0
+40052	0
+40053	0
+40054	0
+40055	0
+40056	0
+40057	0
+40058	0
+40059	0
+40060	0
+40061	0
+40062	0
+40063	0
+40064	0
+40065	0
+40066	0
+40067	0
+40068	0
+40069	0
+40070	0
+40071	0
+40072	0
+1610060	0
+1620060	0
+1630060	0
+1100251	Death Line
+1100252	Sapphire Bless
+1100253	Blade Web
+1100254	Revolver Shots
+1100255	Chaose Weapon
+1300245	Nuclear Fusion
+1300246	Aqua Eruption
+1300247	Melt Armor
+1300248	Gravitational collapsel
+1300249	Core Conversion
+1200251	When lining 4 or more Cores, damage start to increase up to 5.5x.
+1200252	x3.5 ATK and x1.5 RCV to Blue Force and Offence type ZM.
+1200253	x3.5 ATK and x1.5 HP to Green Force and Pysical type ZM.
+1200254	When reach 5 Combos, damage start to increase up to 4.5x.
+1200255	x5 to ATK when using 4 or more Forces.
+1400245	Change Blue and Green Cores to Red Cores.
+1400246	2x ATK to ofence Type ZMs for 1 turn.
+1400247	Massively reduce enemy's ATK for 1 turn
+1400248	Decrease 25% of enemy's current HP.
+1400249	Change the Core's location for 6 secs.
+1116	Avail
+100000	Login Bonuses of {0} Energy has been sent.\nTouch [OK] to receive your bonuses.
+1000575	Nyogtha
+1000576	Eternal Nyogtha
+1000577	Inpesca
+1000578	Eternal Inpesca
+1000579	Byatis
+1000580	Eternal Byatis
+1000581	Dagon
+1000582	Eternal Dagon
+1000583	Leniqua
+1000584	Eternal Leniqua
+1100256	Satellite Shield
+1100257	Rising Spear
+1100258	Neutron Explosion
+1100259	Electronic Storm
+1100260	Dual Wield
+1300250	Critical Strike
+1300251	Perfect Amor
+1300252	Acid Bullet
+1300253	Spectrum Blast
+1300254	Shadow Claw
+1200256	x3.5 ATK and x1.5 HP to Blue Force and Offence type ZM.
+1200257	When reach 8 Combos, damage start to increase up to 5.5x.
+1200258	When line 2 Cores, ATK starts to increase up to x4.5.
+1200259	x4.5 to ATK when combo counts are even, x3 to ATK when odd.
+1200260	x2.5 HP and RCV to Black Force ZM.
+1400250	Greatly delay enemy's ATK rate.
+1400251	Massively decrease damage taken from Enemy ZM.
+1400252	Corrupts all enemy ZMs.
+1400253	Change all selected vertical line to Yellow Core.
+1400254	Change 5 random Cores to Joker Cores.
+1000585	Prana
+1000586	Empress Prana
+1000587	Wibbel
+1000588	Empress Wibbel
+1000589	Yenicheri
+1000590	Empress Yenicheri
+1000591	Canaria
+1000592	Empress Canaria
+1000593	Scheherazade
+1000594	Empress Scheherazade
+1100261	Spitfire Phantom
+1100262	Misty Veil
+1100263	Giant Arms
+1100264	Optical Support Unit
+1100265	Cosmic Horizon
+1300255	Omega Flare
+1300256	Blue Universe
+1300257	Full Throttle
+1300258	Luminous Rush
+1300259	Dark Matter
+1200261	When attack with Red or Yellow or Black Cores, ATK starts to increase up to x5.
+1200262	When reach 2 or more Combos with Blue Core, damage start to increase up to 6.5x.
+1200263	x3 ATK and x2 HP to Green Force and Physical type ZMs.
+1200264	x3.5 ATK and x1.5 HP to Yellow Force and Zeta Drive type ZMs.
+1200265	When lining 4 or more Cores, damage start to increase up to 5x.
+1400255	Sacrify 30% of current HP to enhance ATK by x1.5.
+1400256	Change Yellow, Black and Heal Cores to Blue Cores.
+1400257	Reduce all ZM's skill turn count by 3.
+1400258	All attacks become mass-target for 2 turns.
+1400259	Change 3 selected Cores to Black Cores.
+1900213	Confinement
+1900214	Support
+1900215	Dysfonctionnement du Noyau
+1900216	Double attaque
+1900217	Arme initiale
+1900218	Core Tapping - Red
+1900219	Core Tapping - Blue
+1900220	Core Tapping - Green
+1900221	Core Tapping - Yellow
+1900222	Core Tapping - Black
+1900223	Core Tapping - Blaze
+1900224	Core Tapping - Cyclone
+1900225	Core Tapping - Dryad
+1900226	Core Tapping - Lightning
+1900227	Core Tapping - Curse
+1900228	Core Tapping - Trinity
+1900229	Core Tapping - Trinity
+1900230	Core Tapping - World
+1900231	Satellite Shield
+1900232	Critical Strike
+1900233	Sapphire Bless
+1900234	Aqua Eruption
+1900235	Snake Venom
+1900236	Poison Vortex
+1900237	Alpha Repair Droid
+1900238	Complete Repair
+1900239	Gambling
+1900240	Gambling
+1900241	Death Roulette
+1900242	Double attaque
+1900243	Triple tir
+1900244	Délai
+1900245	Changement total de noyau - soin
+1900246	Drainage de Noyau de réparation
+1900247	Début Force
+2500140	Attaque temporelle
+2500141	Limitée au rang 50
+2500142	Limitée au rang 100
+2500143	Illimitée
+2500150	Attaque temporelle
+2500151	Limitée au rang 50
+2500152	Limitée au rang 100
+2500153	Illimitée
+2500160	Attaque temporelle
+2500161	Limitée au rang 50
+2500162	Limitée au rang 100
+2500163	Illimitée
+2500170	Attaque temporelle
+2500171	Limitée au rang 50
+2500172	Limitée au rang 100
+2500173	Illimitée
+2500180	Attaque temporelle
+2500181	Limitée au rang 50
+2500182	Limitée au rang 100
+2500183	Illimitée

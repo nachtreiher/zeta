@@ -1,0 +1,4 @@
+# Keep game data byte-exact (no line-ending conversion)
+server/textassets/** -text
+server/cdn/** -text
+client/** -text

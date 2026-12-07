@@ -1,0 +1,4 @@
+	배수 수치	소모 ZD
+ZDGuage_index	x	y
+1	300	4
+2	350	4
