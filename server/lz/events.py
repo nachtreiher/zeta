@@ -3,7 +3,8 @@
 The client asks for the time each event list last changed (602 -> 204-208, 217) and only re-downloads a
 list whose time differs from the one it saved. Lists: 75 special planets, 302 planet bonuses, 304 skill-up
 bonuses, 301 capsule events, 310 gem-pack bonuses, 303 the monthly login calendar. "news" is the text of
-the in-game NEWS popup (201).
+the in-game NEWS popup (201). "coupons" are the codes for 700; while one is open, 213 shows the shop's
+coupon menu.
 
 Every timed entry has one of:
   "always": true                              open for the whole visible window (the next 7 days)
@@ -176,6 +177,23 @@ class Events:
                 bonus = e["bonus"]
                 return bonus[pack_index] if pack_index < len(bonus) else 0
         return 0
+
+    def coupon(self, code):
+        """The coupons entry with this code (any case), or None."""
+        code = code.strip().upper()
+        for e in self.get("coupons"):
+            if str(e.get("code", "")).upper() == code:
+                return e
+        return None
+
+    def coupon_open(self, entry, now_ms):
+        return _active(entry, now_ms)
+
+    def coupon_window(self, now_ms):  # 213: the shop shows the coupon menu only inside this window
+        spans = [(s, t) for e in self.get("coupons") for s, t in occurrences(e, now_ms) if s <= now_ms <= t]
+        if not spans:
+            return {"enabled": False, "start_ts": 0, "end_ts": 0}
+        return {"enabled": True, "start_ts": min(s for s, _ in spans), "end_ts": max(t for _, t in spans)}
 
     def special_capsule(self, now_ms):
         for e in self.get("gacha_events"):

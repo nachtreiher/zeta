@@ -113,6 +113,12 @@ CREATE TABLE IF NOT EXISTS payments (
     ts       INTEGER NOT NULL
 );
 CREATE INDEX IF NOT EXISTS payments_uid ON payments(uid);
+CREATE TABLE IF NOT EXISTS coupon_uses (
+    code     TEXT NOT NULL,                   -- events.json coupon code, upper case
+    uid      INTEGER NOT NULL,
+    ts       INTEGER NOT NULL,
+    PRIMARY KEY (code, uid)
+);
 CREATE TABLE IF NOT EXISTS playing (
     uid          INTEGER PRIMARY KEY,
     dungeon_id   INTEGER NOT NULL,

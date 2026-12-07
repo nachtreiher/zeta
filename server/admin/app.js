@@ -195,6 +195,7 @@ function eventSummary(ev) {
   for (const g of ev.gacha) items.push(["Special capsule", `${g.event_sub_type === 32 ? "Elemental" : "Madchen"} Armor, ${range(g)}`]);
   for (const g of ev.gem) items.push(["Gem-pack bonus", `${g.bonus_list.join(" / ")}, ${range(g)}`]);
   if (ev.calendar_today) items.push(["Today's login stamp", rewardText(ev.calendar_today)]);
+  for (const k of ev.coupons || []) items.push([`Coupon ${k.code}`, `${rewardText(k.reward)}, used ${k.used}${k.uses ? " of " + k.uses : ""} times, ${range(k)}`]);
   if (!items.length) return el("div", { class: "empty" }, "No event is running.");
   const list = el("div", { class: "ev-list" }, items.map(([a, b]) => el("div", { class: "ev" }, el("b", {}, a), el("span", { class: "muted" }, b))));
   if (ev.planet_bonuses_soon && ev.planet_bonuses_soon.length) {

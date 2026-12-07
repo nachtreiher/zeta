@@ -168,6 +168,24 @@ class EventsFile(unittest.TestCase):
         self.assertEqual(api.handle("PUT", "/api/events", {"text": json.dumps({"news": 5})})[0], 400)
         self.assertEqual(news(), "Line 1\n[FF0000]Line 2|")   # the refused files changed nothing
 
+    def test_coupons_are_checked_and_listed(self):
+        _, c, api, _ = setup(Events(self.path))
+
+        def put(coupons):
+            return api.handle("PUT", "/api/events", {"text": json.dumps({"coupons": coupons})})
+        good = {"code": "welcome26", "reward": [3, 10], "always": True}
+        for bad in ({**good, "code": "SHORT"}, {**good, "code": "TOOLONGCODE1"}, {**good, "code": "BAD-CODE1"},
+                    {**good, "reward": [4, 1]}, {**good, "reward": [5, 1, 999999, 1]}, {**good, "reward": []},
+                    {**good, "uses": -1}, {"code": "WELCOME26", "reward": [3, 10]}):
+            self.assertEqual(put([bad])[0], 400, bad)
+        self.assertEqual(put([good, {**good, "code": "WELCOME26"}])[0], 400)   # the same code twice
+        st, out = put([good])
+        self.assertEqual(st, 200, out)
+        self.assertEqual(c.send("/static_coupon/coupon/murodem/", "700", "code=WELCOME26")["cmderr"], 0)
+        live = api.handle("GET", "/api/events")[1]["active"]["coupons"]
+        self.assertEqual(live, [{"code": "WELCOME26", "reward": [3, 10, 0, 0], "uses": 0, "used": 1,
+                                 "end_ts": live[0]["end_ts"]}])
+
 
 class Meta(unittest.TestCase):
     def test_names(self):

@@ -213,6 +213,7 @@ def all_info(ctx, u):
         "200": block_server_time(ctx),
         "91": block_pay(ctx, u),
         "240": block_vip(ctx, u),
+        "213": ctx.events.coupon_window(ctx.now),
         **block_playing(ctx, u),
     }
 
@@ -323,6 +324,7 @@ def h_login(ctx):
         "91": block_pay(ctx, u),
         "240": block_vip(ctx, u),
         "200": block_server_time(ctx),
+        "213": ctx.events.coupon_window(ctx.now),
     }
 
 
@@ -1135,6 +1137,28 @@ def h_gacha_events(ctx):  # 301
     return {"list": ctx.events.gacha_events(ctx.now)}   # the reply body is the block itself
 
 
+# Lobby_Static_Coupon error codes (LangaugePack 9508, 9506, 9511, 9513)
+COUPON_UNKNOWN, COUPON_EXPIRED, COUPON_USED_UP, COUPON_ALREADY_REDEEMED = 500, 501, 502, 503
+
+
+def h_coupon(ctx):  # 700; the client reads nothing from the reply, so the changed balances ride as blocks
+    code = ctx.q.get("code", "").strip().upper()
+    entry = ctx.events.coupon(code) if code else None
+    if entry is None:
+        raise CmdErr(COUPON_UNKNOWN)
+    if not ctx.events.coupon_open(entry, ctx.now):
+        raise CmdErr(COUPON_EXPIRED)
+    if ctx.db.one("SELECT 1 FROM coupon_uses WHERE code=? AND uid=?", code, ctx.uid):
+        raise CmdErr(COUPON_ALREADY_REDEEMED)
+    limit = int(entry.get("uses", 0))
+    if limit and ctx.db.one("SELECT COUNT(*) AS n FROM coupon_uses WHERE code=?", code)["n"] >= limit:
+        raise CmdErr(COUPON_USED_UP)
+    rtype, num, mon_id, level = tuple(entry["reward"]) + (0,) * (4 - len(entry["reward"]))
+    ctx.db.run("INSERT INTO coupon_uses (code, uid, ts) VALUES (?, ?, ?)", code, ctx.uid, ctx.now)
+    grant(ctx, ctx.uid, rtype, num, mon_id, level or 1)
+    return reward_blocks(ctx, reload(ctx), [rtype])
+
+
 def h_gem_events(ctx):  # 310
     return {"list": ctx.events.gem_events(ctx.now)}   # the reply body is the block itself
 
@@ -1381,6 +1405,7 @@ ROUTES = {
     "/info/vip/murodem/": ("240", simple_block(block_vip), True),
     "/buy_gem/pay/murodem/": ("90", h_buy_gem, True),
     "/info/pay/murodem/": ("91", h_pay_info, True),
+    "/static_coupon/coupon/murodem/": ("700", h_coupon, True),
 }
 
 # Every command the 1.5.2.0 client can send (the client endpoint list plus a few

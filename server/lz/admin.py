@@ -19,7 +19,7 @@ import urllib.parse
 from . import handlers
 from .app import Ctx
 from .dungeon import robot_level_to_exp
-from .events import Events, kst
+from .events import Events, kst, occurrences
 from .gamedata import TEXTASSETS
 
 STATIC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "admin")
@@ -35,6 +35,7 @@ EDITABLE = {"gold": (0, 2_000_000_000), "gem": (0, 1_000_000), "helper_point": (
 PLANET_CATEGORIES = {0: "Normal", 1: "Special", 5: "Normal 2", 6: "Normal 3"}   # planet id // 1000
 PLUS_KEYS = ("reinforce_hp", "reinforce_atk", "reinforce_rec")
 MAX_BATCH = 50
+COUPON_CODE = re.compile(r"[A-Z0-9]{9,10}")   # Lobby_Static_Coupon: upper case, sent only when longer than 8, cut at 10
 
 
 class ApiError(Exception):
@@ -221,7 +222,42 @@ class AdminApi:
             "gacha": [dict(i) for i in live(ev.gacha_events(now))],
             "gem": [dict(i) for i in live(ev.gem_events(now))],
             "calendar_today": ev.calendar(kst(now).strftime("%Y-%m")).get(kst(now).day),
+            "coupons": self._live_coupons(ev, now),
         }
+
+    def _live_coupons(self, ev, now):
+        out = []
+        for e in ev.get("coupons"):
+            spans = [t for s, t in occurrences(e, now) if s <= now <= t]
+            if spans:
+                code = str(e["code"]).upper()
+                used = self.db.one("SELECT COUNT(*) AS n FROM coupon_uses WHERE code=?", code)["n"]
+                out.append({"code": code, "reward": list(e["reward"]) + [0] * (4 - len(e["reward"])),
+                            "uses": int(e.get("uses", 0)), "used": used, "end_ts": max(spans)})
+        return out
+
+    def _check_coupons(self, coupons):
+        if not isinstance(coupons, list):
+            raise ApiError("coupons must be a list")
+        seen = set()
+        for e in coupons:
+            if not isinstance(e, dict):
+                raise ApiError("each coupon must be an object { ... }")
+            code = str(e.get("code", "")).upper()
+            if not COUPON_CODE.fullmatch(code):
+                raise ApiError(f"coupon code {code!r}: use 9 or 10 letters and digits (the game needs at least 9)")
+            if code in seen:
+                raise ApiError(f"coupon code {code} is listed twice")
+            seen.add(code)
+            r = e.get("reward")
+            if not isinstance(r, list) or len(r) < 2 or r[0] not in REWARD_TYPES or not isinstance(r[1], int) or r[1] < 1:
+                raise ApiError(f"coupon {code}: reward must be [type, number] with a known type")
+            if r[0] == handlers.REWARD_ZM and (len(r) < 3 or r[2] not in self.robots):
+                raise ApiError(f"coupon {code}: a robot reward is [5, copies, robot id, level] with a known robot id")
+            if not isinstance(e.get("uses", 0), int) or e.get("uses", 0) < 0:
+                raise ApiError(f"coupon {code}: uses must be 0 (no limit) or more")
+            if not any(k in e for k in ("always", "start", "days")):
+                raise ApiError(f"coupon {code}: give \"always\": true, \"start\"/\"end\" or \"days\"")
 
     # ------------------------------------------------------------------ player edits
     def update_player(self, uid, body):
@@ -388,6 +424,7 @@ class AdminApi:
             raise ApiError(f"not valid JSON: line {e.lineno}, column {e.colno}: {e.msg}")
         if not isinstance(data, dict):
             raise ApiError("the file must be one JSON object { ... }")
+        self._check_coupons(data.get("coupons", []))
         trial = Events(data=data)
         try:   # build every list the client asks for, so a bad entry fails here and not in game
             now = self.clock()
