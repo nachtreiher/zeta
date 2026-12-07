@@ -120,7 +120,7 @@ CREATE TABLE IF NOT EXISTS coupon_uses (
     ts       INTEGER NOT NULL,
     PRIMARY KEY (code, uid)
 );
-CREATE TABLE IF NOT EXISTS social_claims (     -- 1-gem rewards of Shop > Facebook / Twitter / Video (306-308)
+CREATE TABLE IF NOT EXISTS social_claims (     -- 1-gem rewards of Shop > Facebook / Twitter / Video (306-308) and store review (305)
     uid      INTEGER NOT NULL,
     kind     TEXT NOT NULL,
     ts       INTEGER NOT NULL,

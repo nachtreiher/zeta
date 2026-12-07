@@ -86,11 +86,11 @@ class SmallPacketsTest(unittest.TestCase):
         gems = lambda: app.db.one("SELECT gem FROM users WHERE uid=?", int(c.uid))["gem"]  # noqa: E731
         start = gems()
         for path, pkt in (("/facebook_event/event/murodem/", "306"), ("/twitter_event/event/murodem/", "307"),
-                          ("/youtube_event/event/murodem/", "308")):
+                          ("/youtube_event/event/murodem/", "308"), ("/review_event/event/murodem/", "305")):
             r = c.send(path, pkt)
             self.assertEqual(r["22"]["gem"], gems())
             self.assertNotIn("22", c.send(path, pkt))
-        self.assertEqual(gems(), start + 3)
+        self.assertEqual(gems(), start + 4)
 
 
 if __name__ == "__main__":

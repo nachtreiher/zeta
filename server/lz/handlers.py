@@ -1182,7 +1182,9 @@ SOCIAL_GEMS = 1   # LangaugePack 3013/3015/3017, 9507: "1 Gem Stone has been add
 
 
 def social_reward(kind):
-    def run(ctx):  # 306-308: Shop > Like Facebook / Follow Twitter / LINEZETA Video, once per player each
+    def run(ctx):  # 306-308: Shop > Like Facebook / Follow Twitter / LINEZETA Video, once per player each.
+        # 305 (store review) uses the same reward. The client has Send_ReviewEventUse, but its review
+        # dialog (Lobby_Result, strings 2119/2120, after a first planet clear) only opens the store page.
         user(ctx)
         if ctx.db.one("SELECT 1 FROM social_claims WHERE uid=? AND kind=?", ctx.uid, kind):
             return {}
@@ -1668,6 +1670,7 @@ ROUTES = {
     "/facebook_event/event/murodem/": ("306", social_reward("facebook"), True),
     "/twitter_event/event/murodem/": ("307", social_reward("twitter"), True),
     "/youtube_event/event/murodem/": ("308", social_reward("youtube"), True),
+    "/review_event/event/murodem/": ("305", social_reward("review"), True),
     "/update_channel/chat/murodem/": ("401", h_change_channel, True),
     "/info/recommend/murodem/": ("250", h_referral_info, True),
     "/recommend_user/recommend/murodem/": ("251", h_refer, True),
