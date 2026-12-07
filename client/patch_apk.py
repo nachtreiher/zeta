@@ -66,7 +66,9 @@ def base_url(host, cdn_port):
     """Return "http://HOST" or "http://HOST:PORT" for the download server, after checking HOST."""
     if not re.fullmatch(r"[A-Za-z0-9.-]+", host or ""):
         raise PatchError(f"--host must be an IPv4 address or a domain name, without http:// or a port: {host!r}")
-    url = f"http://{host}" if cdn_port == 80 else f"http://{host}:{cdn_port}"
+    if not 1 <= cdn_port <= 65535:
+        raise PatchError(f"--cdn-port must be between 1 and 65535: {cdn_port}")
+    url =f"http://{host}" if cdn_port == 80 else f"http://{host}:{cdn_port}"
     if len(url + "/live") > MAX_LANGUAGE_URL:
         raise PatchError(f"the address {url}/live has {len(url + '/live')} characters; "
                          f"the client allows at most {MAX_LANGUAGE_URL}. Use a shorter host name or an IP address.")
@@ -166,6 +168,8 @@ def patch_dll(dll, url):
 
 def check_input(apk_path):
     """Stop unless APK_PATH is the original LINEZETA 1.5.2.0 APK (not another version, not already patched)."""
+    if not os.path.isfile(apk_path):
+        raise PatchError(f"{apk_path} not found")
     digest = hashlib.sha256()
     with open(apk_path, "rb") as f:
         for block in iter(lambda: f.read(1 << 20), b""):
@@ -244,7 +248,8 @@ def find_keytool():
     names = ["keytool.exe", "keytool"] if os.name == "nt" else ["keytool"]
     java = shutil.which("java")
     if java:
-        result = subprocess.run([java, "-XshowSettings:properties", "-version"], capture_output=True, text=True)
+        result = subprocess.run([java, "-XshowSettings:properties", "-version"],
+                                capture_output=True, text=True, errors="replace")
         found = re.search(r"java\.home = (.+)", result.stderr)
         if found:
             for candidate in names:
@@ -259,7 +264,12 @@ def find_keytool():
 
 
 def _run(cmd):
-    result = subprocess.run(cmd, capture_output=True, text=True)
+    """Run a tool; on failure raise PatchError with its output."""
+    try:
+        # errors="replace": tool messages in the system language must not stop the script
+        result = subprocess.run(cmd, capture_output=True, text=True, errors="replace")
+    except OSError as e:
+        raise PatchError(f"cannot start {cmd[0]}: {e}")
     if result.returncode != 0:
         output = (result.stdout + result.stderr).strip()
         raise PatchError(f"{os.path.basename(cmd[0])} failed (exit code {result.returncode}):\n{output}")
@@ -286,27 +296,27 @@ def main(argv=None):
     out = os.path.abspath(args.out)
     try:
         base_url(args.host, args.cdn_port)
+        if not os.path.isdir(os.path.dirname(out)):
+            raise PatchError(f"the output folder {os.path.dirname(out)} does not exist")
         check_input(args.apk)
         zipalign = find_build_tool("zipalign", args.build_tools)
         apksigner = find_build_tool("apksigner", args.build_tools)
         ensure_keystore(find_keytool(), KEYSTORE)
         with tempfile.TemporaryDirectory() as work:
+            # All steps work in a temporary folder; only a verified APK is moved to the output path.
             unsigned = os.path.join(work, "unsigned.apk")
             aligned = os.path.join(work, "aligned.apk")
+            signed = os.path.join(work, "signed.apk")
             with zipfile.ZipFile(args.apk) as apk:
                 changes = changed_files(apk, args.host, args.cdn_port)
             write_unsigned(args.apk, unsigned, changes)
             _run([zipalign, "-p", "-f", "4", unsigned, aligned])
-            try:
-                # v4 off: it would write an extra .idsig file next to the APK
-                _run([apksigner, "sign", "--ks", KEYSTORE, "--ks-pass", "pass:" + KEY_PASSWORD,
-                      "--key-pass", "pass:" + KEY_PASSWORD, "--ks-key-alias", KEY_ALIAS,
-                      "--v4-signing-enabled", "false", "--out", out, aligned])
-                _run([apksigner, "verify", out])
-            except PatchError:
-                if os.path.exists(out):
-                    os.remove(out)
-                raise
+            # v4 off: it would write an extra .idsig file next to the APK
+            _run([apksigner, "sign", "--ks", KEYSTORE, "--ks-pass", "pass:" + KEY_PASSWORD,
+                  "--key-pass", "pass:" + KEY_PASSWORD, "--ks-key-alias", KEY_ALIAS,
+                  "--v4-signing-enabled", "false", "--out", signed, aligned])
+            _run([apksigner, "verify", signed])
+            shutil.move(signed, out)
     except PatchError as e:
         print(f"error: {e}", file=sys.stderr)
         return 1
