@@ -1137,6 +1137,54 @@ def h_gacha_events(ctx):  # 301
     return {"list": ctx.events.gacha_events(ctx.now)}   # the reply body is the block itself
 
 
+# --------------------------------------------------------------------------- referral (Lobby_Recommendation)
+REFER_BAD_ID = 1         # any error but 107 shows string 146 "Please check your Friend's ID"
+REFER_ALREADY = 107      # string 313 "You have already recommended on this device"
+REFERRAL_LAST_ROW = 21   # Recommend rows 1-20 are per count; the client shows row 21 for every count past 20
+
+
+def referral_count(ctx, uid):
+    return ctx.db.one("SELECT COUNT(*) AS n FROM users WHERE referred_by=?", uid)["n"]
+
+
+def grant_referral_row(ctx, row):
+    for rtype, val in ctx.gd.referral.get(row, []):
+        if rtype == REWARD_ZM:
+            grant(ctx, ctx.uid, rtype, 1, val, 1)
+        else:
+            grant(ctx, ctx.uid, rtype, val)
+    return reward_blocks(ctx, reload(ctx), [t for t, _ in ctx.gd.referral.get(row, [])])
+
+
+def h_referral_info(ctx):  # 250; the reply body is the block itself
+    u = user(ctx)
+    claimed = [r["num"] for r in ctx.db.all("SELECT num FROM referral_claims WHERE uid=? ORDER BY num", ctx.uid)]
+    return {"did_recommend": u["referred_by"] != 0, "get_recommend_count": referral_count(ctx, ctx.uid),
+            "get_reward_list": claimed}
+
+
+def h_refer(ctx):  # 251 to_uid=: name the player who invited you; you get Recommend row 0
+    u = user(ctx)
+    to = q_int(ctx, "to_uid")
+    if u["referred_by"] or (u["udid"] and ctx.db.one(
+            "SELECT 1 FROM users WHERE udid=? AND referred_by!=0", u["udid"])):
+        raise CmdErr(REFER_ALREADY)
+    if to == ctx.uid or ctx.db.one("SELECT 1 FROM users WHERE uid=? AND initialized=1", to) is None:
+        raise CmdErr(REFER_BAD_ID)
+    ctx.db.run("UPDATE users SET referred_by=? WHERE uid=?", to, ctx.uid)
+    return grant_referral_row(ctx, 0)
+
+
+def h_referral_reward(ctx):  # 252 num=: the reward for reaching that many referrals
+    num = q_int(ctx, "num")
+    if not 1 <= num <= referral_count(ctx, ctx.uid):
+        raise CmdErr(1)
+    if ctx.db.one("SELECT 1 FROM referral_claims WHERE uid=? AND num=?", ctx.uid, num):
+        raise CmdErr(1)
+    ctx.db.run("INSERT INTO referral_claims (uid, num, ts) VALUES (?, ?, ?)", ctx.uid, num, ctx.now)
+    return grant_referral_row(ctx, min(num, REFERRAL_LAST_ROW))
+
+
 # Lobby_Static_Coupon error codes (LangaugePack 9508, 9506, 9511, 9513)
 COUPON_UNKNOWN, COUPON_EXPIRED, COUPON_USED_UP, COUPON_ALREADY_REDEEMED = 500, 501, 502, 503
 
@@ -1406,6 +1454,9 @@ ROUTES = {
     "/buy_gem/pay/murodem/": ("90", h_buy_gem, True),
     "/info/pay/murodem/": ("91", h_pay_info, True),
     "/static_coupon/coupon/murodem/": ("700", h_coupon, True),
+    "/info/recommend/murodem/": ("250", h_referral_info, True),
+    "/recommend_user/recommend/murodem/": ("251", h_refer, True),
+    "/get_user_reward/recommend/murodem/": ("252", h_referral_reward, True),
 }
 
 # Every command the 1.5.2.0 client can send (the client endpoint list plus a few

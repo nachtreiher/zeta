@@ -44,10 +44,10 @@ def new_app():
     return App(DB(":memory:"), GD, log=lambda *_: None)
 
 
-def create_character(c, nick="Pilot", base=5):
-    assert c.send("/new/murodel/", "101", "password=abcDEF123&udid=dev1&lang_index=1",
+def create_character(c, nick="Pilot", base=5, udid="dev1"):
+    assert c.send("/new/murodel/", "101", f"password=abcDEF123&udid={udid}&lang_index=1",
                   login=True, use_token=False)["cmderr"] == 0
-    c.send("/login/murodel/" + c.uid, "102", "password=abcDEF123&udid=dev1", login=True, use_token=False)
+    c.send("/login/murodel/" + c.uid, "102", f"password=abcDEF123&udid={udid}", login=True, use_token=False)
     c.send("/login/murodem/", "103", "key=&platform=android")
     init = c.send("/init/user/murodem/", "10", f"nick={nick}&base_type={base}")
     c.send("/set_ship/pilot/murodem/", "97", "index=10000")
@@ -104,7 +104,7 @@ class NewPlayerFlow(unittest.TestCase):
     def test_unimplemented_endpoint_still_answers(self):
         c = Client(new_app())
         create_character(c)
-        self.assertEqual(c.send("/info/recommend/murodem/", "250"), {"cmderr": 0})
+        self.assertEqual(c.send("/ping/common/murodem/", "203"), {"cmderr": 0})
 
     def test_set_team_rejects_unowned_slots(self):
         c = Client(new_app())

@@ -35,7 +35,8 @@ CREATE TABLE IF NOT EXISTS users (
     month_key       TEXT NOT NULL DEFAULT '',     -- login calendar: Korean-time month 'YYYY-MM'
     month_login     INTEGER NOT NULL DEFAULT 0,   --   and the login days in it (300 "sum")
     vip_end_ts      INTEGER NOT NULL DEFAULT 0,   -- ms: VIP service ends (240)
-    vvip_end_ts     INTEGER NOT NULL DEFAULT 0    -- ms: VVIP service ends
+    vvip_end_ts     INTEGER NOT NULL DEFAULT 0,   -- ms: VVIP service ends
+    referred_by     INTEGER NOT NULL DEFAULT 0    -- uid this player entered as referrer (251)
 );
 CREATE TABLE IF NOT EXISTS monsters (
     slot_index      INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -119,6 +120,12 @@ CREATE TABLE IF NOT EXISTS coupon_uses (
     ts       INTEGER NOT NULL,
     PRIMARY KEY (code, uid)
 );
+CREATE TABLE IF NOT EXISTS referral_claims (   -- referral count rewards claimed (252)
+    uid      INTEGER NOT NULL,
+    num      INTEGER NOT NULL,
+    ts       INTEGER NOT NULL,
+    PRIMARY KEY (uid, num)
+);
 CREATE TABLE IF NOT EXISTS playing (
     uid          INTEGER PRIMARY KEY,
     dungeon_id   INTEGER NOT NULL,
@@ -155,6 +162,8 @@ class DB:
         if "vip_end_ts" not in have:
             self.conn.execute("ALTER TABLE users ADD COLUMN vip_end_ts INTEGER NOT NULL DEFAULT 0")
             self.conn.execute("ALTER TABLE users ADD COLUMN vvip_end_ts INTEGER NOT NULL DEFAULT 0")
+        if "referred_by" not in have:
+            self.conn.execute("ALTER TABLE users ADD COLUMN referred_by INTEGER NOT NULL DEFAULT 0")
         mail = {r["name"] for r in self.conn.execute("PRAGMA table_info(mail)")}
         if "from_uid" not in mail:
             self.conn.execute("ALTER TABLE mail ADD COLUMN from_uid INTEGER NOT NULL DEFAULT 0")
