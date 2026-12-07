@@ -12,12 +12,21 @@ What the patcher changes in the original APK (everything else is copied byte for
 5. Signature: the old signature is removed; the APK is aligned and signed with zipalign and apksigner from the
    Android SDK build-tools, with a key made by keytool from the JDK.
 """
+import hashlib
+import os
 import re
 import struct
+import zipfile
 
 
 class PatchError(Exception):
     """A problem the user can fix (bad option, missing tool, wrong input file)."""
+
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+DEFAULT_APK = os.path.join(HERE, "LINEZETA_1.5.2.0.apk")
+REVIVAL_DEX = os.path.join(HERE, "revival", "classes.dex")
+ORIGINAL_SHA256 = "dbc26dd40d9732374aed2b8cda42f696a7b4515c0afa546b6eb34311b0ad5dc4"
 
 
 # Files inside the APK
@@ -143,3 +152,43 @@ def patch_dll(dll, url):
     new_entry = bytes([len(new) + 1]) + new + b"\x00"
     at = dll.index(old_entry)
     return dll[:at] + new_entry + dll[at + len(new_entry):]
+
+
+def check_input(apk_path):
+    """Stop unless APK_PATH is the original LINEZETA 1.5.2.0 APK (not another version, not already patched)."""
+    digest = hashlib.sha256()
+    with open(apk_path, "rb") as f:
+        for block in iter(lambda: f.read(1 << 20), b""):
+            digest.update(block)
+    if digest.hexdigest() != ORIGINAL_SHA256:
+        raise PatchError(f"{apk_path} is not the original LINEZETA 1.5.2.0 APK (SHA-256 does not match)")
+
+
+def changed_files(apk, host, cdn_port):
+    """Return {entry name: new bytes} for every file that the patcher changes in the APK."""
+    url = base_url(host, cdn_port)
+    serverlist = apk.read(SERVERLIST)
+    changes = {
+        SERVERLIST: write_text_asset(serverlist, server_list(read_text_asset(serverlist), host, cdn_port)),
+        DLL: patch_dll(apk.read(DLL), url + "/live"),
+    }
+    for path in LANGUAGE_PACKS:
+        pack = apk.read(path)
+        changes[path] = write_text_asset(pack, add_copyright(read_text_asset(pack)))
+    with open(REVIVAL_DEX, "rb") as f:
+        changes["classes.dex"] = f.read()
+    return changes
+
+
+def write_unsigned(apk_path, out_path, changes):
+    """Copy the APK to OUT_PATH with CHANGES applied and without the old signature (META-INF/).
+    Each entry keeps its name, date and compression method."""
+    with zipfile.ZipFile(apk_path) as src, zipfile.ZipFile(out_path, "w") as dst:
+        for info in src.infolist():
+            if info.filename.startswith("META-INF/"):
+                continue
+            new_info = zipfile.ZipInfo(info.filename, info.date_time)
+            new_info.compress_type = info.compress_type
+            new_info.external_attr = info.external_attr
+            data = changes[info.filename] if info.filename in changes else src.read(info)
+            dst.writestr(new_info, data)

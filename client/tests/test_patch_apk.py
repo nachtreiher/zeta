@@ -1,7 +1,9 @@
 """Tests for the client patcher (client/patch_apk.py)."""
 import os
+import shutil
 import struct
 import sys
+import tempfile
 import unittest
 import zipfile
 
@@ -70,6 +72,35 @@ class TestEdits(PatcherTest):
         old = "http://download.linezeta.com/live".encode("utf-16-le")
         self.assertNotIn(b"\x43" + old + b"\x00", out)
         self.assertIn("http://download.linezeta.com/live_kakao".encode("utf-16-le"), out)  # other entries kept
+
+
+class TestUnsignedApk(PatcherTest):
+    def test_check_input(self):
+        patch_apk.check_input(patch_apk.DEFAULT_APK)  # the original passes
+        with tempfile.TemporaryDirectory() as d:
+            bad = os.path.join(d, "x.apk")
+            shutil.copy(patch_apk.DEFAULT_APK, bad)
+            with open(bad, "ab") as f:
+                f.write(b"x")
+            with self.assertRaises(patch_apk.PatchError):
+                patch_apk.check_input(bad)
+
+    def test_write_unsigned(self):
+        changes = patch_apk.changed_files(self.apk, "10.0.2.2", 80)
+        self.assertEqual(set(changes),
+                         {patch_apk.SERVERLIST, patch_apk.DLL, "classes.dex", *patch_apk.LANGUAGE_PACKS})
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, "u.apk")
+            patch_apk.write_unsigned(patch_apk.DEFAULT_APK, out, changes)
+            with zipfile.ZipFile(out) as z:
+                names = z.namelist()
+                self.assertFalse([n for n in names if n.startswith("META-INF/")])
+                self.assertEqual(set(names), {n for n in self.apk.namelist() if not n.startswith("META-INF/")})
+                for info in z.infolist():
+                    old = self.apk.getinfo(info.filename)
+                    self.assertEqual(info.compress_type, old.compress_type, info.filename)
+                    expected = changes.get(info.filename) or self.apk.read(old)
+                    self.assertEqual(z.read(info), expected, info.filename)
 
 
 if __name__ == "__main__":
