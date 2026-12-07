@@ -2,10 +2,12 @@
 import os
 import shutil
 import struct
+import subprocess
 import sys
 import tempfile
 import unittest
 import zipfile
+from unittest import mock
 
 CLIENT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, CLIENT)
@@ -14,6 +16,16 @@ import patch_apk  # noqa: E402
 
 ORIGINAL_APK = os.path.join(CLIENT, "LINEZETA_1.5.2.0.apk")
 ZETA_LINES = b"\\nZETA - A private server implementation for LINEZETA\\nhttps://github.com/nachtreiher/zeta\\n"
+
+
+def tools_available():
+    try:
+        patch_apk.find_build_tool("zipalign", None)
+        patch_apk.find_build_tool("apksigner", None)
+        patch_apk.find_keytool()
+        return True
+    except patch_apk.PatchError:
+        return False
 
 
 class PatcherTest(unittest.TestCase):
@@ -101,6 +113,58 @@ class TestUnsignedApk(PatcherTest):
                     self.assertEqual(info.compress_type, old.compress_type, info.filename)
                     expected = changes.get(info.filename) or self.apk.read(old)
                     self.assertEqual(z.read(info), expected, info.filename)
+
+
+class TestCommandLine(PatcherTest):
+    def test_bad_host_writes_nothing(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, "o.apk")
+            self.assertEqual(patch_apk.main(["--host", "a-very-long-host-name.example.org", "--out", out]), 1)
+            self.assertEqual(os.listdir(d), [])
+
+    def test_missing_build_tools(self):
+        with tempfile.TemporaryDirectory() as d, mock.patch.dict(os.environ, {
+                "ANDROID_HOME": d, "ANDROID_SDK_ROOT": d, "LOCALAPPDATA": d, "HOME": d, "USERPROFILE": d,
+                "PATH": ""}):
+            with self.assertRaises(patch_apk.PatchError) as e:
+                patch_apk.find_build_tool("zipalign", None)
+        self.assertIn("zipalign", str(e.exception))
+        self.assertIn("--build-tools", str(e.exception))
+
+    def test_default_paths_follow_script(self):
+        here = os.path.dirname(os.path.abspath(patch_apk.__file__))
+        self.assertEqual(os.path.dirname(patch_apk.DEFAULT_APK), here)
+        self.assertEqual(os.path.dirname(patch_apk.KEYSTORE), here)
+
+    @unittest.skipUnless(tools_available(), "JDK or Android build-tools not found")
+    def test_failed_tool_leaves_nothing(self):
+        real_run = subprocess.run
+
+        def fake_run(cmd, *a, **k):
+            if "apksigner" in os.path.basename(cmd[0]) and "sign" in cmd:
+                open(cmd[cmd.index("--out") + 1], "wb").close()  # a half-made output
+                return subprocess.CompletedProcess(cmd, 1, "", "boom")
+            return real_run(cmd, *a, **k)
+
+        with tempfile.TemporaryDirectory() as d, mock.patch("subprocess.run", fake_run):
+            out = os.path.join(d, "o.apk")
+            self.assertEqual(patch_apk.main(["--host", "10.0.2.2", "--out", out]), 1)
+            self.assertEqual(os.listdir(d), [])
+
+    @unittest.skipUnless(tools_available(), "JDK or Android build-tools not found")
+    def test_end_to_end(self):
+        with tempfile.TemporaryDirectory() as d:
+            out = os.path.join(d, "LINEZETA_zeta.apk")
+            cwd = os.getcwd()
+            os.chdir(d)
+            try:
+                self.assertEqual(patch_apk.main(["--host", "10.0.2.2", "--out", out]), 0)
+            finally:
+                os.chdir(cwd)
+            self.assertEqual(os.listdir(d), ["LINEZETA_zeta.apk"])  # no temporary files left
+            with zipfile.ZipFile(out) as z:
+                self.assertIn(b"http://10.0.2.2/live/", patch_apk.read_text_asset(z.read(patch_apk.SERVERLIST)))
+                self.assertTrue(any(n.startswith("META-INF/") and n.endswith(".RSA") for n in z.namelist()))
 
 
 if __name__ == "__main__":

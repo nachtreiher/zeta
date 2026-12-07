@@ -12,10 +12,15 @@ What the patcher changes in the original APK (everything else is copied byte for
 5. Signature: the old signature is removed; the APK is aligned and signed with zipalign and apksigner from the
    Android SDK build-tools, with a key made by keytool from the JDK.
 """
+import argparse
 import hashlib
 import os
 import re
+import shutil
 import struct
+import subprocess
+import sys
+import tempfile
 import zipfile
 
 
@@ -27,6 +32,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DEFAULT_APK = os.path.join(HERE, "LINEZETA_1.5.2.0.apk")
 REVIVAL_DEX = os.path.join(HERE, "revival", "classes.dex")
 ORIGINAL_SHA256 = "dbc26dd40d9732374aed2b8cda42f696a7b4515c0afa546b6eb34311b0ad5dc4"
+
+# Signing key, made on the first run and used again later, so a new build installs over an older one.
+KEYSTORE = os.path.join(HERE, "zeta.keystore")
+KEY_ALIAS = "zeta"
+KEY_PASSWORD = "zetazeta"  # keytool needs at least 6 characters
 
 
 # Files inside the APK
@@ -192,3 +202,118 @@ def write_unsigned(apk_path, out_path, changes):
             new_info.external_attr = info.external_attr
             data = changes[info.filename] if info.filename in changes else src.read(info)
             dst.writestr(new_info, data)
+
+
+def _version_key(name):
+    return [int(part) if part.isdigit() else -1 for part in re.split(r"[.-]", name)]
+
+
+def find_build_tool(name, build_tools):
+    """Return the path of an Android SDK build-tools program ("zipalign" or "apksigner")."""
+    names = [name + ".exe", name + ".bat", name] if os.name == "nt" else [name]
+    folders = []
+    if build_tools:
+        folders.append(build_tools)
+    else:
+        sdks = [os.environ.get("ANDROID_HOME"), os.environ.get("ANDROID_SDK_ROOT")]
+        if os.name == "nt":
+            sdks.append(os.path.join(os.environ.get("LOCALAPPDATA", ""), "Android", "Sdk"))
+        else:
+            sdks.append(os.path.join(os.path.expanduser("~"), "Android", "Sdk"))
+        for sdk in sdks:
+            root = os.path.join(sdk, "build-tools") if sdk else ""
+            if root and os.path.isdir(root):
+                for version in sorted(os.listdir(root), key=_version_key, reverse=True):
+                    folders.append(os.path.join(root, version))
+    for folder in folders:
+        for candidate in names:
+            path = os.path.join(folder, candidate)
+            if os.path.isfile(path):
+                return path
+    if not build_tools:
+        for candidate in names:
+            path = shutil.which(candidate)
+            if path:
+                return path
+    raise PatchError(f"{name} not found. Install the Android SDK build-tools (Android Studio has them), "
+                     f"or give their folder with --build-tools.")
+
+
+def find_keytool():
+    """Return the path of keytool from the JDK of the java program on PATH."""
+    names = ["keytool.exe", "keytool"] if os.name == "nt" else ["keytool"]
+    java = shutil.which("java")
+    if java:
+        result = subprocess.run([java, "-XshowSettings:properties", "-version"], capture_output=True, text=True)
+        found = re.search(r"java\.home = (.+)", result.stderr)
+        if found:
+            for candidate in names:
+                path = os.path.join(found.group(1).strip(), "bin", candidate)
+                if os.path.isfile(path):
+                    return path
+    for candidate in names:
+        path = shutil.which(candidate)
+        if path:
+            return path
+    raise PatchError("keytool not found. Install a JDK (Android Studio has one) and put its java on PATH.")
+
+
+def _run(cmd):
+    result = subprocess.run(cmd, capture_output=True, text=True)
+    if result.returncode != 0:
+        output = (result.stdout + result.stderr).strip()
+        raise PatchError(f"{os.path.basename(cmd[0])} failed (exit code {result.returncode}):\n{output}")
+
+
+def ensure_keystore(keytool, path):
+    """Make the signing key at PATH if it does not exist yet."""
+    if os.path.isfile(path):
+        return
+    print(f"Making a new signing key: {path}")
+    _run([keytool, "-genkeypair", "-keystore", path, "-storetype", "PKCS12",
+          "-storepass", KEY_PASSWORD, "-keypass", KEY_PASSWORD, "-alias", KEY_ALIAS,
+          "-keyalg", "RSA", "-keysize", "2048", "-validity", "10000", "-dname", "CN=ZETA"])
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(description="Make a LINEZETA 1.5.2.0 APK that connects to a ZETA server.")
+    parser.add_argument("--host", required=True, help="IPv4 address or domain name of the ZETA server")
+    parser.add_argument("--cdn-port", type=int, default=80, help="port of the download server (default 80)")
+    parser.add_argument("--apk", default=DEFAULT_APK, help="original LINEZETA 1.5.2.0 APK")
+    parser.add_argument("--out", default="LINEZETA_zeta.apk", help="output APK (default LINEZETA_zeta.apk)")
+    parser.add_argument("--build-tools", help="folder with zipalign and apksigner (Android SDK build-tools)")
+    args = parser.parse_args(argv)
+    out = os.path.abspath(args.out)
+    try:
+        base_url(args.host, args.cdn_port)
+        check_input(args.apk)
+        zipalign = find_build_tool("zipalign", args.build_tools)
+        apksigner = find_build_tool("apksigner", args.build_tools)
+        ensure_keystore(find_keytool(), KEYSTORE)
+        with tempfile.TemporaryDirectory() as work:
+            unsigned = os.path.join(work, "unsigned.apk")
+            aligned = os.path.join(work, "aligned.apk")
+            with zipfile.ZipFile(args.apk) as apk:
+                changes = changed_files(apk, args.host, args.cdn_port)
+            write_unsigned(args.apk, unsigned, changes)
+            _run([zipalign, "-p", "-f", "4", unsigned, aligned])
+            try:
+                # v4 off: it would write an extra .idsig file next to the APK
+                _run([apksigner, "sign", "--ks", KEYSTORE, "--ks-pass", "pass:" + KEY_PASSWORD,
+                      "--key-pass", "pass:" + KEY_PASSWORD, "--ks-key-alias", KEY_ALIAS,
+                      "--v4-signing-enabled", "false", "--out", out, aligned])
+                _run([apksigner, "verify", out])
+            except PatchError:
+                if os.path.exists(out):
+                    os.remove(out)
+                raise
+    except PatchError as e:
+        print(f"error: {e}", file=sys.stderr)
+        return 1
+    print(f"Done: {out}")
+    print(f'Android 14 and newer: install with "adb install --bypass-low-target-sdk-block {out}".')
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,5 +1,6 @@
 # Local reverse-engineering material (not published)
 research/
+docs/
 
 # Runtime data and logs
 server/data/
@@ -14,3 +15,7 @@ __pycache__/
 CLAUDE.md
 AGENTS.md
 EXTRA.md
+
+# Client patcher: local signing key and output
+client/zeta.keystore
+LINEZETA_zeta.apk
