@@ -33,7 +33,9 @@ CREATE TABLE IF NOT EXISTS users (
     initialized     INTEGER NOT NULL DEFAULT 0,
     last_seen_ts    INTEGER NOT NULL DEFAULT 0,   -- ms of the last login (friend list "play_ts")
     month_key       TEXT NOT NULL DEFAULT '',     -- login calendar: Korean-time month 'YYYY-MM'
-    month_login     INTEGER NOT NULL DEFAULT 0    --   and the login days in it (300 "sum")
+    month_login     INTEGER NOT NULL DEFAULT 0,   --   and the login days in it (300 "sum")
+    vip_end_ts      INTEGER NOT NULL DEFAULT 0,   -- ms: VIP service ends (240)
+    vvip_end_ts     INTEGER NOT NULL DEFAULT 0    -- ms: VVIP service ends
 );
 CREATE TABLE IF NOT EXISTS monsters (
     slot_index      INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -144,6 +146,9 @@ class DB:
             self.conn.execute("ALTER TABLE users ADD COLUMN month_login INTEGER NOT NULL DEFAULT 0")
         if "last_seen_ts" not in have:
             self.conn.execute("ALTER TABLE users ADD COLUMN last_seen_ts INTEGER NOT NULL DEFAULT 0")
+        if "vip_end_ts" not in have:
+            self.conn.execute("ALTER TABLE users ADD COLUMN vip_end_ts INTEGER NOT NULL DEFAULT 0")
+            self.conn.execute("ALTER TABLE users ADD COLUMN vvip_end_ts INTEGER NOT NULL DEFAULT 0")
         mail = {r["name"] for r in self.conn.execute("PRAGMA table_info(mail)")}
         if "from_uid" not in mail:
             self.conn.execute("ALTER TABLE mail ADD COLUMN from_uid INTEGER NOT NULL DEFAULT 0")

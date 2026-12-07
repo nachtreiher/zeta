@@ -212,6 +212,7 @@ def all_info(ctx, u):
         "72": {"slot_index": u["leader_slot"]},
         "200": block_server_time(ctx),
         "91": block_pay(ctx, u),
+        "240": block_vip(ctx, u),
         **block_playing(ctx, u),
     }
 
@@ -320,6 +321,7 @@ def h_login(ctx):
         "300": {"sum": calendar_day(u)},
         "309": {"sum": u["beginner_sum"], "join_date": joined.strftime("%Y%m%d")},  # RUtil.GetLoginSinceDay: yyyyMMdd
         "91": block_pay(ctx, u),
+        "240": block_vip(ctx, u),
         "200": block_server_time(ctx),
     }
 
@@ -345,6 +347,7 @@ def calendar_day(u):
 # Reward types (Lobby_Login_Bonus_NewBeginner.GetBonusString / LangaugePack 1359-1366)
 REWARD_COLUMNS = {1: "gold", 2: "helper_point", 3: "gem", 8: "ticket", 9: "zeta_ticket"}
 REWARD_ZM = 5  # a robot: id = MONSTER_INFO index, level
+REWARD_VIP, REWARD_VVIP = 6, 7  # number = days of service
 
 
 def grant(ctx, uid, rtype, num, mon_id=0, level=1):
@@ -355,7 +358,8 @@ def grant(ctx, uid, rtype, num, mon_id=0, level=1):
         info = ctx.gd.monster(mon_id)
         for _ in range(max(1, num)):
             add_monster(ctx, uid, mon_id, robot_level_to_exp(level, info["exp_type"]) if info else 0)
-    # 6/7 (VIP/VVIP days) are not implemented yet
+    elif rtype in (REWARD_VIP, REWARD_VVIP) and num:
+        add_vip(ctx, uid, VIP if rtype == REWARD_VIP else VVIP, num)
 
 
 # A new pilot owns the starter (box 0) and two more robots (boxes 1-2). The tutorial selects
@@ -517,6 +521,20 @@ REWARD_BLOCKS = {1: ("23", "gold"), 2: ("27", "point"), 3: ("22", "gem"), 8: ("2
                  9: ("30", "zeta_ticket")}
 
 
+def reward_blocks(ctx, u, rtypes):
+    """The blocks the client needs after these reward types were granted."""
+    out = {}
+    for rtype in rtypes:
+        if rtype == REWARD_ZM:
+            out["41"] = block_inven(ctx, u)
+        elif rtype in (REWARD_VIP, REWARD_VVIP):
+            out["240"] = block_vip(ctx, u)
+        elif rtype in REWARD_BLOCKS:
+            key, field = REWARD_BLOCKS[rtype]
+            out[key] = {field: u[REWARD_COLUMNS[rtype]]}
+    return out
+
+
 def h_mail_read(ctx):  # 85: mark read and claim the attachment (Lobby_Friend_Show_Mail, then it sends 83)
     user(ctx)
     m = own_mail(ctx)
@@ -526,13 +544,7 @@ def h_mail_read(ctx):  # 85: mark read and claim the attachment (Lobby_Friend_Sh
         if m["attach_type"]:
             # Never refused: the client deletes the mail right after this, so a refusal would lose the reward.
             grant(ctx, ctx.uid, m["attach_type"], m["attach_number"], m["attach_id"], m["attach_level"] or 1)
-            u = reload(ctx)
-            if m["attach_type"] == REWARD_ZM:
-                out["41"] = block_inven(ctx, u)
-            elif m["attach_type"] in REWARD_BLOCKS:
-                key, field = REWARD_BLOCKS[m["attach_type"]]
-                column = REWARD_COLUMNS[m["attach_type"]]
-                out[key] = {field: u[column]}
+            out = reward_blocks(ctx, reload(ctx), [m["attach_type"]])
     out["84"] = block_mail(ctx)
     return out
 
@@ -646,13 +658,7 @@ def h_achievement_reward(ctx):  # 162: grant the rewards, answer the changed bal
         else:
             grant(ctx, ctx.uid, rtype, value)
     u = reload(ctx)
-    out = {}
-    for rtype in {t for t, _ in ach["rewards"]}:
-        if rtype == REWARD_ZM:
-            out["41"] = block_inven(ctx, u)
-        elif rtype in REWARD_BLOCKS:
-            key, field = REWARD_BLOCKS[rtype]
-            out[key] = {field: u[REWARD_COLUMNS[rtype]]}
+    out = reward_blocks(ctx, u, [t for t, _ in ach["rewards"]])
     out["160"] = block_achievements(ctx, u)
     return out
 
@@ -763,6 +769,9 @@ def h_dungeon_start(ctx):
         raise CmdErr(2)
     spend_energy(ctx, reload(ctx), enter)
     run = ctx.gd.dungeon.roll(dungeon_id, random, **run_bonuses(ctx, dungeon_id))
+    if vip_level(u, ctx.now):  # the client shows the 56 exp/gold as they are (Result_Exp, Result_Title)
+        run["exp"] = run["exp"] * VIP_EXP // 100
+        run["gold"] = run["gold"] * VIP_GOLD // 100
     ctx.db.run("INSERT OR REPLACE INTO playing (uid, dungeon_id, team_id, friend_id, start_ts, energy_due, run) "
                "VALUES (?,?,?,?,?,?,?)", ctx.uid, dungeon_id, team_id, q_int(ctx, "friend_id"), ctx.now, due,
                dumps(run))
@@ -885,8 +894,10 @@ def owned_materials(ctx, u, base_slot, raw):
 def h_reinforce(ctx):
     """58 Power-Up Fusion. Mirrors Lobby_Inventory_PowerUp.GetExp / GetCoin; the client deletes the
     materials itself on success and waits for 26 (ns_level != 0) before animating."""
-    skill_chance = min(1.0, SKILL_UP_CHANCE * ctx.events.skillup_multiplier(ctx.now))  # 304 events
     u = user(ctx)
+    vvip = vip_level(u, ctx.now) == VVIP
+    skill_chance = SKILL_UP_CHANCE * ctx.events.skillup_multiplier(ctx.now)  # 304 events
+    skill_chance = min(1.0, skill_chance + (VVIP_SKILL_UP if vvip else 0))
     base = ctx.db.one("SELECT * FROM monsters WHERE uid=? AND slot_index=?", ctx.uid, q_int(ctx, "base_monster"))
     if base is None:
         raise CmdErr(1)
@@ -906,6 +917,8 @@ def h_reinforce(ctx):
             type18 += info["rare"] * 100000
         if binfo["ns_index"] and info["ns_index"] == binfo["ns_index"] and random.random() < skill_chance:
             skill_ups += 1
+    if vvip:
+        gain = round(gain * VVIP_POWER_UP_EXP)  # Lobby_Inventory_PowerUp: Mathf.RoundToInt(exp * 1.1f)
     if plus_sum:
         plus_sum += sum(base[k] % 1000 for k in plus)
     cost = ctx.gd.robot_level(base["mon_index"], base["total_exp"]) * 100 * len(mats) + plus_sum * 1000 + type18
@@ -1245,6 +1258,56 @@ def h_pay_info(ctx):  # 91
     return block_pay(ctx)
 
 
+# --------------------------------------------------------------------------- VIP service (Lobby_VIP_Info)
+
+DAY_MS = 24 * 60 * 60 * 1000
+VIP, VVIP = 1, 2   # 65 type= (Lobby_VIP_Info.SetItem), and Lobby_VIP_Info.m_iVIP_Level
+VIP_PRICES = {VIP: {7: 7, 30: 25, 90: 55}, VVIP: {7: 10, 30: 35, 90: 70}}  # days: gems (SetItem)
+VIP_EXP, VIP_GOLD = 115, 110   # % of mission EXP and gold, VIP and VVIP (panel sprites icon_exp_15, icon_g_15)
+VVIP_POWER_UP_EXP = 1.1        # Lobby_Inventory_PowerUp shows the EXP * 1.1 in VVIP
+VVIP_SKILL_UP = 0.05           # "+5% Increased Chance for Skill Lv. Up", added to SKILL_UP_CHANCE (assumed)
+
+
+def vip_level(u, now):
+    """Lobby_VIP_Info.SetVIPTime: 2 while VVIP runs, else 1 while VIP runs, else 0."""
+    if now < u["vvip_end_ts"]:
+        return VVIP
+    if now < u["vip_end_ts"]:
+        return VIP
+    return 0
+
+
+def block_vip(ctx, u):  # 240 Recv_Get_VIP_Info; the client never asks for it, so replies carry it
+    return {"vip_end_ts": u["vip_end_ts"], "vvip_end_ts": u["vvip_end_ts"]}
+
+
+def add_vip(ctx, uid, vip_type, days):
+    """Add days of service. In VVIP the client shows the VIP time left as vip_end - vvip_end, so VIP time
+    waits while VVIP runs: VVIP pushes a running VIP back, and VIP bought in VVIP starts after it."""
+    u = ctx.db.one("SELECT vip_end_ts, vvip_end_ts FROM users WHERE uid=?", uid)
+    vip, vvip, add = u["vip_end_ts"], u["vvip_end_ts"], days * DAY_MS
+    if vip_type == VVIP:
+        start = max(ctx.now, vvip)
+        if vip > start:
+            vip += add
+        vvip = start + add
+    else:
+        vip = max(ctx.now, vip, vvip) + add
+    ctx.db.run("UPDATE users SET vip_end_ts=?, vvip_end_ts=? WHERE uid=?", vip, vvip, uid)
+
+
+def h_buy_vip(ctx):  # 65 type=1 VIP / 2 VVIP, period=days; the client checks the gems but deducts nothing
+    u = user(ctx)
+    vip_type, days = q_int(ctx, "type"), q_int(ctx, "period")
+    price = VIP_PRICES.get(vip_type, {}).get(days)
+    if price is None:
+        raise CmdErr(1)
+    spend_gem(ctx, u, price)
+    add_vip(ctx, ctx.uid, vip_type, days)
+    u = reload(ctx)
+    return {"22": {"gem": u["gem"]}, "240": block_vip(ctx, u)}
+
+
 # --------------------------------------------------------------------------- routing table
 # command prefix -> (result packet id, handler, needs_token)
 # Commands not listed here fall back to {"<id>": {"cmderr": 0}} via KNOWN_IDS below.
@@ -1314,6 +1377,8 @@ ROUTES = {
     "/consume_gem/energy/murodem/": ("61", h_buy_energy, True),
     "/consume_gem/friend_max/murodem/": ("62", h_buy_friend_slot, True),
     "/consume_gem/pilot/murodem/": ("64", h_buy_pilot, True),
+    "/consume_gem/vip/murodem/": ("65", h_buy_vip, True),
+    "/info/vip/murodem/": ("240", simple_block(block_vip), True),
     "/buy_gem/pay/murodem/": ("90", h_buy_gem, True),
     "/info/pay/murodem/": ("91", h_pay_info, True),
 }

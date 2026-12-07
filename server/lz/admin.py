@@ -25,8 +25,8 @@ from .gamedata import TEXTASSETS
 STATIC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "admin")
 
 COLORS = {0: "red", 1: "blue", 2: "green", 3: "yellow", 4: "violet"}   # MONSTER_INFO Color 1
-REWARD_TYPES = {1: "Gold", 2: "Helper points", 3: "Gems", 5: "Robot (ZM)", 8: "Shooting-star tickets",
-                9: "Zeta tickets"}
+REWARD_TYPES = {1: "Gold", 2: "Helper points", 3: "Gems", 5: "Robot (ZM)", 6: "VIP days", 7: "VVIP days",
+                8: "Shooting-star tickets", 9: "Zeta tickets"}
 # users columns the panel may set directly, with their limits
 EDITABLE = {"gold": (0, 2_000_000_000), "gem": (0, 1_000_000), "helper_point": (0, 2_000_000_000),
             "ticket": (0, 100_000), "zeta_ticket": (0, 100_000), "energy": (0, 10_000),

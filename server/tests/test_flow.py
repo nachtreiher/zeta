@@ -104,7 +104,7 @@ class NewPlayerFlow(unittest.TestCase):
     def test_unimplemented_endpoint_still_answers(self):
         c = Client(new_app())
         create_character(c)
-        self.assertEqual(c.send("/info/vip/murodem/", "240"), {"cmderr": 0})
+        self.assertEqual(c.send("/info/recommend/murodem/", "250"), {"cmderr": 0})
 
     def test_set_team_rejects_unowned_slots(self):
         c = Client(new_app())
